@@ -1,6 +1,69 @@
 {
  "news": [
   {
+   "title": "一個月跌掉1萬點！台股選後將變盤？ 專家示警：仍需經歷「這3大考驗」",
+   "link": "https://tw.stock.yahoo.com/news/%E5%80%8B%E6%9C%88%E8%B7%8C%E6%8E%891%E8%90%AC%E9%BB%9E-%E5%8F%B0%E8%82%A1%E9%81%B8%E5%BE%8C%E5%B0%87%E8%AE%8A%E7%9B%A4-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6-%E4%BB%8D%E9%9C%80%E7%B6%93%E6%AD%B7-%E9%80%993%E5%A4%A7%E8%80%83%E9%A9%97-041000802.html",
+   "source": "Yahoo股市",
+   "tag": "台股",
+   "time": "2026-11-29T12:10:00+08:00"
+  },
+  {
+   "title": "免開新戶、支援自動扣款！ 「分戶帳」打通銀證金流",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5657054",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-11-29T12:00:00+08:00"
+  },
+  {
+   "title": "AI震盪迎類股輪動 攻守並濟布局長多格局",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5657051",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-11-29T11:50:00+08:00"
+  },
+  {
+   "title": "屋主最多慘賠280萬！台積電概念區也有賠售屋 高雄5大案例曝光",
+   "link": "https://tw.news.yahoo.com/%E5%B1%8B%E4%B8%BB%E6%9C%80%E5%A4%9A%E6%85%98%E8%B3%A0280%E8%90%AC-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%A6%82%E5%BF%B5%E5%8D%80%E4%B9%9F%E6%9C%89%E8%B3%A0%E5%94%AE%E5%B1%8B-%E9%AB%98%E9%9B%845%E5%A4%A7%E6%A1%88%E4%BE%8B%E6%9B%9D%E5%85%89-034700290.html",
+   "source": "Yahoo股市",
+   "tag": "台股",
+   "time": "2026-11-29T11:47:00+08:00"
+  },
+  {
+   "title": "别在恐慌中認賠 善用債券築牢抗震防線",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5657049",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-11-29T11:40:00+08:00"
+  },
+  {
+   "title": "輝達風波落幕 AI投資告別單押、聚焦分散與長期價值",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5657048",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-11-29T11:30:00+08:00"
+  },
+  {
+   "title": "九合一大選後台股能反攻？財經專家點破「3考題」只考完第1科：別急著算總分",
+   "link": "https://tw.news.yahoo.com/%E4%B9%9D%E5%90%88-%E5%A4%A7%E9%81%B8%E5%BE%8C%E5%8F%B0%E8%82%A1%E8%83%BD%E5%8F%8D%E6%94%BB-%E8%B2%A1%E7%B6%93%E5%B0%88%E5%AE%B6%E9%BB%9E%E7%A0%B4-3%E8%80%83%E9%A1%8C-%E5%8F%AA%E8%80%83%E5%AE%8C%E7%AC%AC1%E7%A7%91-032100207.html",
+   "source": "Yahoo股市",
+   "tag": "台股",
+   "time": "2026-11-29T11:21:00+08:00"
+  },
+  {
+   "title": "2027台股新戰場：ASIC出貨看增、電源散熱迎升級",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5657042",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-11-29T11:20:00+08:00"
+  },
+  {
+   "title": "選後改拚台股行情 分析師曝「2大族群」補漲來了",
+   "link": "https://tw.news.yahoo.com/%E9%81%B8%E5%BE%8C%E6%94%B9%E6%8B%9A%E5%8F%B0%E8%82%A1%E8%A1%8C%E6%83%85-%E5%88%86%E6%9E%90%E5%B8%AB%E6%9B%9D-2%E5%A4%A7%E6%97%8F%E7%BE%A4-%E8%A3%9C%E6%BC%B2%E4%BE%86%E4%BA%86-031509089.html",
+   "source": "Yahoo股市",
+   "tag": "台股",
+   "time": "2026-11-29T11:15:09+08:00"
+  },
+  {
    "title": "外資賣台股3.5兆是逃離？專家：減碼台積電",
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSGItNWVmVndjSWdKN1ZjcTdQVkpQOEVqYnB1eXVLSUI4ckFwZVZYVXBKREdCdmJsd3FabS10czlDZnVmWnhsSTNhRjhWeTBNR3hNRlBnSDZLR3hjSXA0RGxWWXIyMDc4VS1FallaeXpEMy13eG10VnZIdThYSmdpaVRGMEJfY0lXRWVXbHZzeUZBc21QZmRqMHI2amdTYXZRLVROd0wzN0prTUpXRVNlQWQza1NQaXNVSU5MdHoxcENseDFNdVpPd1M0ZDZsZ1RiUkdCMnl4bUF1MmZwZkJ0eERBMUQ3dWs3Ni1fLXhJTnA1OG4zZ0tLVWtBMHVHWW9YemtXTjJEYmhUQnNMWVllRktqTnE1UllFWVE?oc=5",
    "source": "Yahoo新聞",
@@ -25,6 +88,13 @@
    "title": "九合一選舉後台股穩了？ 財經專家揭未來2週關鍵：大考只考完第1科而已 | 財經 | CTWANT",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SeVhvRDBkREIzdGFFTjlESHpScGlYODBvZEp2MUVVaGZVOUJjQy04T1hITVlBOVNIdUt5OUdaUTR0aElJZjk5dXRGZE44WjDSAVRBVV95cUxPSUR6OGZkUjBOZ1FyYk9jZllKaVVYelRoX29YeUVUOXNJVXZZUWlNUVBXYjBDQzU4YmJWZ2IxbEgzd0RUSkpwajNZMGFBVmtoNno5NWg?oc=5",
    "source": "CTWANT",
+   "tag": "台股",
+   "time": "2026-11-29T11:00:17+08:00"
+  },
+  {
+   "title": "九合一選舉後台股穩了？ 財經專家揭未來2週關鍵：大考只考完第1科而已",
+   "link": "https://tw.news.yahoo.com/%E4%B9%9D%E5%90%88-%E9%81%B8%E8%88%89%E5%BE%8C%E5%8F%B0%E8%82%A1%E7%A9%A9%E4%BA%86-%E8%B2%A1%E7%B6%93%E5%B0%88%E5%AE%B6%E6%8F%AD%E6%9C%AA%E4%BE%862%E9%80%B1%E9%97%9C%E9%8D%B5-%E5%A4%A7%E8%80%83%E5%8F%AA%E8%80%83%E5%AE%8C%E7%AC%AC1%E7%A7%91%E8%80%8C%E5%B7%B2-030017834.html",
+   "source": "Yahoo股市",
    "tag": "台股",
    "time": "2026-11-29T11:00:17+08:00"
   },
@@ -5529,76 +5599,6 @@
    "source": "自由財經",
    "tag": "美股",
    "time": "2026-11-27T20:27:26+08:00"
-  },
-  {
-   "title": "星宇航空決議辦理現增發行3億股 用於償還銀行借款",
-   "link": "https://www.cna.com.tw/news/afe/202611270243.aspx",
-   "source": "中央社財經",
-   "tag": "財經",
-   "time": "2026-11-27T20:24:39+08:00"
-  },
-  {
-   "title": "路透：川普新關稅施壓各國劍指北京 圖重塑全球貿易秩序",
-   "link": "https://www.cna.com.tw/news/aopl/202611270242.aspx",
-   "source": "中央社財經",
-   "tag": "財經",
-   "time": "2026-11-27T20:15:37+08:00"
-  },
-  {
-   "title": "台股反彈「國家隊護盤」照樣猛！八大行庫再砸394億「連10買」台積電金額居冠、00406A張數稱王 ETF、個股清單一次看",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4a2FiekVNQUtJWDRaZDdfTXBZeF9fdkxuZHktZjVvb0lXRVVWTEFkRFlWMXc2b3VVUUpjQmhJTXFtYTR4dWRiYnVMSG1tYlp1N1EzVWRiQ0FCWk5COUV5QkFUV0MzSmpOS3c?oc=5",
-   "source": "旺得富理財網",
-   "tag": "台股",
-   "time": "2026-11-27T20:14:49+08:00"
-  },
-  {
-   "title": "AI 投資報酬疑慮升溫 美股基金單週失血 305.7 億美元創近三月新高",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxd2dvOGpQbTl4NV91c0Qwdl9FcmlhV2llZWdQaXJnMUFFeXJKTjh1Vnhfc2x5UEU4b3NGbDZpV0tmVElBTWo2d1l2blJGQ1o2MmN1cEtoNzFlOWZiZlBlNk5BeXVsUXNVNjZaX1BKMjRzc3dNOGhIRmN3?oc=5",
-   "source": "BigGo 財經",
-   "tag": "美股",
-   "time": "2026-11-27T20:14:25+08:00"
-  },
-  {
-   "title": "股市一萬美元翻倍需十年 「72法則」揭複利關鍵",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSE1yLUE1Wk9yTm5McVZ1QXRWYVNnakM3WndpODJfajd6M0Q5Y29xdTNHQWJacVRkdjBhZ1Q1Mmhmd3l3dHFyNk1rMDllX2U3U2ptZ2drM0lMT3E3RzFvdTBmSVdCdkVGQ0tsV0x5NVV1cUZjUHlwOFZlRXdiWW1JeWdqZnV3NFByLVdrX3JUTG8yMTd5V09oaXFqWFBJcC1wb3BnTUtfSmM4RWF2SkNHMDVuc2xDR2I5akFuVHpaWXRtRVRucEtOMnVqRlVmOVB4aENVTFR4S0JON0c0S1ZEamxmUDZRXzJUUkh5eGtwcGxXMFo4UjJ5Z0ljS1lrS2l6SkFwb3pPc2FYQ0NNd3BUZUJZTENzYUpRV1RSUUNjRlVuMXpxQW1rTmFwWC1XUk1id21DeGNYTEEtdFFZbmVGbGJyeDNLMjlwcC12d2VvTjBLVHBlbFE?oc=5",
-   "source": "商傳媒",
-   "tag": "美股",
-   "time": "2026-11-27T20:13:20+08:00"
-  },
-  {
-   "title": "【港股美股反彈是真轉勢還是逃命波？】AI系統選中華虹半導體狂飆20%、「轉勢日」美股撈底大賺1700點。拆解美股港股下一個關鍵目標位",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SMjUxMy1XOTNvN0lnaVlEcU5INDBCekViRk1rblNxZGFiMzItX0gwclFOS25XVWtURkZFNXgxd1dIa2hiQ2UycA?oc=5",
-   "source": "鉅亨號",
-   "tag": "美股",
-   "time": "2026-11-27T20:07:25+08:00"
-  },
-  {
-   "title": "美股盤前／那斯達克100期貨漲近3%輝達、超微領軍AI股反彈",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DQ1U2cG9HY3ByWnhiS25BNWpha2libThfNnQyenVHUlJVcXBVS1dMckl2c2JRYU1vSDEwV2JRcUdsQThtMmZwNGZpZU5wVGM?oc=5",
-   "source": "鉅亨網",
-   "tag": "美股",
-   "time": "2026-11-27T20:00:53+08:00"
-  },
-  {
-   "title": "AI 股市驚濤駭浪：從 Nvidia 風暴到「隱藏科技曝險」，投資人已無處可逃？",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SLWY5VUVOa1dZWEF0YjhSa0J1OVpBMkkyeUdMQXN1TnZEZDNjaHkxZU9ObnZBb1RwRlUtekU2QUZSY1VPRWw2MGRkWTBvcnRJRm9zM0JSRThoS2tlRmVZbUgyYUMyMUk?oc=5",
-   "source": "CMoney",
-   "tag": "美股",
-   "time": "2026-11-27T20:00:27+08:00"
-  },
-  {
-   "title": "台股量縮整理！台指期夜盤震盪逾600點",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdUFSdm9vd0RySmRXZWV6WklzSy01VUxROUFaODJrSzAzcUdQTllZRkxqWTl6OV8yUklfMEYyby1FSFJIaG1lTUtEWkdWMnJweEljY3RSQ0hIempFZGJYRk85NWRFZ1BFalVnTmhZS1BBN0VZX3JDendmSTF0NzRSRndnRC1sRmItUU0wbU43allkRnl5dnVlZjFVNGNEdnhPODJnYmYteUt3X2tWdUZSTWNOclhfSXlDcGdxZTJRZXBQUWtXTXJYVzFIZC1SRmU2bHVLZ01TSWhRMm1GSXFfWTdHSzFid0tOUnZqY1R3SGR5S3BGSUR2UDFsbl80NUZKQXljdGprNlRGRDdz?oc=5",
-   "source": "Yahoo新聞",
-   "tag": "台股",
-   "time": "2026-11-27T19:54:55+08:00"
-  },
-  {
-   "title": "金管會強化金融資安韌性推3大措施 擬將供應商納聯防機制",
-   "link": "https://www.cna.com.tw/news/afe/202611270238.aspx",
-   "source": "中央社財經",
-   "tag": "財經",
-   "time": "2026-11-27T19:52:28+08:00"
   }
  ],
  "blogs": [
