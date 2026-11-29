@@ -16,9 +16,34 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 DATA_FILE = ROOT / "data" / "news.json"
 TW = timezone(timedelta(hours=8))
-KEEP_DAYS = {"新聞": 3, "部落格": 14}  # 各欄保留最近幾天
+KEEP_DAYS = {"新聞": 3, "部落格": 14, "技術面": 3}  # 各欄保留最近幾天
 EXCLUDE_SOURCES = ["Facebook", "Instagram", "YouTube", "Threads", "TikTok"]  # 不是文章的來源
 MAX_ITEMS = 800      # 每一欄最多幾則
+
+# 技術面欄位：標題出現這些券商、外資名稱就標出來（前面的名稱優先）
+FIRMS = [
+    ("摩根士丹利", "摩根士丹利"), ("大摩", "摩根士丹利"), ("Morgan Stanley", "摩根士丹利"),
+    ("摩根大通", "摩根大通"), ("小摩", "摩根大通"), ("JPMorgan", "摩根大通"), ("JP Morgan", "摩根大通"),
+    ("高盛", "高盛"), ("Goldman", "高盛"), ("美銀", "美銀"), ("美國銀行", "美銀"),
+    ("BofA", "美銀"), ("Bank of America", "美銀"), ("花旗", "花旗"), ("Citi", "花旗"),
+    ("瑞銀", "瑞銀"), ("UBS", "瑞銀"), ("野村", "野村"), ("Nomura", "野村"),
+    ("麥格理", "麥格理"), ("匯豐", "匯豐"), ("HSBC", "匯豐"), ("巴克萊", "巴克萊"),
+    ("德意志", "德意志"), ("Deutsche", "德意志"), ("富國", "富國"), ("Wells Fargo", "富國"),
+    ("伯恩斯坦", "伯恩斯坦"), ("Bernstein", "伯恩斯坦"), ("杰富瑞", "杰富瑞"), ("Jefferies", "杰富瑞"),
+    ("凱基", "凱基"), ("元大", "元大"), ("富邦", "富邦"), ("統一投顧", "統一"), ("統一證", "統一"),
+    ("國票", "國票"), ("群益", "群益"), ("永豐", "永豐"), ("兆豐", "兆豐"), ("第一金", "第一金"),
+    ("玉山", "玉山"), ("華南", "華南"), ("康和", "康和"), ("台新", "台新"), ("元富", "元富"),
+    ("大華", "大華"), ("福邦", "福邦"), ("宏遠", "宏遠"), ("合庫", "合庫"), ("中信", "中信"),
+    ("啟發", "啟發投顧"), ("豐銀", "豐銀投顧"), ("摩爾", "摩爾投顧"), ("亞洲投顧", "亞洲投顧"),
+    ("券商晨訊", "多家券商"), ("法人", "法人"), ("外資", "外資"),
+]
+
+
+def find_firm(title):
+    for key, name in FIRMS:
+        if key.lower() in title.lower():
+            return name
+    return ""
 
 try:
     from curl_cffi import requests as http
@@ -130,7 +155,7 @@ def normalize(title):
     return re.sub(r"[\s\W_]+", "", title).lower()
 
 
-def collect(kind, feeds, old, exclude_words=()):
+def collect(kind, feeds, old, exclude_words=(), require_words=()):
     now = datetime.now(TW)
     cutoff = now - timedelta(days=KEEP_DAYS.get(kind, 3))
     merged = {it["link"]: it for it in old}
@@ -152,6 +177,14 @@ def collect(kind, feeds, old, exclude_words=()):
             continue
         if any(w in it["title"] for w in exclude_words):  # 例如選舉新聞
             continue
+        if require_words and not any(w.lower() in it["title"].lower() for w in require_words):
+            continue  # 技術面欄位：標題要跟技術分析有關
+        if kind == "技術面":
+            it["firm"] = find_firm(it["title"])
+            if re.search(r"費半|費城|SOX|[Ss]emiconductor", it["title"]):
+                it["tag"] = "費半"   # 同一篇可能從台股、費半兩邊抓到，用標題判斷比較準
+            elif re.search(r"台股|加權|大盤|台指", it["title"]):
+                it["tag"] = "台股"
         key = normalize(it["title"])
         if key in seen_titles:
             continue
@@ -168,6 +201,8 @@ def main():
                         feeds.get("news_exclude", [])),
         "blogs": collect("部落格", feeds.get("blogs", []), old.get("blogs", []),
                          feeds.get("blogs_exclude", [])),
+        "tech": collect("技術面", feeds.get("tech", []), old.get("tech", []),
+                        feeds.get("news_exclude", []), feeds.get("tech_require", [])),
     }
     DATA_FILE.parent.mkdir(exist_ok=True)
     DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -179,7 +214,7 @@ def main():
     out = ROOT / "docs" / "news.html"
     out.parent.mkdir(exist_ok=True)
     out.write_text(page, encoding="utf-8")
-    print(f"已產生 {out}：新聞 {len(data['news'])} 則、部落格 {len(data['blogs'])} 則")
+    print(f"已產生 {out}：新聞 {len(data['news'])} 則、技術面 {len(data['tech'])} 則、部落格 {len(data['blogs'])} 則")
 
 
 if __name__ == "__main__":
