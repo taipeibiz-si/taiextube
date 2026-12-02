@@ -1,5 +1,122 @@
 [
 {
+"id": "8rp9zvuMOeo",
+"title": "Equinix’s CEO: You can walk past a data center and not realize it",
+"channel": "Yahoo Finance",
+"lang": "英文",
+"published": "2026-12-03T04:00+08:00",
+"views": 17,
+"ptt": []
+},
+{
+"id": "SAbbnDprQXc",
+"title": "Nvidia's Huang Says AI Chips Were Diverted to China",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T03:55+08:00",
+"views": 789,
+"ptt": []
+},
+{
+"id": "mmsM3fHHzgM",
+"title": "Rep. Hill Wants to Know How Advanced Nvidia AI Chips Got to China",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T03:54+08:00",
+"views": 173,
+"ptt": []
+},
+{
+"id": "X0JXAgitETc",
+"title": "Nvidia Is Still a Market Risk, Academy's Tchir Says",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T03:54+08:00",
+"views": 36,
+"ptt": []
+},
+{
+"id": "rcS_t8rWO2k",
+"title": "Investor Concern Over Tapering of AI Trade",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T03:51+08:00",
+"views": 98,
+"ptt": []
+},
+{
+"id": "zufmPtDxDfg",
+"title": "Titans of Business Mourn Warren Buffett",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T02:49+08:00",
+"views": 329,
+"ptt": []
+},
+{
+"id": "abJ_y-GZY-8",
+"title": "Warren Buffett Dies at 96. What Investors Can Learn From the Oracle | Market Hang",
+"channel": "Yahoo Finance",
+"lang": "英文",
+"published": "2026-12-03T02:40+08:00",
+"views": 849,
+"ptt": []
+},
+{
+"id": "PAo3FTMwW9A",
+"title": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T02:36+08:00",
+"views": 157,
+"ptt": []
+},
+{
+"id": "Q2_2esi9xJQ",
+"title": "Squawk Pod: Remembering Warren Buffett in His Own Words - 12/2/26 | Audio Only",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-03T02:33+08:00",
+"views": 254,
+"ptt": []
+},
+{
+"id": "oMhMJ3WuxBs",
+"title": "Huang Reverses China Chip Denials, Remembering Warren Buffett",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T02:13+08:00",
+"views": 741,
+"ptt": []
+},
+{
+"id": "KeUcBDeTLSw",
+"title": "What Bitcoin holders can learn from Warren Buffett",
+"channel": "Yahoo Finance",
+"lang": "英文",
+"published": "2026-12-03T02:00+08:00",
+"views": 1006,
+"ptt": []
+},
+{
+"id": "DZRQqHFDrjg",
+"title": "Market Midday: Stocks Mixed, Remembering Buffett, Lutnick to Testify • 12/2/26",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-03T01:44+08:00",
+"views": 762,
+"ptt": []
+},
+{
+"id": "t-2-jvqm2ck",
+"title": "Nvidia CEO Huang Makes Surprise Appearance at GTC Expo After Testimony",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T01:36+08:00",
+"views": 4331,
+"ptt": []
+},
+{
 "id": "H7zG2oEHH0E",
 "title": "The Daily Wolf with Scott Melker (12:00 p.m. ET)",
 "channel": "Yahoo Finance",
@@ -9,12 +126,21 @@
 "ptt": []
 },
 {
+"id": "fvjOj4wqpjY",
+"title": "Jensen Huang Makes Surprise Appearance at Nvidia GTC Event in Washington",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-03T01:18+08:00",
+"views": 16839,
+"ptt": []
+},
+{
 "id": "bLv8091X_0Y",
 "title": "Jensen Huang to attend public Senate hearing: Here's what you need to know",
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T01:17+08:00",
-"views": 23,
+"views": 2086,
 "ptt": []
 },
 {
@@ -23,7 +149,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T01:10+08:00",
-"views": 4523,
+"views": 17153,
 "ptt": []
 },
 {
@@ -32,7 +158,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-03T01:00+08:00",
-"views": 36,
+"views": 1309,
 "ptt": []
 },
 {
@@ -41,7 +167,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T00:59+08:00",
-"views": 196,
+"views": 1896,
 "ptt": []
 },
 {
@@ -50,7 +176,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-03T00:19+08:00",
-"views": 752,
+"views": 4374,
 "ptt": []
 },
 {
@@ -59,7 +185,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-03T00:13+08:00",
-"views": 112,
+"views": 1921,
 "ptt": []
 },
 {
@@ -68,7 +194,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T00:09+08:00",
-"views": 60,
+"views": 317,
 "ptt": []
 },
 {
@@ -77,7 +203,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T00:09+08:00",
-"views": 579,
+"views": 1898,
 "ptt": []
 },
 {
@@ -86,7 +212,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-03T00:06+08:00",
-"views": 425,
+"views": 2363,
 "ptt": []
 },
 {
@@ -95,7 +221,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-03T00:00+08:00",
-"views": 401,
+"views": 4034,
 "ptt": []
 },
 {
@@ -104,7 +230,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-02T23:37+08:00",
-"views": 411,
+"views": 6981,
 "ptt": []
 },
 {
@@ -113,7 +239,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-02T23:24+08:00",
-"views": 333,
+"views": 4088,
 "ptt": []
 },
 {
@@ -140,7 +266,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T23:03+08:00",
-"views": 1015,
+"views": 2304,
 "ptt": []
 },
 {
@@ -171,15 +297,6 @@
 "ptt": []
 },
 {
-"id": "tzKZ0GBqbNU",
-"title": "AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-02T22:37+08:00",
-"views": 1272,
-"ptt": []
-},
-{
 "id": "lvUY1E02OzM",
 "title": "What Set Warren Buffett Apart as an Investor?",
 "channel": "Bloomberg Television",
@@ -189,12 +306,21 @@
 "ptt": []
 },
 {
+"id": "tzKZ0GBqbNU",
+"title": "AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-02T22:37+08:00",
+"views": 1272,
+"ptt": []
+},
+{
 "id": "WlrMiKaBwcs",
 "title": "Warren Buffett: A folksy grandfather, a shrewd investor, and no one like him | The 8:30",
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T22:31+08:00",
-"views": 2082,
+"views": 3028,
 "ptt": []
 },
 {
@@ -302,7 +428,7 @@
 "channel": "股癌 Gooaye",
 "lang": "中文",
 "published": "2026-12-02T16:02+08:00",
-"views": 16256,
+"views": 18468,
 "ptt": []
 },
 {
@@ -392,7 +518,7 @@
 "channel": "凱基證券樂活投資人",
 "lang": "中文",
 "published": "2026-12-02T11:30+08:00",
-"views": 160,
+"views": 186,
 "ptt": []
 },
 {
@@ -410,7 +536,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-02T10:39+08:00",
-"views": 78766,
+"views": 83024,
 "ptt": []
 },
 {
@@ -419,7 +545,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-02T09:55+08:00",
-"views": 105566,
+"views": 111508,
 "ptt": []
 },
 {
@@ -437,7 +563,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T09:30+08:00",
-"views": 5411,
+"views": 5576,
 "ptt": []
 },
 {
@@ -446,7 +572,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-02T09:06+08:00",
-"views": 248224,
+"views": 252449,
 "ptt": []
 },
 {
@@ -455,7 +581,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T09:00+08:00",
-"views": 2068,
+"views": 2151,
 "ptt": []
 },
 {
@@ -518,7 +644,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T08:00+08:00",
-"views": 22811,
+"views": 23720,
 "ptt": []
 },
 {
@@ -572,16 +698,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-02T07:30+08:00",
-"views": 44241,
-"ptt": []
-},
-{
-"id": "_mlVrhYQcjs",
-"title": "Warren Buffett dead at 96",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-02T07:27+08:00",
-"views": 3261,
+"views": 53736,
 "ptt": []
 },
 {
@@ -591,6 +708,15 @@
 "lang": "英文",
 "published": "2026-12-02T07:27+08:00",
 "views": 7468,
+"ptt": []
+},
+{
+"id": "_mlVrhYQcjs",
+"title": "Warren Buffett dead at 96",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-02T07:27+08:00",
+"views": 3261,
 "ptt": []
 },
 {
@@ -609,42 +735,6 @@
 "lang": "英文",
 "published": "2026-12-02T06:41+08:00",
 "views": 3891,
-"ptt": []
-},
-{
-"id": "tKoGU-olD9M",
-"title": "Eisenkot Races to Form Government Before Deadline",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T06:40+08:00",
-"views": 11647,
-"ptt": []
-},
-{
-"id": "VjaZwDEZ5xk",
-"title": "JPM’s Michele Sees Bond Market ‘As Good As It Gets’",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T06:39+08:00",
-"views": 2497,
-"ptt": []
-},
-{
-"id": "FilIeYoqzxI",
-"title": "Trump Suggested US Acquire Equity Stake in Nvidia: Semafor",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T06:38+08:00",
-"views": 5026,
-"ptt": []
-},
-{
-"id": "RldZ1X9MF4g",
-"title": "Xi Pledges Stronger Ties With North Korea During Kim Visit",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T06:37+08:00",
-"views": 3902,
 "ptt": []
 },
 {
@@ -675,24 +765,6 @@
 "ptt": []
 },
 {
-"id": "LdBL-7-rPIw",
-"title": "AWS CEO Garman on Amazon Ergo, Faster AI Chip and Outages",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T05:17+08:00",
-"views": 28,
-"ptt": []
-},
-{
-"id": "B9WGc1-9l64",
-"title": "Nvidia's Huang Says HIs Affair Didn't Hurt US Security",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T04:54+08:00",
-"views": 1283,
-"ptt": []
-},
-{
 "id": "MgEBuSfSUAI",
 "title": "Dan Ives: Better chance of me playing in the NBA than Huang leaving in next year-and-a-half",
 "channel": "CNBC Television",
@@ -702,30 +774,12 @@
 "ptt": []
 },
 {
-"id": "umu-uOi2NHw",
-"title": "Trump Calls Huang’s Remarks Truthful",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T04:44+08:00",
-"views": 201,
-"ptt": []
-},
-{
 "id": "o5VKxFvkPu4",
 "title": "The New Economics of Extreme Weather",
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-02T04:33+08:00",
 "views": 375,
-"ptt": []
-},
-{
-"id": "Q45a-Ay5plk",
-"title": "World Liberty Under Pressure, White House Reviews Prediction Market Rules, DATs Face Unclear Future",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T03:42+08:00",
-"views": 330,
 "ptt": []
 },
 {
@@ -753,15 +807,6 @@
 "lang": "英文",
 "published": "2026-12-02T03:15+08:00",
 "views": 1489,
-"ptt": []
-},
-{
-"id": "xiKi-XsJfe0",
-"title": "Nvidia CEO Denies Sharing Sensitive Information",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-02T03:07+08:00",
-"views": 951,
 "ptt": []
 },
 {
@@ -900,30 +945,12 @@
 "ptt": []
 },
 {
-"id": "W8PFsnt53S0",
-"title": "Nvidia CEO Jensen Huang arrives on Capitol Hill to testify",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-01T21:52+08:00",
-"views": 3684,
-"ptt": []
-},
-{
-"id": "Xq3ant5qumo",
-"title": "Former EY CEO on Jensen Huang: There should be repercussions for violating the code of conduct",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-01T21:32+08:00",
-"views": 2524,
-"ptt": []
-},
-{
 "id": "guz2FMkmowQ",
 "title": "Can A Pipeline Win Back The World’s Trust In Gulf Oil?",
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-01T21:30+08:00",
-"views": 52167,
+"views": 59597,
 "ptt": []
 },
 {
@@ -932,7 +959,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-01T13:00+08:00",
-"views": 14213,
+"views": 14763,
 "ptt": []
 },
 {
@@ -941,7 +968,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-01T10:09+08:00",
-"views": 132646,
+"views": 132885,
 "ptt": []
 },
 {
@@ -950,7 +977,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-01T09:05+08:00",
-"views": 217685,
+"views": 217707,
 "ptt": []
 },
 {
@@ -959,7 +986,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-01T09:01+08:00",
-"views": 100112,
+"views": 100188,
 "ptt": []
 },
 {
@@ -977,7 +1004,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-12-01T08:01+08:00",
-"views": 164930,
+"views": 167890,
 "ptt": []
 },
 {
@@ -1085,7 +1112,7 @@
 "channel": "凱基證券樂活投資人",
 "lang": "中文",
 "published": "2026-11-30T14:47+08:00",
-"views": 218,
+"views": 234,
 "ptt": []
 },
 {
@@ -1094,7 +1121,7 @@
 "channel": "凱基證券樂活投資人",
 "lang": "中文",
 "published": "2026-11-30T10:00+08:00",
-"views": 15321,
+"views": 23887,
 "ptt": []
 },
 {
@@ -1103,7 +1130,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-30T09:03+08:00",
-"views": 268615,
+"views": 268648,
 "ptt": []
 },
 {
@@ -1112,7 +1139,7 @@
 "channel": "美股探路客",
 "lang": "中文",
 "published": "2026-11-29T11:34+08:00",
-"views": 371693,
+"views": 372764,
 "ptt": []
 },
 {
@@ -1121,7 +1148,7 @@
 "channel": "財經M平方",
 "lang": "中文",
 "published": "2026-11-29T09:00+08:00",
-"views": 47891,
+"views": 47994,
 "ptt": []
 },
 {
@@ -1130,7 +1157,7 @@
 "channel": "股癌 Gooaye",
 "lang": "中文",
 "published": "2026-11-28T17:41+08:00",
-"views": 75039,
+"views": 75088,
 "ptt": []
 },
 {
@@ -1139,7 +1166,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-11-28T10:00+08:00",
-"views": 42478,
+"views": 42899,
 "ptt": []
 },
 {
@@ -1148,7 +1175,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-11-28T09:46+08:00",
-"views": 37044,
+"views": 37099,
 "ptt": []
 },
 {
@@ -1202,7 +1229,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-27T09:10+08:00",
-"views": 306302,
+"views": 306403,
 "ptt": []
 },
 {
@@ -1220,7 +1247,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-11-26T22:00+08:00",
-"views": 110124,
+"views": 111226,
 "ptt": []
 },
 {
@@ -1229,7 +1256,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-11-26T11:10+08:00",
-"views": 166015,
+"views": 166047,
 "ptt": []
 },
 {
@@ -1238,7 +1265,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-26T09:06+08:00",
-"views": 273792,
+"views": 273877,
 "ptt": []
 },
 {
@@ -1247,7 +1274,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-11-26T08:54+08:00",
-"views": 74685,
+"views": 74687,
 "ptt": []
 },
 {
@@ -1269,39 +1296,12 @@
 "ptt": []
 },
 {
-"id": "1Gk9B4SO86I",
-"title": "BDA Capital's Barbara Duran: Muse is another growth leg for Meta, and she owns it | The 8:30",
-"channel": "Yahoo Finance",
-"lang": "英文",
-"published": "2026-11-26T03:00+08:00",
-"views": 3339,
-"ptt": []
-},
-{
-"id": "SatCATRXmU4",
-"title": "Solana’s Institutional Takeover: Why Japan Matters",
-"channel": "Yahoo Finance",
-"lang": "英文",
-"published": "2026-11-26T02:00+08:00",
-"views": 27196,
-"ptt": []
-},
-{
-"id": "Ib3yL0VwejU",
-"title": "Sozzi Unleashed At The Close | Market Coverage",
-"channel": "Yahoo Finance",
-"lang": "英文",
-"published": "2026-11-26T01:38+08:00",
-"views": 0,
-"ptt": []
-},
-{
 "id": "6mQCdt-T4qY",
 "title": "EP717 | 🦪",
 "channel": "股癌 Gooaye",
 "lang": "中文",
 "published": "2026-11-25T16:45+08:00",
-"views": 63618,
+"views": 63675,
 "ptt": []
 },
 {
@@ -1310,7 +1310,7 @@
 "channel": "凱基證券樂活投資人",
 "lang": "中文",
 "published": "2026-11-25T11:30+08:00",
-"views": 1817,
+"views": 1926,
 "ptt": []
 },
 {
@@ -1319,7 +1319,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-11-25T11:04+08:00",
-"views": 146197,
+"views": 146219,
 "ptt": []
 },
 {
@@ -1328,7 +1328,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-25T09:08+08:00",
-"views": 318795,
+"views": 318960,
 "ptt": []
 },
 {
@@ -1337,7 +1337,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-11-25T08:50+08:00",
-"views": 101439,
+"views": 101447,
 "ptt": []
 },
 {
@@ -1346,7 +1346,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-11-24T13:00+08:00",
-"views": 6359,
+"views": 6383,
 "ptt": []
 },
 {
@@ -1355,7 +1355,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-11-24T10:07+08:00",
-"views": 164606,
+"views": 164645,
 "ptt": []
 },
 {
@@ -1364,7 +1364,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-11-24T10:05+08:00",
-"views": 84928,
+"views": 84935,
 "ptt": []
 },
 {
@@ -1373,7 +1373,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-24T09:05+08:00",
-"views": 386768,
+"views": 386819,
 "ptt": []
 },
 {
@@ -1382,7 +1382,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-11-24T04:35+08:00",
-"views": 241592,
+"views": 241630,
 "ptt": []
 },
 {
@@ -1391,7 +1391,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-11-23T09:06+08:00",
-"views": 296128,
+"views": 296162,
 "ptt": []
 },
 {
