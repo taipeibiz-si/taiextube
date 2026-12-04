@@ -38,6 +38,11 @@ jobs:
           pip install opencc-python-reimplemented
           python us.py
 
+      - name: 聖誕特輯
+        continue-on-error: true   # 出問題時不影響其他網頁
+        timeout-minutes: 8
+        run: python xmas.py
+
       - name: 存回儲存庫
         run: |
           git config user.name "stocktube-bot"
