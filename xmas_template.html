@@ -60,6 +60,7 @@ header{padding:22px 0 8px;text-align:center}
 .ch{color:var(--muted);font-size:13px}
 .meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}
 .pill{background:var(--chip);color:var(--muted);border-radius:6px;padding:1px 7px}
+.pill.tw{background:var(--red);color:#fff;font-weight:700}
 .acts{display:flex;gap:6px;margin-top:auto;padding-top:6px}
 .acts button,.acts a{flex:1;text-align:center;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:5px 0;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
 .acts .on{background:var(--gold);color:#2b1d00;border-color:var(--gold)}
@@ -203,7 +204,7 @@ function videoList(){
   let arr = state.tab==="later" ? DATA.videos.filter(v => later.has(v.id)) : DATA.videos.filter(v => v.cat===state.tab);
   if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(v => (v.title+" "+v.channel).toLowerCase().includes(q)); }
   return arr.slice().sort(state.sort==="new" ? (a,b) => (b.published||"").localeCompare(a.published||"") || b.views-a.views
-                                              : (a,b) => b.views - a.views);
+                                              : (a,b) => (b.tw?1:0) - (a.tw?1:0) || b.views - a.views);
 }
 
 function card(v, i){
@@ -217,6 +218,7 @@ function card(v, i){
       <div class="title" data-play="${v.id}">${esc(v.title)}</div>
       <div class="ch">${esc(v.channel)}</div>
       <div class="meta">
+        ${v.tw ? `<span class="pill tw">🇹🇼 台灣</span>` : ""}
         ${v.views ? `<span class="pill">${fmtViews(v.views)}</span>` : ""}
         ${v.published ? `<span class="pill">${ago(v.published)}</span>` : ""}
       </div>

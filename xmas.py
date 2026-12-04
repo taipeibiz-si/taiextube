@@ -5,6 +5,7 @@
 用法：python xmas.py        （加 --force 可以不管間隔，馬上搜尋）
 """
 
+import hashlib
 import json
 import re
 import sys
@@ -151,17 +152,17 @@ CITIES = ["台北", "臺北", "新北", "基隆", "桃園", "新竹", "苗栗", 
 
 
 def find_city(title):
-    for c in CITIES:
-        if c in title:
-            return c.replace("臺", "台")
-    return ""
+    """取標題裡最先出現的城市；「大台北」不算台北。"""
+    t = title.replace("大台北", "").replace("大臺北", "")
+    hits = [(t.find(c), c) for c in CITIES if c in t]
+    return min(hits)[1].replace("臺", "台") if hits else ""
 
 
 def events(cfg, old, now):
     """「活動情報」：用 Google 新聞找台灣各地的聖誕市集、點燈、大餐消息。"""
     must = re.compile(cfg.get("events_must", "聖誕|耶誕"), re.I)
     bad = [w.lower() for w in cfg.get("exclude", [])]
-    merged = {e["link"]: e for e in old}
+    merged = {e["link"]: {**e, "city": find_city(e["title"])} for e in old}
     for url in cfg.get("events", []):
         raw = fetch(url, tries=2)
         if not raw:
@@ -204,7 +205,9 @@ def main():
     old = load(DATA_FILE, {})
     now = datetime.now(TW)
     last = old.get("updated")
-    force = "--force" in sys.argv
+    # 設定檔改過就馬上重新搜尋，不用等 3 小時
+    cfg_hash = hashlib.md5(CONFIG.read_bytes()).hexdigest() if CONFIG.exists() else ""
+    force = "--force" in sys.argv or cfg_hash != old.get("config")
     if not force and last and now - datetime.fromisoformat(last) < timedelta(hours=EVERY_HOURS):
         print(f"聖誕特輯：距離上次搜尋不到 {EVERY_HOURS} 小時，這次跳過")
         return
@@ -248,15 +251,25 @@ def main():
         print("這次全部搜尋失敗，保留上次的資料")
         items = old["videos"]
     else:
+        rules = {c["name"]: c for c in cfg.get("categories", [])}
         by_cat = {}
         for v in sorted(videos.values(), key=lambda v: v["views"], reverse=True):
+            rule = rules.get(v["cat"], {})
+            if rule.get("max_days") and v.get("published"):
+                if v["published"] < (now - timedelta(days=rule["max_days"])).date().isoformat():
+                    continue   # 太舊的不要
+            v["tw"] = bool(rule.get("prefer") and re.search(rule["prefer"], v["title"], re.I))
             by_cat.setdefault(v["cat"], []).append(v)
+        # 有 prefer 的分類：台灣的排前面
+        for name, lst in by_cat.items():
+            lst.sort(key=lambda v: (not v.get("tw"), -v["views"]))
         items = [v for lst in by_cat.values() for v in lst[:PER_CAT]]
 
     news = events(cfg, old.get("events", []), now)
 
     DATA_FILE.parent.mkdir(exist_ok=True)
-    DATA_FILE.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "videos": items,
+    DATA_FILE.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "config": cfg_hash,
+                                     "videos": items,
                                      "events": news}, ensure_ascii=False, indent=0), encoding="utf-8")
     payload = json.dumps({"cats": [{"name": c["name"], "icon": c.get("icon", "🎄")}
                                    for c in cfg.get("categories", [])], "videos": items,
