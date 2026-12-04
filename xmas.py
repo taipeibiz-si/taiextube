@@ -161,8 +161,11 @@ def find_city(title):
 def events(cfg, old, now):
     """「活動情報」：用 Google 新聞找台灣各地的聖誕市集、點燈、大餐消息。"""
     must = re.compile(cfg.get("events_must", "聖誕|耶誕"), re.I)
-    bad = [w.lower() for w in cfg.get("exclude", [])]
-    merged = {e["link"]: {**e, "city": find_city(e["title"])} for e in old}
+    bad = [w.lower() for w in cfg.get("exclude", []) + cfg.get("events_exclude", [])]
+    def ok(title, src):
+        text = (title + " " + src).lower()
+        return must.search(title) and not any(w in text for w in bad)
+    merged = {e["link"]: {**e, "city": find_city(e["title"])} for e in old if ok(e["title"], e.get("source", ""))}
     for url in cfg.get("events", []):
         raw = fetch(url, tries=2)
         if not raw:
@@ -182,7 +185,7 @@ def events(cfg, old, now):
                 when = parsedate_to_datetime(it.findtext("pubDate")).astimezone(TW)
             except Exception:
                 continue
-            if not title or not link or not must.search(title) or any(w in title.lower() for w in bad):
+            if not title or not link or not ok(title, src):
                 continue
             merged.setdefault(link, {"title": title, "link": link, "source": src,
                                      "time": when.isoformat(timespec="minutes"),
