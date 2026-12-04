@@ -1,6 +1,90 @@
 {
  "news": [
   {
+   "title": "美11月非農就業意外減少6000人 分析師仍預期Fed升息1碼",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5663504",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-12-04T22:33:47+08:00"
+  },
+  {
+   "title": "AI熱潮助攻！全球億萬富豪財富、人數雙創新高 亞洲最多",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5663500",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-12-04T22:30:01+08:00"
+  },
+  {
+   "title": "美股三大指数涨跌不一，纳指日内跌幅达1.72%",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUX2lQYTlFLUdlY1VwbElNaUtyWmlwOW5ydUlmandPU0Q1WEs0YU1zeWlEM0ZxY3Y0akN3RlIxX0FLMWVrVVlLd2hKSXViUnJaS3ZwRXB0Z1BxY3FlbnFySnpuMmpqQQ?oc=5",
+   "source": "TradingView",
+   "tag": "美股",
+   "time": "2026-12-04T22:30:00+08:00"
+  },
+  {
+   "title": "美國證管會控告Freedom Holding與執行長Turlov，指其虛構美股交易，股價重挫40%",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPN3lkSTU5Tm1RSHpjbmtWOWtGOS1NRWpQSDV5UG1uY2QyTUw1YTFQbWRhaS1NblFObnVMTkJOWUZOUlYxeDV0YVdveHhZa25QcVNlTzNfSXRtUUlhcTdaMFZmUjFfa3diQWJMN3lvUUJyY2UwbHBiT2x3?oc=5",
+   "source": "BigGo 財經",
+   "tag": "美股",
+   "time": "2026-12-04T22:25:00+08:00"
+  },
+  {
+   "title": "快戒掉！以為省錢其實更敗家 這1習慣正在掏空你的退休金",
+   "link": "https://ec.ltn.com.tw/article/breakingnews/5663502",
+   "source": "自由財經",
+   "tag": "財經",
+   "time": "2026-12-04T22:24:05+08:00"
+  },
+  {
+   "title": "SUPERPLANET (SUPA)營收盈餘歷史走勢 | 基本分析 - CMoney 美股股市",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2X0wtMW9iTk9HeEpHTkRKY0ZCRnYxWlRzbUtZOGNoanR0NkZzTF9uVFBxY0ZOZ3ljTVYxSF9laG45eTZ1cVlSN1pEZHpkbUJoM3JNWmZn?oc=5",
+   "source": "CMoney",
+   "tag": "美股",
+   "time": "2026-12-04T22:18:03+08:00"
+  },
+  {
+   "title": "SUPERPLANET (SUPA)股價行情技術分析 | 個股分析 - CMoney 美股股市",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qVUh4QWRrYkZFN3lSUEtNSTBaSllVcFh5UHQzNnZfRXJpclYxVEJIM1VLR256aWZhREdueVA5aXdaY09hd2hmVTZuTV9DaTI1dlNSdk93?oc=5",
+   "source": "CMoney",
+   "tag": "美股",
+   "time": "2026-12-04T22:17:49+08:00"
+  },
+  {
+   "title": "SUPERPLANET (SUPA)資產負債表歷史明細 | 財務報表 - CMoney 美股股市",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zMUNuOEVqel91VGJoTURLenNaR01TelNla3dmckJhWUstZG9FalV1aWU3NWhyQ2NtUENtMVhXRmY0SDFnbTdSbmZ2QTBqbGZxbERhTFNn?oc=5",
+   "source": "CMoney",
+   "tag": "美股",
+   "time": "2026-12-04T22:17:02+08:00"
+  },
+  {
+   "title": "台股暴跌1079點！投信竟狂買00878「這檔」新兵 5天瘋搶25.51萬張",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBORjMwbVJqZnMwT014b0lYUWYySTVkY3pEYlJ6M09jNnhaQ3JZRXVuMXdBT3A1Yi1jS2pzWHN0NUcyUG9NZ2JuZ0VoQXE5RXR3cU91dDFmdHQ?oc=5",
+   "source": "自由時報",
+   "tag": "台股",
+   "time": "2026-12-04T22:16:35+08:00"
+  },
+  {
+   "title": "【美股盤前】史上最大訂單？Terafab傳擬砸400億美元 下訂艾司摩爾EUV",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQeGZKQnkzdGg3ZDcxd0l5UXlLb29FZ0J6RHVGRzktVWlWQ3RMTERwVnBOSEZSeGFJMU02M0RyMURSVnNjSll6OFhsRG1laTRiQWxWZG9JbElLVHI4Q0xjX0YyZmtHTWpjZDIxalprQ2VGYnZDVnFoVVFvUnQ3VHRkSlhfTDUwVEZXclhwVjJXNE5mYko5YS02Mm5iVHZFRmZKN1ZDMEtVVDJIQ194ZERqZUlrcFlseTNIX3FlVEozLWozdXc2QmxxejA3OGVkQzlpQXZoUm03dkR6dU5taFEtOTJVclQ1TDFBS1pMalIzYWRjRUI3TkwwcDBialNQYW1aVkkwTXh0cHVISW9wYlphcDd2YnVTZzROVDJHTTN4SmU4ZjQtek10TFJ1VEZPVlQ1dmdZeTR4LVZyUVVicTJSOTNKSUIwMFdXUWtNeXYwbmdRdENiWll3WS1EOTc4OHhWdF9GNjlETzBob1hTdTNILQ?oc=5",
+   "source": "Yahoo新聞",
+   "tag": "美股",
+   "time": "2026-12-04T22:15:00+08:00"
+  },
+  {
+   "title": "SUPERPLANET (SUPA)現金流量表歷史明細 | 財務報表 - CMoney 美股股市",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93Rm5PeG5DY25vYmhPLThKOF9BNHBfMmtUdjU0ZGFPX2ZpNjZrNkk5R2lZM0dsMjB5ZFViYkZKdzhlQm5na3Q3UDV1WmQ3Nk5hcWwxWmRR?oc=5",
+   "source": "CMoney",
+   "tag": "美股",
+   "time": "2026-12-04T22:11:55+08:00"
+  },
+  {
+   "title": "黃仁勳被「拷問」帶衰台股？前國家基金操盤手：明年這時仍有機會挑戰5萬點 | 許恩祐 | 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DZlYwN2pod2M4MkFpX2ladUc5cnZQNnQ4X0k1ZERDYjRDWkpXWV9yZklMWWRNeko1M0JxRWExR0F3cjJmeFh5Wm5naUFoUQ?oc=5",
+   "source": "風傳媒",
+   "tag": "台股",
+   "time": "2026-12-04T22:02:00+08:00"
+  },
+  {
    "title": "老黃麻煩大了？遭控國會作證說謊 美議員撂話：這是重罪",
    "link": "https://ec.ltn.com.tw/article/breakingnews/5663423",
    "source": "自由財經",
@@ -13,6 +97,13 @@
    "source": "自由財經",
    "tag": "財經",
    "time": "2026-12-04T21:57:59+08:00"
+  },
+  {
+   "title": "美國11月非農就業人數意外減少6千人 失業率降至4%",
+   "link": "https://www.cna.com.tw/news/aopl/202612040305.aspx",
+   "source": "中央社財經",
+   "tag": "財經",
+   "time": "2026-12-04T21:56:55+08:00"
   },
   {
    "title": "川普參與台積電亞利桑那新廠動土典禮 傳黃仁勳將缺席",
@@ -64,6 +155,13 @@
    "time": "2026-12-04T21:29:09+08:00"
   },
   {
+   "title": "因應長期資金規劃 華新董事會通過處分華邦電3萬張",
+   "link": "https://www.cna.com.tw/news/afe/202612040290.aspx",
+   "source": "中央社財經",
+   "tag": "財經",
+   "time": "2026-12-04T21:16:19+08:00"
+  },
+  {
    "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列 聯一光處置期間到15日",
    "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPMWp1T2doVy1WS1BOWTdrb3lvQ05WT0dwSGpMb2RGUjl2aEc0bzR6eEt6TUlQTE9Sd2YzUWRmNGlzYjJ5NUx5MW5jb1BxdGFxeFRqYndKcXU4YzNCZDRkZXYxV3lJdFhjSldaVVVHMDR0Q2M5U2p0UXJIdzJFaGpXMzBQNHdYQnZidG9xaDdjcXFVZGdyanBuTjA2T3Q5MUpVMk9jRnhZMmdncmNiNDNjZHNZV0dQd2ptREtUX0pGR2JBMWowSm1fdDNLN3RmM3NSV1EtUkxPYWo0Y3RPQm5hVllBNXNkTlE0UWxoQnR0Q1lBZ2VwdmE5M1o1ZkJ3NU5POF81Qll3dWZqdE9ZRGFOY2Q5WmhwemJnQUw4RHpqQ0ZNMG5SZFNzYTA3YXZqQVZINWZfRUlJVVdmelJfSFA4NEJyTHItQkxHSVhCR2k0S0R5Y1M4N0E?oc=5",
    "source": "Yahoo股市",
@@ -78,6 +176,13 @@
    "time": "2026-12-04T21:15:00+08:00"
   },
   {
+   "title": "台糖橋頭住宅暫緩租給外籍員工 空屋優先供在地青年",
+   "link": "https://www.cna.com.tw/news/afe/202612040289.aspx",
+   "source": "中央社財經",
+   "tag": "財經",
+   "time": "2026-12-04T21:13:16+08:00"
+  },
+  {
    "title": "台新新光董座吳東亮邀英國、法國等駐台代表 參與點燈祝福",
    "link": "https://ec.ltn.com.tw/article/breakingnews/5663444",
    "source": "自由財經",
@@ -90,6 +195,13 @@
    "source": "Yahoo股市",
    "tag": "台股",
    "time": "2026-12-04T21:06:37+08:00"
+  },
+  {
+   "title": "OpenAI營收踩剎車…那斯達克疲弱台指期夜盤逆勢翻紅| 權證期貨| 股市",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MaFlYUVFXeXJ5am0yMGhVYkhjNDdES3JVZnJ0cnp5ZnVCd3VYeWhadmk5RTNrWmlGTnlTOXFISFFIMGFRZ3BHY0xiaGF2Nm1y?oc=5",
+   "source": "UDN",
+   "tag": "台股",
+   "time": "2026-12-04T21:04:08+08:00"
   },
   {
    "title": "台股單日重挫千點｜新聞事件整理與重點摘要",
@@ -132,6 +244,13 @@
    "source": "CMoney",
    "tag": "美股",
    "time": "2026-12-04T20:50:09+08:00"
+  },
+  {
+   "title": "今日最夯 ETF／台股重挫1,079點 00686R 逆勢漲3.8%",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDUm5ZQ1I0dzd4WEoweG4ySlpUWFlCelRiTm9HYjA5RC0zM2NHMFVMMXlkTUkxNkJhbGYwUHlSRkV4WEdhNDNUeVVrUUdVYllDVUFINGtfQ00?oc=5",
+   "source": "CMoney",
+   "tag": "台股",
+   "time": "2026-12-04T20:49:34+08:00"
   },
   {
    "title": "黃仁勳本周國會應詢落幕 輝達能上車了嗎？投資經理人這樣說",
@@ -293,6 +412,13 @@
    "source": "CMoney投資網誌",
    "tag": "美股",
    "time": "2026-12-04T20:00:37+08:00"
+  },
+  {
+   "title": "川普不挺老黃? 台股跌1079點丟4萬2再破4萬1",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56QXJ6YzJSNjZkbFRyN1hIYUNaNU5qdElxOWFNQjBlZkMzVjBfZVRNMjUyR2hOZWFsazZfMk85RWl2bEU2MXBscmRMR2M1dmVLSml0OThfNzFTam5f?oc=5",
+   "source": "非凡新聞台",
+   "tag": "美股",
+   "time": "2026-12-04T19:53:36+08:00"
   },
   {
    "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
@@ -503,13 +629,6 @@
    "source": "中央社財經",
    "tag": "財經",
    "time": "2026-12-04T18:50:58+08:00"
-  },
-  {
-   "title": "川普不挺老黃? 台股跌1079點丟4萬2再破4萬1",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPa1NJYlotaV9zZEZYT2pSTTdNb2ZBdHBoTnh1Z2pXMndjRUF0aEx4bzNSTjVzNkNmOGdnN0oxNmxPd0tEdXlyNFVLUVkyUEJXTlFhY2ZCa281WTZiX0RyUkRkUENCcFdTVGpEdGJidnU3ajRQSUtKdnhMdVVJcVQzTFRQUmh0ZHdiUERQX0dVMUtHRnJFVHZYTTdWeW5waW5uc0VaVkV1MjdNQlNvN1BOdEZzN0VzRjlaTUtmV3FtaW9ja09ZRGtGWTM4NWtRZktTbjhGaXg1MXRoemhVbjFpV2tnWVg5bWFqNW1mcVpJclhpVm5xSFVfVE1yMkx3NWg1UlZOcW9aSHg0T1huaFJoY2N0RFdSb0pQWFRN?oc=5",
-   "source": "Yahoo股市",
-   "tag": "台股",
-   "time": "2026-12-04T18:49:28+08:00"
   },
   {
    "title": "鴻海向鈺德取得桃園市龜山區華亞二路222號使用權資產，計約3.87億元",
@@ -1135,6 +1254,13 @@
    "time": "2026-12-04T16:59:47+08:00"
   },
   {
+   "title": "〈台股盤後〉台股盤中紅翻黑豬羊變色 重挫1079點失守4萬1千點",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HNTlWQ2ZNcURmOERMQUUwSFh2c2pxR0xwVVZPUlQtZWRUWmhYLWVVY2Uza3J0YUFsMklvS3hKM0NsNnBlallMb3M4WG5rTnVMODhxTE5VdEM3QjZCclZ5b0hRQ08?oc=5",
+   "source": "TradingView",
+   "tag": "台股",
+   "time": "2026-12-04T16:59:20+08:00"
+  },
+  {
    "title": "台積電獲准赴日投資18.8億美元 與Sony合攻影像感測器",
    "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%B2%E5%87%86%E8%B5%B4%E6%97%A5%E6%8A%95%E8%B3%8718-8%E5%84%84%E7%BE%8E%E5%85%83-%E8%88%87sony%E5%90%88%E6%94%BB%E5%BD%B1%E5%83%8F%E6%84%9F%E6%B8%AC%E5%99%A8-085818062.html",
    "source": "Yahoo股市",
@@ -1392,13 +1518,6 @@
    "source": "三立新聞",
    "tag": "台股",
    "time": "2026-12-04T16:13:37+08:00"
-  },
-  {
-   "title": "台股暴跌1079點！投信竟狂買00878「這檔」新兵 5天瘋搶25.51萬張",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PaGhiMElRQndOOFg5UHdjY1ZScFlMUGxMVDJneGN2ZE1iUHVCRGJuei1rY2wxUWFlSjZhOGNvZDJEMDF4anVuRFhiQm9uR3dNMUg2V2t4UlBKajBzaXlz0gFkQVVfeXFMTjJQN3k0M1didEFJT0ExV3pDT2RvdlItS1laRm5mVFpwZXVQaEMwY2ZuOUJWdktKVC1IMVpIR1pCX0ZNamxVZVhQQU9mYjRUT0Rtd1pEZGJJVGtuai1DQXVtcHUxLQ?oc=5",
-   "source": "自由財經",
-   "tag": "台股",
-   "time": "2026-12-04T16:13:12+08:00"
   },
   {
    "title": "展碁11月營收36.28億元年增近4成 連2個月寫新高",
@@ -1938,13 +2057,6 @@
    "source": "Yahoo股市",
    "tag": "台股",
    "time": "2026-12-04T14:43:22+08:00"
-  },
-  {
-   "title": "〈台股盤後〉台股盤中紅翻黑豬羊變色 重挫1079點失守4萬1千點",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41WEdFVmFYMEVaekIzT1NFLVBhY0dlWE5SWl96TDRJbnExU25rcnRfa1Z2SjlHMjN2OXczTl96RXZQM1lWZ3lJdDhpc1F6Wlk?oc=5",
-   "source": "鉅亨網",
-   "tag": "台股",
-   "time": "2026-12-04T14:40:54+08:00"
   },
   {
    "title": "《美股期指》14:30，小道瓊期跌254點，小Nasdaq100期跌649點",
@@ -2806,6 +2918,13 @@
    "source": "旺得富理財網",
    "tag": "美股",
    "time": "2026-12-04T11:56:44+08:00"
+  },
+  {
+   "title": "【美股盤後】科技巨頭示警AI解密、資安股飆漲四大指數道瓊獨跌| 國際",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwTWZqS3BPTWRzb3h4VWwyRGsyYkgxbWJFRUFndTBsUmpWdEZYQlJxa2ZsTkZacEU2UGVoYzJpc2FXR3FLdHhaaHpydmNZWXc0d2J6SFNmU2ZTTWRGWXp6OQ?oc=5",
+   "source": "非凡新聞台",
+   "tag": "美股",
+   "time": "2026-12-04T11:56:22+08:00"
   },
   {
    "title": "[深度] 美股即將開啟通宵交易 華爾街迎來夜班時代",
@@ -4593,6 +4712,13 @@
    "time": "2026-12-04T07:59:26+08:00"
   },
   {
+   "title": "黃仁勳外遇衝擊有限！輝達盤中急殺回穩 台積電ADR震盪翻紅",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUENkRGxmNk9vRjNWTWdtWHJNMjhDclFXVWV5NDZ4Y1BzaFlWaF95MWtqelpvcXU4TEZ2REp4cURoTjNHVEM0QWE2QVBEZzFnN0xjRGsxSkxrUk14ZU1sdVlDNjBqVjZxeTdWM0Qyc19wY0JhM2JQX2lWZDBnWlNmVDBB?oc=5",
+   "source": "壹蘋新聞網",
+   "tag": "美股",
+   "time": "2026-12-04T07:58:00+08:00"
+  },
+  {
    "title": "營收速報 - 2026年12月4日台股中小型公司11月營收一覽（新增96家）",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rdnNCN0lPSlRQa3pUcGJEMmNuZ29rYkxpY0dVTkRyV1J6QVY0UVRiOGVaLVgteXQtT2NvVV9Mc0lkWVZOUE9iblhxd0k3ZmZVN3hqTi1QVjRURWxHcC04ekoyZjc?oc=5",
    "source": "TradingView",
@@ -5473,132 +5599,6 @@
    "source": "udn",
    "tag": "台股",
    "time": "2026-12-04T03:06:32+08:00"
-  },
-  {
-   "title": "台股後市 盯三大指標",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FUTUzTUl5WWxDWmxLVlJBUEt4RGk3UGJNcmpvckZaX1NBNXlmWDVsYldFM3FuN2pHZ1pvQ21jTFdvdHFMdVdaQnlEMkdkNjJm0gFWQVVfeXFMTWRkb2FJc0RfQXhzVjR5amZpOVJrcThTanJ3Uzc0UWRYQV8yRjdOS0U1N3JRUDAtbTgzZG5BaTVWS1R0MWR4cS1fN3c3YUZYbm5TUkVUZFE?oc=5",
-   "source": "UDN",
-   "tag": "台股",
-   "time": "2026-12-04T03:06:32+08:00"
-  },
-  {
-   "title": "台股月線翻揚 年底朝45K挺進",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUU0Z4eVRRWmNwTk53ZjcyZ0tXTVRzSEJ3RGRSeTNSUjNXV0FCMDJSM09lcUphanFnLWVkVWhxeFJpb1BMckEydk1fWGp1N2IyMVVZUERIZ3dQQTBLQ3lr?oc=5",
-   "source": "工商時報",
-   "tag": "台股",
-   "time": "2026-12-04T03:00:00+08:00"
-  },
-  {
-   "title": "台股月線漸穩望築底完成- 日報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sQkk2ZEE0bDc1U19SZjRKV0pWZW1OQUNuVWY3V3BYVVFMSnltS19HcVJneWMwRWF4SW9aVUgtdlNSLUdldVBUZXlkTkN2dzVBMDdPaTZTSTItaDI4Uk9F?oc=5",
-   "source": "工商時報",
-   "tag": "台股",
-   "time": "2026-12-04T03:00:00+08:00"
-  },
-  {
-   "title": "台股震盪海外主題ETF走揚- 日報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6YW85NUlVSnBtblhXMDAxMGluOWhPSTdLMXppMFQzcldocFpsX1hlbnZsN1Mwbk9XNEpjUjdJdE9hbHp4bmRTc3laaEFubDhNSDU2azZuNXBCZG5HWUw4?oc=5",
-   "source": "工商時報",
-   "tag": "台股",
-   "time": "2026-12-04T03:00:00+08:00"
-  },
-  {
-   "title": "台股股災後新主流浮現！投信鎖定16檔強勢股這檔飆漲37.68％居冠- 日報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sUWFyVGR4U3EyNkgyVlgyaDBJeGYycURCOFlrcnRNUUFmdzFTdUhkVThVQUczcTlEQXRjbzVVOHhVZGNnTFdsZXdDQ0ExN1d2MzVrUjVpTHkyNGYxbmhB?oc=5",
-   "source": "工商時報",
-   "tag": "台股",
-   "time": "2026-12-04T03:00:00+08:00"
-  },
-  {
-   "title": "台股高息ETF 9檔規模正成長- 日報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93R3NTMVVpNlVsemE1aENVa2RqT1JzVzd6QzV0SXV6enU5TEdVSmVqVkxfMXptUW1PeTVOM2pBNkl6MG1ESnBFS2g3dW84R3UwdU5YYV92RlhRSkhCaFhF?oc=5",
-   "source": "工商時報",
-   "tag": "台股",
-   "time": "2026-12-04T03:00:00+08:00"
-  },
-  {
-   "title": "壽險台股投報率36.4%",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BSXpZVUxLU2o5WmU1SWtSTHBaRmFRNWUxUDlNMUdzSVRYSDNFSVh0TmdpRXVOdkZ4SXZtTGVyVWlPLVJ2Q0lQbF82S3pIMzhV0gFWQVVfeXFMTkNjSVFwU180RElBRjBBTlgxWE9WQmZ0UjJDVnhyUW5yWlhrV2VqRDFpUElyZE4xRl9mS1RseUFqUTJxY25URGZSdy1zaFgxX3I5b1pFREE?oc=5",
-   "source": "udn",
-   "tag": "台股",
-   "time": "2026-12-04T02:43:57+08:00"
-  },
-  {
-   "title": "台股ETF迎除息潮 009803公布第6次配息",
-   "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1etf%E8%BF%8E%E9%99%A4%E6%81%AF%E6%BD%AE-009803%E5%85%AC%E5%B8%83%E7%AC%AC6%E6%AC%A1%E9%85%8D%E6%81%AF-184101536.html",
-   "source": "Yahoo股市",
-   "tag": "台股",
-   "time": "2026-12-04T02:41:01+08:00"
-  },
-  {
-   "title": "股神巴菲特96歲辭世 美股回檔之際留給投資人的長線智慧",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQcWxhSi1LbkhkUWdGbjRJTW9lbTgwZ2NjcGR5R1IxbS1peGRNaHdvQzN4N0gwb1JRNEJxaG9fSWN6cl9JTUQ1VHVHMDdVbXhCd29GZm5INTZnS1pKS1VkckFRRXdfaFd2UWdQNWdZNnhYN1U5UmF6dG91WEtjX3NMejJZOWhJVThiM1Y2dTNwS0FDR0wxOW55blhJT18xdFl4c2ctWUFjRkxxLXdTc2dYZWxQMGtRYVpBdXZ3NUc0bHRieVo4RWd3TEUzUlJYcjE2aGtKNVd0NWlhWDhJQWswWE1adVlUR2xsSVVTUUNRWDdGa09SWWdsSGdyQjRhYXpfLUtqVF9vUWJqQl96eDZXTG4xVkxOdkt3RElpSkFDcVoyNl9ZWTZUblRkWl9RQ1d5VU5sZ2NvSkVIRV9KUzhSU0dHVU9KeTd0Q1VyeTN4UzVITWdUeVVoREZsV1I0RE1IOWlZUFpha0JBSXJjRGZ0R2RzdzVzc3BkRDlSbW1YcmdOUXlFYXc?oc=5",
-   "source": "商傳媒",
-   "tag": "美股",
-   "time": "2026-12-04T02:35:32+08:00"
-  },
-  {
-   "title": "更新：市場關注輝達行政總裁於參議院作證美股午後表現不一美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPODhWM21lakptZFJkb1c4MHN6YVVkWWxQMHZQSk1KcG5UWXB5Y0VETE51TXg5dmFQOTV1T3FfZFlLeHVjRVllby1XaTBjRUFNMzlBNElTWjMwcF9LYkZIY19mWWtWUTlLbnU3eDEzMkp6R0FDcUd4QTJIYmc5VHRTMkhWTlFGZURiZk1F?oc=5",
-   "source": "AAstocks",
-   "tag": "美股",
-   "time": "2026-12-04T02:28:00+08:00"
-  },
-  {
-   "title": "台股週狂飆3274點 它飆逾21％成最大贏家！",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZjNVa08wM0RoaXc1NmhSeDJScVZhelI3bnloc1psZm5SNVd2MzQtQnVzaDRYTzFaVERzekdGWlFVSldhSHhZR2x6MG5uQUEzR3VSWE5zT21CaGUwY2Y4TWpxQ3dOa2xBRHE0Y2VQWm5rUDgyb1IwMlg2UF95ekdwN2RZM0xrT2tUNDN0YUl3ZjBKV2ctT1piQmZwMzFpWU9QYTJyNHlrWHd0Y3FyTDVFU2VSWktrb2JUX2p3cFg1cFZ2V09rc3lYR01VUlFxSWZ1ODJjVXBXd2pDOUFyTlc0YkFjZU9tOVlIR3ZTVU9lWmRSNVNzUEc3NDd3b0prWURaOG5BcDJ3?oc=5",
-   "source": "Yahoo新聞",
-   "tag": "台股",
-   "time": "2026-12-04T02:27:00+08:00"
-  },
-  {
-   "title": "「大空頭」艾斯曼看2027：美股回調難免，緊抱SPY、敢衝再加QQQ",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWDZLSkdLeTl6M2xXWlNJbmRobkhWVUlOdS1nOTh4M1hndTBHN01EMFUydGd4NlozZHI0c3Uxb3R5X3Q4Zl8xeEUxcG5qMFNSOUd1aGtxbHlxbktPR2JfTTY3bllic19PdVplRm1TeU5hUmJTck9oRXpR?oc=5",
-   "source": "BigGo 財經",
-   "tag": "美股",
-   "time": "2026-12-04T02:25:00+08:00"
-  },
-  {
-   "title": "歐股收盤近乎持平 倫敦FTSE 100指數續創新高",
-   "link": "https://ec.ltn.com.tw/article/breakingnews/5662462",
-   "source": "自由財經",
-   "tag": "財經",
-   "time": "2026-12-04T02:21:03+08:00"
-  },
-  {
-   "title": "討論牆 | 那指費半走弱影響台股！早盤震盪走低下跌217點 台積電開2300元",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsXzRFeG9lZ3R3Q0RTc2drVVZ5MDFidFNJQjFQd0NWNVoxMC1UcVJFX0xKWE9sVkpURnlyQ21McHVZTFI3VmxMOW9zU096YU1ibm9EZDRLeXAtaElpVDQtWXlkZlc?oc=5",
-   "source": "LINE TODAY",
-   "tag": "美股",
-   "time": "2026-12-04T02:13:33+08:00"
-  },
-  {
-   "title": "投資想穩紮穩打？台股高息ETF 穩健型投資人不可錯過| 存股族愛ETF | 股市",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44cWhsSWpZZTVpdEdQTkxUWDFVbW9nQlBqMTVSYnBTVk52Rm9ONm1OUDVrYVJ6NmNsMWczVmhkVkxRX1JrV00yQVpNT2lHZ1c0SnROZHFQeDVqdmlKdjlXZWJzbFE3NlViVzFkd19ybnZpNC1q?oc=5",
-   "source": "udn",
-   "tag": "台股",
-   "time": "2026-12-04T02:10:22+08:00"
-  },
-  {
-   "title": "【即時新聞】美股Roundhill羅素2000掩護性買權ETF(RDTE)宣布發放每週配息，每股發放0.113美元！",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPMVVfVjZzQWRldDlQVDJIaEQ3c0JGZkhvNnpwM2RvaVBDWDBreXU5YzFYSmVLaTVoLTNxRy1JV0Q1R0JZZlFXTnZSVGxQTmQ3TUpwME03elY?oc=5",
-   "source": "CMoney",
-   "tag": "美股",
-   "time": "2026-12-04T02:08:35+08:00"
-  },
-  {
-   "title": "討論牆 | AI股賣壓再起，費半跌2.59%，台指期夜盤逆勢漲277點",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tMVNYcW1OS1dfTEt4d0NXOWlXTlFzcVc3YzBUaThzbkxiVFFpNWFHQlhlVmRrVmZ3SWN2bXlkRTV5YlVZbTlMX3huSl8xYm5tQ2RhU0xBdDJ5NTEtR2tOOTBaeTM?oc=5",
-   "source": "LINE TODAY",
-   "tag": "美股",
-   "time": "2026-12-04T02:07:32+08:00"
-  },
-  {
-   "title": "台股反攻42,000點主動式ETF績效超車大盤| 存股族愛ETF | 股市",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjUFVUME5GUEU1Z2dPZy1KSlZDM1BPZUctYU9EYk10N0E3X1Z2OFRsdmMxOEotajdac1pjUHpWc0VBNHBJaXRYMHBHUDhROU4zNUQ0eHRkMmJfdDJXSGFaLU9ad2g1bmNjUG5EM2lEaXJrR19N?oc=5",
-   "source": "udn",
-   "tag": "台股",
-   "time": "2026-12-04T02:05:39+08:00"
   }
  ],
  "blogs": [
@@ -10826,38 +10826,6 @@
    "source": "CMoney投資網誌",
    "tag": "費半",
    "time": "2026-12-01T22:44:57+08:00",
-   "firm": ""
-  },
-  {
-   "title": "【22:39 即時新聞】Celsius (CELH) 盤中飆漲逾5%：技術指標止跌回升、短線企圖明顯",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVNNX1lJUDJTdHFILUZsT05aU3FpWF90S2dmMXliaVBaREhyWnEwdjBFWC1haC1Lc1JUWWFJQWt2OFlBdWVaT0Z6TGYxa0owUHRrNDZVcXk5dFlQaUpCVEhWNEVDd3F5OTNEdEV5TDc2YU5nUUR0aU1iVktXZlZSbFF1WjBtMGtEMjVGb0RB?oc=5",
-   "source": "CMoney投資網誌",
-   "tag": "費半",
-   "time": "2026-12-01T22:39:31+08:00",
-   "firm": ""
-  },
-  {
-   "title": "【22:34 即時新聞】10x Genomics(TXG) 盤中勁揚逾5% KD、MACD背離收斂 技術面止跌訊號浮現",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZjNwM25RNEx3OFJYZEEtMXNSa1ZPWl9fUExrU1Via2JsUEg3RzByNzR6OE1NQVV1cW92UnRKWjM5QUttMzNHQ09XVDhvQm1veUFETXFaeTA3YlhhZ05vRERDMEI5T21BMVFTNlFaT1BlQWl5VVpCZkxBWk0zcnFySlpyVF9tcVlBVk5keGc5QTlHNTFxaE1KWFpaVDZwUlgxX3p4akpDRGp6MVZQcEs5SXFaaHp2czE1blpXSjdrTnJVNG1fdGFiVU44UkFhV28?oc=5",
-   "source": "CMoney投資網誌",
-   "tag": "費半",
-   "time": "2026-12-01T22:34:06+08:00",
-   "firm": ""
-  },
-  {
-   "title": "【22:30 即時新聞】Vicor(VICR) 盤中大漲逾11% KD反彈、MACD收斂帶動技術面回穩",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMURUU2hITE5ZdG5TbUU2VVd5bUVRdUdtYXVWdEN4YkU4bUYxUDJScFYzRHRWWTVReW1CdkQ5dmF2QXhzUU1WWGJGQ3l2Rmx5Q3VDU2d0QjJldmxfNlRmVmN3T0kteU1jNktZOXR1RGZGcXQ2aW1XR0VPejVodGMzdll3OS1CdW1lcDdzTDZ3?oc=5",
-   "source": "CMoney投資網誌",
-   "tag": "費半",
-   "time": "2026-12-01T22:31:42+08:00",
-   "firm": ""
-  },
-  {
-   "title": "【22:30 即時新聞】Remitly Global(RELY) 盤中飆漲近7% K 值急攻、MACD收斂帶動技術性反彈",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb3BhdmxuUHc3bTFJTzUxS2JmdEkxRy1FSG1CV2dQMnpITlpxY01iQXVIOS1FTHd6S3hIVldXNExfVnlCT3dnR0haZ0pzQTRuaVlIdkh1amlNX2VFOURIMVR6aUsyNWJWcVE5bU5OYXBqX2JpRFI3cXpJb2VVWDR2T1dpV2RzRG42bjh3Snp3?oc=5",
-   "source": "CMoney投資網誌",
-   "tag": "費半",
-   "time": "2026-12-01T22:30:23+08:00",
    "firm": ""
   }
  ]
