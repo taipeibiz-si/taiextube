@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>聖誕特輯Tube 🎄</title>
+<meta name="description" content="熱門聖誕歌、聖誕音樂、台灣聖誕市集美食與景點影片，一頁看完">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d2118; --bg2:#123026; --panel:#173a2e; --ink:#fbf5e9; --muted:#b9c9bd; --line:#2a5544;
+  --red:#d7263d; --gold:#f2c14e; --chip:#1e4637;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:radial-gradient(1200px 600px at 50% -200px,#1f4a3a 0%,var(--bg) 60%) fixed,var(--bg);
+  color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.45;min-height:100vh}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px;position:relative;z-index:2}
+header{padding:22px 0 8px;text-align:center}
+.logo{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,5vw,46px);margin:0;letter-spacing:.04em}
+.logo span{color:var(--gold)}
+.logo em{font-style:normal;color:var(--red)}
+.count{margin:6px auto 0;display:inline-flex;gap:10px;align-items:baseline;background:rgba(0,0,0,.25);
+  border:1px solid var(--line);border-radius:999px;padding:6px 18px;font-size:15px;color:var(--muted)}
+.count b{font-size:28px;color:var(--gold);font-weight:900}
+.topbtns{position:absolute;right:16px;top:18px;display:flex;gap:6px}
+.btn{border:1px solid var(--line);background:rgba(0,0,0,.25);color:var(--ink);border-radius:8px;padding:5px 10px;
+  font:inherit;font-size:13px;cursor:pointer;text-decoration:none;white-space:nowrap}
+@media (max-width:700px){.topbtns{position:static;justify-content:center;margin-bottom:10px}}
+.lights{height:14px;margin:14px 0 4px;background:
+  radial-gradient(circle,var(--red) 4px,transparent 5px) 0 0/48px 14px,
+  radial-gradient(circle,var(--gold) 4px,transparent 5px) 16px 0/48px 14px,
+  radial-gradient(circle,#4cc38a 4px,transparent 5px) 32px 0/48px 14px;opacity:.9;animation:blink 2.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.45}}
+@media (prefers-reduced-motion:reduce){.lights{animation:none}}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;
+  padding:8px 16px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.tabs button.on{background:var(--red);border-color:var(--red)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:4px 0 10px}
+.tools input{flex:1;min-width:200px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:none;background:var(--bg2);color:var(--muted);padding:9px 14px;font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--gold);color:#2b1d00;font-weight:700}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}
+.chip{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#2b1d00;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding-bottom:30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.watched{opacity:.6}
+.thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#000;border:none;padding:0;cursor:pointer}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.dur{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;padding:1px 6px;border-radius:4px}
+.rank{position:absolute;left:6px;top:6px;background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:1px 8px;border-radius:6px}
+.body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.title{font-weight:700;font-size:15px;cursor:pointer;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ch{color:var(--muted);font-size:13px}
+.meta{display:flex;gap:6px;flex-wrap:wrap;font-size:12px}
+.pill{background:var(--chip);color:var(--muted);border-radius:6px;padding:1px 7px}
+.acts{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.acts button,.acts a{flex:1;text-align:center;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:5px 0;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
+.acts .on{background:var(--gold);color:#2b1d00;border-color:var(--gold)}
+.empty{color:var(--muted);text-align:center;padding:50px 0}
+.more{display:block;margin:0 auto 30px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:10px 28px;font:inherit;font-weight:700;cursor:pointer}
+.events{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:30px}
+.ev{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:9px 14px;border-top:1px solid var(--line);font-size:15px}
+.ev:first-child{border-top:none}
+.ev time{color:var(--muted);font-size:12px;padding-top:3px}
+.ev a{color:var(--ink);text-decoration:none}
+.ev a:visited{color:var(--muted)}
+.ev a:hover{text-decoration:underline}
+.city{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:700;border-radius:5px;padding:0 6px;margin-right:6px;vertical-align:2px}
+.src{color:var(--muted);font-size:12px;margin-left:6px}
+dialog{border:none;padding:0;border-radius:14px;background:var(--panel);color:var(--ink);width:min(960px,96vw);max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.player{aspect-ratio:16/9;background:#000}
+.player iframe{width:100%;height:100%;border:0;display:block}
+.dbody{padding:12px 16px 16px}
+.dbody h3{margin:0 0 4px;font-size:17px}
+.ytlink{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--gold);text-decoration:none}
+.close{float:right;border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:4px 12px;font:inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:18px 0 34px;position:relative;z-index:2}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="wrap">
+  <div class="topbtns">
+    <button class="btn" id="snowBtn">❄ 下雪</button>
+    <a class="btn" href="./">🎬 台股Tube</a>
+  </div>
+  <header>
+    <h1 class="logo">🎄 <em>聖誕</em>特輯<span>Tube</span></h1>
+    <div class="count" id="count"></div>
+    <div class="lights" aria-hidden="true"></div>
+  </header>
+
+  <nav class="tabs" id="tabs"></nav>
+  <div class="tools" id="tools">
+    <input id="q" type="search" placeholder="搜尋歌名、歌手、城市，例如：Mariah、熱紅酒、台中">
+    <div class="seg" id="sort">
+      <button data-sort="hot" class="on">🔥 最熱門</button>
+      <button data-sort="new">🆕 最新</button>
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <main id="main"></main>
+</div>
+
+<footer>
+  <div class="wrap">
+    影片來自 YouTube 公開搜尋結果，活動情報來自 Google 新聞，每 3 小時更新一次，點進去會連到原網站，版權屬於原作者。
+    活動時間、地點請以主辦單位公告為準。最後更新：<span id="updated"></span><br>
+    🎅 祝你聖誕快樂、新年發大財！
+  </div>
+</footer>
+
+<dialog id="dlg">
+  <div class="player" id="player"></div>
+  <div class="dbody">
+    <button class="close" id="close">關閉</button>
+    <h3 id="dtitle"></h3>
+    <div class="ch" id="dch"></div>
+    <a class="ytlink" id="dyt" href="#" target="_blank" rel="noopener">▶ 播不出來？到 YouTube 看</a>
+  </div>
+</dialog>
+
+<script>
+const DATA = __DATA__;
+const UPDATED = "__UPDATED__";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k, d){ try{ const v = JSON.parse(localStorage.getItem(k)); return v ?? d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+let later = new Set(store.get("xmas_later", [])), watched = new Set(store.get("xmas_watched", []));
+const TABS = [...DATA.cats.map(c => ({key:c.name, label:c.icon + " " + c.name})),
+              {key:"events", label:"📍 活動情報"}, {key:"later", label:"🔖 稍後觀看"}];
+let state = {tab: TABS[0].key, sort:"hot", q:"", chip:"全部", shown:48};
+$("updated").textContent = UPDATED;
+
+// ── 倒數 ──
+(function(){
+  const now = new Date(), y = now.getFullYear();
+  const xmas = new Date(y, 11, 25), eve = new Date(y, 11, 24), ny = new Date(now.getMonth()===0 ? y : y+1, 0, 1);
+  const days = d => Math.ceil((d - new Date(y, now.getMonth(), now.getDate())) / 864e5);
+  let html;
+  if(now.getMonth()===11 && now.getDate()===24) html = "🌟 今天是<b>平安夜</b>";
+  else if(now.getMonth()===11 && now.getDate()===25) html = "🎅 <b>聖誕快樂！</b>Merry Christmas";
+  else if(now < eve) html = `距離聖誕節還有 <b>${days(xmas)}</b> 天`;
+  else if(now.getMonth()===0 && now.getDate()<=6) html = "🎆 <b>新年快樂！</b>";
+  else html = `距離新年還有 <b>${days(ny)}</b> 天`;
+  $("count").innerHTML = html;
+})();
+
+// ── 下雪 ──
+const cvs = $("snow"), ctx = cvs.getContext("2d");
+let flakes = [], snowing = store.get("xmas_snow", !matchMedia("(prefers-reduced-motion: reduce)").matches), raf = 0;
+function resize(){ cvs.width = innerWidth * devicePixelRatio; cvs.height = innerHeight * devicePixelRatio; }
+function initFlakes(){
+  const n = Math.min(90, Math.round(innerWidth / 14));
+  flakes = Array.from({length:n}, () => ({x:Math.random(), y:Math.random(), r:1 + Math.random()*2.6,
+    s:.0006 + Math.random()*.0014, w:Math.random()*6.28}));
+}
+function tick(){
+  ctx.clearRect(0,0,cvs.width,cvs.height);
+  ctx.fillStyle = "rgba(255,255,255,.85)";
+  for(const f of flakes){
+    f.y += f.s; f.w += .01; f.x += Math.sin(f.w) * .0004;
+    if(f.y > 1.02){ f.y = -.02; f.x = Math.random(); }
+    ctx.beginPath(); ctx.arc(f.x*cvs.width, f.y*cvs.height, f.r*devicePixelRatio, 0, 6.29); ctx.fill();
+  }
+  raf = requestAnimationFrame(tick);
+}
+function setSnow(on){
+  snowing = on; store.set("xmas_snow", on);
+  $("snowBtn").textContent = on ? "❄ 停止下雪" : "❄ 下雪";
+  cancelAnimationFrame(raf); ctx.clearRect(0,0,cvs.width,cvs.height);
+  if(on){ resize(); initFlakes(); tick(); }
+}
+addEventListener("resize", () => { if(snowing){ resize(); initFlakes(); } });
+document.addEventListener("visibilitychange", () => { if(!snowing) return; if(document.hidden) cancelAnimationFrame(raf); else tick(); });
+$("snowBtn").onclick = () => setSnow(!snowing);
+setSnow(snowing);
+
+// ── 影片 ──
+const fmtViews = n => !n ? "" : n >= 1e8 ? (n/1e8).toFixed(1)+" 億次觀看" : n >= 1e4 ? Math.round(n/1e4).toLocaleString()+" 萬次觀看" : n.toLocaleString()+" 次觀看";
+const fmtDur = s => { const h = Math.floor(s/3600), m = Math.floor(s%3600/60), x = String(s%60).padStart(2,"0");
+  return h ? `${h}:${String(m).padStart(2,"0")}:${x}` : `${m}:${x}`; };
+const ago = d => { if(!d) return ""; const n = Math.round((Date.now() - new Date(d)) / 864e5);
+  return n <= 0 ? "今天" : n < 30 ? n + " 天前" : n < 365 ? Math.round(n/30) + " 個月前" : Math.round(n/365) + " 年前"; };
+
+function drawTabs(){
+  $("tabs").innerHTML = TABS.map(t => `<button data-tab="${esc(t.key)}" class="${t.key===state.tab?"on":""}">${esc(t.label)}</button>`).join("");
+  $("sort").style.display = state.tab==="events" ? "none" : "";
+}
+
+function videoList(){
+  let arr = state.tab==="later" ? DATA.videos.filter(v => later.has(v.id)) : DATA.videos.filter(v => v.cat===state.tab);
+  if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(v => (v.title+" "+v.channel).toLowerCase().includes(q)); }
+  return arr.slice().sort(state.sort==="new" ? (a,b) => (b.published||"").localeCompare(a.published||"") || b.views-a.views
+                                              : (a,b) => b.views - a.views);
+}
+
+function card(v, i){
+  return `<article class="card ${watched.has(v.id)?"watched":""}">
+    <button class="thumb" data-play="${v.id}" aria-label="播放 ${esc(v.title)}">
+      <img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="">
+      ${state.sort==="hot" && i < 10 && state.tab!=="later" ? `<span class="rank">#${i+1}</span>` : ""}
+      ${v.sec ? `<span class="dur">${fmtDur(v.sec)}</span>` : ""}
+    </button>
+    <div class="body">
+      <div class="title" data-play="${v.id}">${esc(v.title)}</div>
+      <div class="ch">${esc(v.channel)}</div>
+      <div class="meta">
+        ${v.views ? `<span class="pill">${fmtViews(v.views)}</span>` : ""}
+        ${v.published ? `<span class="pill">${ago(v.published)}</span>` : ""}
+      </div>
+      <div class="acts">
+        <button data-later="${v.id}" class="${later.has(v.id)?"on":""}">${later.has(v.id)?"已加入":"稍後觀看"}</button>
+        <a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">YouTube 開啟</a>
+      </div>
+    </div>
+  </article>`;
+}
+
+function drawEvents(){
+  const counts = {};
+  DATA.events.forEach(e => { if(e.city) counts[e.city] = (counts[e.city]||0) + 1; });
+  const cities = Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);
+  if(state.chip!=="全部" && !cities.includes(state.chip)) state.chip = "全部";
+  $("chips").innerHTML = ["全部", ...cities].map(c =>
+    `<button class="chip ${c===state.chip?"on":""}" data-chip="${esc(c)}">${c==="全部"?"🇹🇼 全台":"📍 "+esc(c)+" "+counts[c]}</button>`).join("");
+  let arr = DATA.events;
+  if(state.chip!=="全部") arr = arr.filter(e => e.city===state.chip);
+  if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(e => (e.title+" "+e.source+" "+e.city).toLowerCase().includes(q)); }
+  const rows = arr.slice(0, state.shown * 3).map(e => {
+    const d = new Date(e.time);
+    return `<div class="ev"><time>${d.getMonth()+1}/${d.getDate()}</time><span>${e.city?`<span class="city">${esc(e.city)}</span>`:""}<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a><span class="src">${esc(e.source)}</span></span></div>`;
+  }).join("");
+  $("main").innerHTML = rows ? `<div class="events">${rows}</div>` + (arr.length > state.shown*3 ? `<button class="more" id="more">再看更多</button>` : "")
+                             : `<div class="empty">目前還沒有活動消息，晚一點再來看看 🎄</div>`;
+}
+
+function draw(){
+  drawTabs();
+  if(state.tab==="events"){ drawEvents(); return; }
+  $("chips").innerHTML = "";
+  const arr = videoList();
+  const empty = state.tab==="later" ? "還沒有加入稍後觀看的影片" : "找不到符合的影片";
+  $("main").innerHTML = arr.length
+    ? `<div class="grid">${arr.slice(0, state.shown).map(card).join("")}</div>` + (arr.length > state.shown ? `<button class="more" id="more">載入更多</button>` : "")
+    : `<div class="empty">${empty}</div>`;
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-tab],[data-sort],[data-chip],[data-play],[data-later],#more");
+  if(!t) return;
+  if(t.id==="more"){ state.shown += 48; draw(); return; }
+  const d = t.dataset;
+  if(d.tab){ state.tab = d.tab; state.shown = 48; state.chip = "全部"; draw(); scrollTo({top:0}); }
+  else if(d.sort){ state.sort = d.sort; document.querySelectorAll("#sort button").forEach(b => b.classList.toggle("on", b===t)); draw(); }
+  else if(d.chip){ state.chip = d.chip; draw(); }
+  else if(d.play){ openPlayer(d.play); }
+  else if(d.later){ later.has(d.later) ? later.delete(d.later) : later.add(d.later); store.set("xmas_later", [...later]); draw(); }
+});
+$("q").addEventListener("input", e => { state.q = e.target.value.trim(); state.shown = 48; draw(); });
+
+function openPlayer(id){
+  const v = DATA.videos.find(x => x.id===id); if(!v) return;
+  $("player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+  $("dtitle").textContent = v.title;
+  $("dch").textContent = v.channel + (v.views ? " ・ " + fmtViews(v.views) : "");
+  $("dyt").href = "https://www.youtube.com/watch?v=" + id;
+  $("dlg").showModal();
+  if(!watched.has(id)){ watched.add(id); store.set("xmas_watched", [...watched]); }
+}
+function closePlayer(){ $("player").innerHTML = ""; $("dlg").close(); draw(); }
+$("close").onclick = closePlayer;
+$("dlg").addEventListener("click", e => { if(e.target===$("dlg")) closePlayer(); });
+$("dlg").addEventListener("cancel", () => { $("player").innerHTML = ""; setTimeout(draw); });
+
+draw();
+</script>
+</body>
+</html>

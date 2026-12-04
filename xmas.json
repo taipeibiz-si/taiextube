@@ -1,0 +1,90 @@
+{
+  "說明": "聖誕特輯的搜尋設定。每個分類可以有好幾個搜尋關鍵字；min_sec / max_sec 是影片長度限制（秒）。標題一定要符合 must 才會留下，出現 exclude 裡的字就不要。12/1～1/6 才會更新，想全年更新就把 always_on 改成 true。 events 是「活動情報」欄的新聞來源（Google 新聞，最近 30 天），會列出台灣各地聖誕市集、點燈、聖誕大餐的消息。",
+  "always_on": false,
+  "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Jingle|Noel|Navidad|クリスマス|크리스마스|聖夜|平安夜|雪人|麋鹿|Rudolph|Snowman|Mistletoe|Silent Night|Feliz|熱紅酒|薑餅|Gluhwein|Glühwein",
+  "exclude": [
+    "恐怖",
+    "驚悚",
+    "靈異",
+    "車禍",
+    "意外",
+    "死亡",
+    "命案",
+    "18禁",
+    "horror",
+    "scary",
+    "prank",
+    "reaction",
+    "反應"
+  ],
+  "categories": [
+    {
+      "name": "聖誕歌",
+      "icon": "🎵",
+      "max_sec": 600,
+      "queries": [
+        "聖誕歌 MV",
+        "Christmas song official music video",
+        "Christmas songs official video 2026",
+        "中文 聖誕歌",
+        "聖誕歌曲 華語",
+        "Christmas song cover"
+      ]
+    },
+    {
+      "name": "音樂合輯",
+      "icon": "🎶",
+      "min_sec": 1200,
+      "queries": [
+        "Christmas music playlist",
+        "Christmas jazz",
+        "聖誕音樂 合輯",
+        "Christmas piano music"
+      ]
+    },
+    {
+      "name": "市集美食",
+      "icon": "🍷",
+      "queries": [
+        "聖誕市集 台灣 2026",
+        "台北 聖誕市集",
+        "台中 聖誕市集",
+        "高雄 聖誕市集",
+        "台南 聖誕市集",
+        "聖誕市集 美食",
+        "聖誕市集 熱紅酒",
+        "聖誕 大餐 2026",
+        "聖誕 吃到飽 2026",
+        "聖誕 蛋糕 2026"
+      ]
+    },
+    {
+      "name": "景點燈飾",
+      "icon": "🌟",
+      "queries": [
+        "2026 聖誕 景點 台灣",
+        "聖誕樹 2026 點燈",
+        "聖誕 燈飾 2026",
+        "新北 歡樂耶誕城 2026"
+      ]
+    },
+    {
+      "name": "過節好玩",
+      "icon": "🎅",
+      "queries": [
+        "聖誕節 料理",
+        "聖誕 交換禮物",
+        "聖誕 vlog 2026",
+        "聖誕 甜點 做法"
+      ]
+    }
+  ],
+  "events": [
+    "https://news.google.com/rss/search?q=%E8%81%96%E8%AA%95%E5%B8%82%E9%9B%86+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%80%B6%E8%AA%95%E5%B8%82%E9%9B%86+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%81%96%E8%AA%95+%E6%B4%BB%E5%8B%95+2026+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%81%96%E8%AA%95+%E5%A4%A7%E9%A4%90+OR+%E8%81%96%E8%AA%95+%E7%94%9C%E9%BB%9E+OR+%E8%81%96%E8%AA%95+%E8%9B%8B%E7%B3%95+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%80%B6%E8%AA%95%E5%9F%8E+OR+%E8%81%96%E8%AA%95+%E9%BB%9E%E7%87%88+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+  ],
+  "events_must": "聖誕|耶誕|Christmas|X'?mas|熱紅酒|薑餅"
+}
