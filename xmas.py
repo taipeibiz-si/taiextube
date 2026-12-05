@@ -265,6 +265,7 @@ def main():
     for cat in cfg.get("categories", []):
         cat_must = re.compile(cat["must"], re.I) if cat.get("must") else must
         cat_also = re.compile(cat["must_also"], re.I) if cat.get("must_also") else None
+        cat_bad = bad + [w.lower() for w in cat.get("exclude", [])]
         for q in cat["queries"]:
             print(f"[{cat['name']}] {q}")
             got = search(q)
@@ -273,7 +274,7 @@ def main():
             kept = 0
             for v in got:
                 t = v["title"]
-                if not cat_must.search(t) or any(w in t.lower() for w in bad):
+                if not cat_must.search(t) or any(w in t.lower() for w in cat_bad):
                     continue
                 if cat_also and not cat_also.search(t):
                     continue
@@ -303,6 +304,8 @@ def main():
         by_cat = {}
         for v in sorted(videos.values(), key=lambda v: v["views"], reverse=True):
             rule = rules.get(v["cat"], {})
+            if any(w.lower() in v["title"].lower() for w in rule.get("exclude", [])):
+                continue   # 分類排除的字（之前抓到的也清掉）
             if rule.get("max_days") and v.get("published"):
                 if v["published"] < (now - timedelta(days=rule["max_days"])).date().isoformat():
                     continue   # 太舊的不要
