@@ -116,8 +116,9 @@ def days_ago(s):
     return None
 
 
-def search(query):
-    url = ("https://www.youtube.com/results?hl=zh-TW&gl=TW&search_query=" + quote(query))
+def search(query, live=False):
+    url = ("https://www.youtube.com/results?hl=zh-TW&gl=TW&search_query=" + quote(query)
+           + ("&sp=EgJAAQ%3D%3D" if live else ""))   # sp=EgJAAQ：只搜尋「直播中」
     page = fetch(url)
     if not page:
         return []
@@ -134,7 +135,17 @@ def search(query):
     for v in walk(data):
         vid = v.get("videoId")
         length = text(v.get("lengthText"))
-        if not vid or not length:      # 沒有長度的是直播，跳過
+        if not vid or v.get("upcomingEventData"):   # 還沒開始的預告直播不要
+            continue
+        if not length:
+            # 沒有長度的是直播：確認真的「正在直播」
+            marks = json.dumps(v.get("badges", [])) + json.dumps(v.get("thumbnailOverlays", []))
+            if live and "LIVE" in marks.upper():
+                out.append({"id": vid, "title": text(v.get("title")),
+                            "channel": text(v.get("ownerText")) or text(v.get("longBylineText")),
+                            "watching": to_number(text(v.get("viewCountText")))})
+            continue
+        if live:
             continue
         out.append({
             "id": vid,
@@ -203,6 +214,35 @@ def events(cfg, old, now):
     return out[:300]
 
 
+def lives(cfg, old):
+    """聖誕直播：芬蘭聖誕老人村等 24 小時直播。直播會換網址，所以每次都重新找。"""
+    lc = cfg.get("live", {})
+    must = re.compile(lc.get("must", "聖誕|Christmas|Santa"), re.I)
+    prefer = re.compile(lc.get("prefer", "Santa Claus Village|Rovaniemi"), re.I)
+    bad = [w.lower() for w in cfg.get("exclude", [])]
+    found, ok = {}, 0
+    for q in lc.get("queries", []):
+        print(f"[聖誕直播] {q}")
+        got = search(q, live=True)
+        if got:
+            ok += 1
+        n = 0
+        for v in got:
+            t = v["title"]
+            if not must.search(t) or any(w in t.lower() for w in bad):
+                continue
+            v["title"] = to_tw(t)
+            v["top"] = bool(prefer.search(t + " " + v["channel"]))
+            found.setdefault(v["id"], v)
+            n += 1
+        print(f"  正在直播 {len(got)} 個，留下 {n} 個")
+        time.sleep(1.5)
+    if not found:
+        print("  這次沒找到直播，保留上次的清單")
+        return old
+    return sorted(found.values(), key=lambda v: (not v["top"], -v["watching"]))[:40]
+
+
 def main():
     cfg = load(CONFIG, {})
     old = load(DATA_FILE, {})
@@ -269,20 +309,21 @@ def main():
         items = [v for lst in by_cat.values() for v in lst[:PER_CAT]]
 
     news = events(cfg, old.get("events", []), now)
+    live = lives(cfg, old.get("live", []))
 
     DATA_FILE.parent.mkdir(exist_ok=True)
     DATA_FILE.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "config": cfg_hash,
                                      "videos": items,
-                                     "events": news}, ensure_ascii=False, indent=0), encoding="utf-8")
+                                     "events": news, "live": live}, ensure_ascii=False, indent=0), encoding="utf-8")
     payload = json.dumps({"cats": [{"name": c["name"], "icon": c.get("icon", "🎄")}
                                    for c in cfg.get("categories", [])], "videos": items,
-                          "events": news},
+                          "events": news, "live": live},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = (ROOT / "xmas_template.html").read_text(encoding="utf-8")
     page = page.replace("__DATA__", payload).replace("__UPDATED__", now.strftime("%Y/%m/%d %H:%M"))
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "xmas.html").write_text(page, encoding="utf-8")
-    print(f"聖誕特輯：{ok} 個搜尋成功，共 {len(items)} 支影片、{len(news)} 則活動情報，已產生 docs/xmas.html")
+    print(f"聖誕特輯：{ok} 個搜尋成功，共 {len(items)} 支影片、{len(news)} 則活動情報、{len(live)} 個直播，已產生 docs/xmas.html")
 
 
 if __name__ == "__main__":

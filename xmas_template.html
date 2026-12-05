@@ -23,6 +23,14 @@ header{padding:22px 0 8px;text-align:center}
 .logo{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,5vw,46px);margin:0;letter-spacing:.04em}
 .logo span{color:var(--gold)}
 .logo em{font-style:normal;color:var(--red)}
+.livebtn{margin:12px auto 0;display:inline-flex;align-items:center;gap:10px;border:none;border-radius:999px;
+  background:linear-gradient(135deg,#e0313f,#b0182a);color:#fff;font:inherit;font-weight:900;font-size:17px;
+  padding:10px 22px;cursor:pointer;box-shadow:0 0 0 0 rgba(224,49,63,.6);animation:pulse 2s infinite}
+.livebtn .dot{width:11px;height:11px;border-radius:50%;background:#fff;animation:blink 1.2s steps(2) infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 14px rgba(224,49,63,0)}100%{box-shadow:0 0 0 0 rgba(224,49,63,0)}}
+@media (prefers-reduced-motion:reduce){.livebtn,.livebtn .dot{animation:none}}
+.live{position:absolute;left:6px;top:6px;background:#e0313f;color:#fff;font-weight:900;font-size:12px;padding:2px 8px;border-radius:6px}
+.pill.top{background:var(--gold);color:#2b1d00;font-weight:700}
 .count{margin:6px auto 0;display:inline-flex;gap:10px;align-items:baseline;background:rgba(0,0,0,.25);
   border:1px solid var(--line);border-radius:999px;padding:6px 18px;font-size:15px;color:var(--muted)}
 .count b{font-size:28px;color:var(--gold);font-weight:900}
@@ -96,6 +104,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
   <header>
     <h1 class="logo">🎄 <em>聖誕</em>特輯<span>Tube</span></h1>
     <div class="count" id="count"></div>
+    <div><button class="livebtn" id="liveBtn" hidden><span class="dot"></span>聖誕直播・芬蘭聖誕老人村 24 小時</button></div>
     <div class="lights" aria-hidden="true"></div>
   </header>
 
@@ -139,9 +148,12 @@ const store = {
   set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
 };
 let later = new Set(store.get("xmas_later", [])), watched = new Set(store.get("xmas_watched", []));
-const TABS = [...DATA.cats.map(c => ({key:c.name, label:c.icon + " " + c.name})),
+DATA.live = DATA.live || [];
+const TABS = [...(DATA.live.length ? [{key:"live", label:"🔴 聖誕直播"}] : []),
+              ...DATA.cats.map(c => ({key:c.name, label:c.icon + " " + c.name})),
               {key:"events", label:"📍 活動情報"}, {key:"later", label:"🔖 稍後觀看"}];
-let state = {tab: TABS[0].key, sort:"hot", q:"", chip:"全部", shown:48};
+// 網址加 #live 會直接打開直播，例如 xmas.html#live
+let state = {tab: location.hash==="#live" && DATA.live.length ? "live" : DATA.cats[0].name, sort:"hot", q:"", chip:"全部", shown:48};
 $("updated").textContent = UPDATED;
 
 // ── 倒數 ──
@@ -197,7 +209,7 @@ const ago = d => { if(!d) return ""; const n = Math.round((Date.now() - new Date
 
 function drawTabs(){
   $("tabs").innerHTML = TABS.map(t => `<button data-tab="${esc(t.key)}" class="${t.key===state.tab?"on":""}">${esc(t.label)}</button>`).join("");
-  $("sort").style.display = state.tab==="events" ? "none" : "";
+  $("sort").style.display = state.tab==="events" || state.tab==="live" ? "none" : "";
 }
 
 function videoList(){
@@ -230,6 +242,24 @@ function card(v, i){
   </article>`;
 }
 
+function liveCard(v){
+  return `<article class="card">
+    <button class="thumb" data-play="${v.id}" aria-label="播放 ${esc(v.title)}">
+      <img loading="lazy" onerror="this.style.visibility='hidden'" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt="">
+      <span class="live">🔴 LIVE</span>
+    </button>
+    <div class="body">
+      <div class="title" data-play="${v.id}">${esc(v.title)}</div>
+      <div class="ch">${esc(v.channel)}</div>
+      <div class="meta">
+        ${v.top ? `<span class="pill top">🎅 聖誕老人村・北極圈</span>` : ""}
+        ${v.watching ? `<span class="pill">${v.watching.toLocaleString()} 人正在看</span>` : ""}
+      </div>
+      <div class="acts"><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">YouTube 開啟</a></div>
+    </div>
+  </article>`;
+}
+
 function drawEvents(){
   const counts = {};
   DATA.events.forEach(e => { if(e.city) counts[e.city] = (counts[e.city]||0) + 1; });
@@ -252,6 +282,14 @@ function draw(){
   drawTabs();
   if(state.tab==="events"){ drawEvents(); return; }
   $("chips").innerHTML = "";
+  if(state.tab==="live"){
+    let arr = DATA.live;
+    if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(v => (v.title+" "+v.channel).toLowerCase().includes(q)); }
+    $("main").innerHTML = arr.length ? `<div class="grid">${arr.map(liveCard).join("")}</div>
+      <div class="empty" style="padding:0 0 30px;font-size:13px">直播清單每 3 小時更新一次；如果點開顯示「直播已結束」，換下一個看看 🎅</div>`
+      : `<div class="empty">現在找不到聖誕直播，晚一點再來看看 🎄</div>`;
+    return;
+  }
   const arr = videoList();
   const empty = state.tab==="later" ? "還沒有加入稍後觀看的影片" : "找不到符合的影片";
   $("main").innerHTML = arr.length
@@ -273,10 +311,10 @@ document.addEventListener("click", e => {
 $("q").addEventListener("input", e => { state.q = e.target.value.trim(); state.shown = 48; draw(); });
 
 function openPlayer(id){
-  const v = DATA.videos.find(x => x.id===id); if(!v) return;
+  const v = DATA.videos.find(x => x.id===id) || DATA.live.find(x => x.id===id); if(!v) return;
   $("player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
   $("dtitle").textContent = v.title;
-  $("dch").textContent = v.channel + (v.views ? " ・ " + fmtViews(v.views) : "");
+  $("dch").textContent = v.channel + (v.views ? " ・ " + fmtViews(v.views) : v.watching ? " ・ 🔴 " + v.watching.toLocaleString() + " 人正在看" : "");
   $("dyt").href = "https://www.youtube.com/watch?v=" + id;
   $("dlg").showModal();
   if(!watched.has(id)){ watched.add(id); store.set("xmas_watched", [...watched]); }
@@ -286,6 +324,11 @@ $("close").onclick = closePlayer;
 $("dlg").addEventListener("click", e => { if(e.target===$("dlg")) closePlayer(); });
 $("dlg").addEventListener("cancel", () => { $("player").innerHTML = ""; setTimeout(draw); });
 
+if(DATA.live.length){
+  $("liveBtn").hidden = false;
+  $("liveBtn").onclick = () => { state.tab = "live"; state.q = ""; $("q").value = ""; draw();
+    $("tabs").scrollIntoView({behavior:"smooth", block:"start"}); };
+}
 draw();
 </script>
 </body>

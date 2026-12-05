@@ -1,5 +1,5 @@
 {
-  "說明": "聖誕特輯的搜尋設定。每個分類可以有好幾個搜尋關鍵字；min_sec / max_sec 是影片長度限制（秒）。標題一定要符合 must 才會留下，出現 exclude 裡的字就不要。12/1～1/6 才會更新，想全年更新就把 always_on 改成 true。 events 是「活動情報」欄的新聞來源（Google 新聞，最近 30 天），會列出台灣各地聖誕市集、點燈、聖誕大餐的消息。 prefer 是優先排前面的關鍵字（台灣各地名稱、百貨商場），max_days 是只留幾天內上傳的影片。 events_exclude 是活動情報要排除的字，標題或媒體名稱出現就不顯示（例如港澳、中國、星馬的新聞）。",
+  "說明": "聖誕特輯的搜尋設定。每個分類可以有好幾個搜尋關鍵字；min_sec / max_sec 是影片長度限制（秒）。標題一定要符合 must 才會留下，出現 exclude 裡的字就不要。12/1～1/6 才會更新，想全年更新就把 always_on 改成 true。 events 是「活動情報」欄的新聞來源（Google 新聞，最近 30 天），會列出台灣各地聖誕市集、點燈、聖誕大餐的消息。 prefer 是優先排前面的關鍵字（台灣各地名稱、百貨商場），max_days 是只留幾天內上傳的影片。 events_exclude 是活動情報要排除的字，標題或媒體名稱出現就不顯示（例如港澳、中國、星馬的新聞）。 live 是「聖誕直播」的搜尋設定：只找正在直播的影片，prefer 裡的（芬蘭聖誕老人村、拉普蘭、北極）排最前面。",
   "always_on": false,
   "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Jingle|Noel|Navidad|クリスマス|크리스마스|聖夜|平安夜|雪人|麋鹿|Rudolph|Snowman|Mistletoe|Silent Night|Feliz|熱紅酒|薑餅|Gluhwein|Glühwein",
   "exclude": [
@@ -119,5 +119,21 @@
     "新加坡",
     "馬來西亞",
     "大馬"
-  ]
+  ],
+  "live": {
+    "queries": [
+      "Santa Claus Village live",
+      "Santa Claus Village Rovaniemi live cam",
+      "聖誕老人村 直播",
+      "Rovaniemi live webcam",
+      "Lapland live cam Christmas",
+      "North Pole live Christmas",
+      "Christmas live stream 24/7",
+      "Christmas music radio live 24/7",
+      "Christmas fireplace live",
+      "聖誕 直播"
+    ],
+    "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Rovaniemi|Lapland|Joulupukki|North Pole|Arctic Circle|Noel|クリスマス|크리스마스",
+    "prefer": "Santa Claus Village|Santa Claus Holiday Village|Rovaniemi|Joulupukki|聖誕老人村|Lapland|拉普蘭|North Pole|Arctic Circle|北極圈"
+  }
 }
