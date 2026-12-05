@@ -26,10 +26,12 @@ header{padding:22px 0 8px;text-align:center}
 .livebtn{margin:12px auto 0;display:inline-flex;align-items:center;gap:10px;border:none;border-radius:999px;
   background:linear-gradient(135deg,#e0313f,#b0182a);color:#fff;font:inherit;font-weight:900;font-size:17px;
   padding:10px 22px;cursor:pointer;box-shadow:0 0 0 0 rgba(224,49,63,.6);animation:pulse 2s infinite}
+.livebtn[hidden]{display:none}
 .livebtn .dot{width:11px;height:11px;border-radius:50%;background:#fff;animation:blink 1.2s steps(2) infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 14px rgba(224,49,63,0)}100%{box-shadow:0 0 0 0 rgba(224,49,63,0)}}
 @media (prefers-reduced-motion:reduce){.livebtn,.livebtn .dot{animation:none}}
 .live{position:absolute;left:6px;top:6px;background:#e0313f;color:#fff;font-weight:900;font-size:12px;padding:2px 8px;border-radius:6px}
+.note{background:rgba(242,193,78,.12);border:1px solid var(--gold);color:var(--ink);border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:14px}
 .pill.top{background:var(--gold);color:#2b1d00;font-weight:700}
 .count{margin:6px auto 0;display:inline-flex;gap:10px;align-items:baseline;background:rgba(0,0,0,.25);
   border:1px solid var(--line);border-radius:999px;padding:6px 18px;font-size:15px;color:var(--muted)}
@@ -292,9 +294,10 @@ function draw(){
   }
   const arr = videoList();
   const empty = state.tab==="later" ? "還沒有加入稍後觀看的影片" : "找不到符合的影片";
-  $("main").innerHTML = arr.length
+  const note = (DATA.cats.find(c => c.name===state.tab) || {}).note;
+  $("main").innerHTML = (note ? `<div class="note">${esc(note)}</div>` : "") + (arr.length
     ? `<div class="grid">${arr.slice(0, state.shown).map(card).join("")}</div>` + (arr.length > state.shown ? `<button class="more" id="more">載入更多</button>` : "")
-    : `<div class="empty">${empty}</div>`;
+    : `<div class="empty">${empty}</div>`);
 }
 
 document.addEventListener("click", e => {

@@ -263,6 +263,8 @@ def main():
     videos = {v["id"]: v for v in old.get("videos", [])}
     ok = 0
     for cat in cfg.get("categories", []):
+        cat_must = re.compile(cat["must"], re.I) if cat.get("must") else must
+        cat_also = re.compile(cat["must_also"], re.I) if cat.get("must_also") else None
         for q in cat["queries"]:
             print(f"[{cat['name']}] {q}")
             got = search(q)
@@ -271,7 +273,9 @@ def main():
             kept = 0
             for v in got:
                 t = v["title"]
-                if not must.search(t) or any(w in t.lower() for w in bad):
+                if not cat_must.search(t) or any(w in t.lower() for w in bad):
+                    continue
+                if cat_also and not cat_also.search(t):
                     continue
                 if cat.get("min_sec") and v["sec"] < cat["min_sec"]:
                     continue
@@ -283,7 +287,8 @@ def main():
                     "id": v["id"], "title": to_tw(t), "channel": v["channel"],
                     "views": max(v["views"], item.get("views", 0)),
                     "sec": v["sec"], "published": pub or item.get("published", ""),
-                    "cat": item.get("cat", cat["name"]),
+                    # 360° 這種有自己 must 的分類優先，其他分類先搶到的就歸那一類
+                    "cat": cat["name"] if cat.get("must") else item.get("cat", cat["name"]),
                     "seen": item.get("seen", now.date().isoformat()),
                 }
                 kept += 1
@@ -315,7 +320,7 @@ def main():
     DATA_FILE.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "config": cfg_hash,
                                      "videos": items,
                                      "events": news, "live": live}, ensure_ascii=False, indent=0), encoding="utf-8")
-    payload = json.dumps({"cats": [{"name": c["name"], "icon": c.get("icon", "🎄")}
+    payload = json.dumps({"cats": [{"name": c["name"], "icon": c.get("icon", "🎄"), "note": c.get("note", "")}
                                    for c in cfg.get("categories", [])], "videos": items,
                           "events": news, "live": live},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
