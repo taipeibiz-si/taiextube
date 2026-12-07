@@ -2,14 +2,16 @@ name: 更新台股Tube
 
 on:
   schedule:
-    - cron: "17 23,5,11 * * *"
+    # 台灣時間 07:17、13:17、19:17 更新；GitHub 漏跑時，07:47、08:17、08:47…這些備用時間會補上
+    # （UTC 23、0、5、6、11、12 點的第 17、47 分）。距離上次更新不到 4 小時就自動跳過。
+    - cron: "17,47 23,0,5,6,11,12 * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: write
 
 concurrency:
-  group: update
+  group: videos
   cancel-in-progress: false
 
 jobs:
@@ -18,27 +20,52 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: 檢查要不要更新
+        id: gate
+        run: |
+          last=$(git log -1 --format=%ct -- docs/index.html)
+          age=$(( $(date +%s) - ${last:-0} ))
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 14400 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "上次更新才 $((age / 60)) 分鐘前，這次跳過"
+          else
+            echo "距離上次更新 $((age / 60)) 分鐘，開始更新"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.skip != 'true'
         with:
           python-version: "3.11"
 
       - name: 安裝套件
+        if: steps.gate.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
-      - name: 抓 PTT 股票板
+      - name: 抓 PTT 影片
+        if: steps.gate.outputs.skip != 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-          PTT_PAGES: "40"
         run: python scraper.py
 
-      - name: 產生網站
+      - name: 產生網頁
+        if: steps.gate.outputs.skip != 'true'
         run: python build_site.py
 
       - name: 存回儲存庫
+        if: steps.gate.outputs.skip != 'true'
         run: |
           git config user.name "stocktube-bot"
           git config user.email "stocktube-bot@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "自動更新 $(date -u +'%Y-%m-%d %H:%M')"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "影片更新 $(date -u +'%Y-%m-%d %H:%M')"
+          # 新聞牆可能同時在存檔，推不上去就拉最新的再試，最多 5 次
+          for i in 1 2 3 4 5; do
+            git pull --rebase && git push && exit 0
+            echo "第 $i 次推送失敗，等一下再試"
+            sleep $((i * 10))
+          done
+          exit 1
