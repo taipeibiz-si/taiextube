@@ -1,44 +1,248 @@
 {
   "說明": "要加或刪來源就改這個檔案。news 是新聞，blogs 是部落格。抓不到的來源會在 Actions 紀錄裡寫「讀取失敗」，可以刪掉或換網址。部落格擋程式的，改用 Google 新聞搜部落客名字，可以抓到他們在各媒體的專欄。 blogs_exclude 是部落格欄要排除的字，標題出現這些字就不顯示（例如選舉新聞）。 news_exclude 是新聞欄要排除的字（例如樂透開獎）。 tech 是技術面欄位的來源（最近 3 天），標題要含 tech_require 裡的其中一個詞才會顯示，避免一般新聞混進來；標題裡有券商或外資名稱（例如高盛、凱基）會自動標出來。",
   "news": [
-    {"name": "Google 新聞・台股", "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・美股", "url": "https://news.google.com/rss/search?q=%E7%BE%8E%E8%82%A1+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "美股"},
-    {"name": "Google 新聞・費半", "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%8D%8A+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "美股"},
-    {"name": "Yahoo股市", "url": "https://tw.stock.yahoo.com/rss?category=tw-market", "tag": "台股"},
-    {"name": "自由財經", "url": "https://news.ltn.com.tw/rss/business.xml", "tag": "財經"},
-    {"name": "中央社財經", "url": "https://feeds.feedburner.com/rsscna/finance", "tag": "財經"}
+    {
+      "name": "Google 新聞・台股",
+      "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・美股",
+      "url": "https://news.google.com/rss/search?q=%E7%BE%8E%E8%82%A1+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "美股"
+    },
+    {
+      "name": "Google 新聞・費半",
+      "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%8D%8A+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "美股"
+    },
+    {
+      "name": "Yahoo股市",
+      "url": "https://tw.stock.yahoo.com/rss?category=tw-market",
+      "tag": "台股"
+    },
+    {
+      "name": "自由財經",
+      "url": "https://news.ltn.com.tw/rss/business.xml",
+      "tag": "財經"
+    },
+    {
+      "name": "中央社財經",
+      "url": "https://feeds.feedburner.com/rsscna/finance",
+      "tag": "財經"
+    }
   ],
   "blogs": [
-    {"name": "綠角財經筆記", "url": "https://greenhornfinancefootnote.blogspot.com/feeds/posts/default"},
-    {"name": "股感", "url": "https://www.stockfeel.com.tw/feed/"},
-    {"name": "投資客日誌", "url": "https://alberthungblog.blogspot.com/feeds/posts/default"},
-    {"name": "股海老牛（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E6%B5%B7%E8%80%81%E7%89%9B%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "存股方程式（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E5%AD%98%E8%82%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "林奇芬（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E6%9E%97%E5%A5%87%E8%8A%AC%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "小資女艾蜜莉（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E5%B0%8F%E8%B3%87%E5%A5%B3%E8%89%BE%E8%9C%9C%E8%8E%89%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "陳重銘（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E9%99%B3%E9%87%8D%E9%8A%98%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "權證小哥（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E6%AC%8A%E8%AD%89%E5%B0%8F%E5%93%A5%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "股市隱者（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E5%B8%82%E9%9A%B1%E8%80%85%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "施雅棠（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E6%96%BD%E9%9B%85%E6%A3%A0%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "切格拉底（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E5%88%87%E6%A0%BC%E6%8B%89%E5%BA%95%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "市場先生（Google 新聞）", "url": "https://news.google.com/rss/search?q=%E5%B8%82%E5%A0%B4%E5%85%88%E7%94%9F+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "雷浩斯（Google 新聞）", "url": "https://news.google.com/rss/search?q=%E9%9B%B7%E6%B5%A9%E6%96%AF+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "綠角（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E7%B6%A0%E8%A7%92%E8%B2%A1%E7%B6%93%E7%AD%86%E8%A8%98%22+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "股魚（Google 新聞）", "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E9%AD%9A%22%20%E5%AD%98%E8%82%A1+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "投資專欄（Google 新聞）", "url": "https://news.google.com/rss/search?q=%E6%8A%95%E8%B3%87%E5%B0%88%E6%AC%84%20%E5%AD%98%E8%82%A1+when:3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"},
-    {"name": "存股心得（Google 新聞）", "url": "https://news.google.com/rss/search?q=%E5%AD%98%E8%82%A1%20%E5%BF%83%E5%BE%97+when:3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"}
+    {
+      "name": "綠角財經筆記",
+      "url": "https://greenhornfinancefootnote.blogspot.com/feeds/posts/default"
+    },
+    {
+      "name": "股感",
+      "url": "https://www.stockfeel.com.tw/feed/"
+    },
+    {
+      "name": "投資客日誌",
+      "url": "https://alberthungblog.blogspot.com/feeds/posts/default"
+    },
+    {
+      "name": "股海老牛（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E6%B5%B7%E8%80%81%E7%89%9B%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "存股方程式（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E5%AD%98%E8%82%A1%E6%96%B9%E7%A8%8B%E5%BC%8F%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "林奇芬（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E6%9E%97%E5%A5%87%E8%8A%AC%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "小資女艾蜜莉（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E5%B0%8F%E8%B3%87%E5%A5%B3%E8%89%BE%E8%9C%9C%E8%8E%89%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "陳重銘（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E9%99%B3%E9%87%8D%E9%8A%98%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "權證小哥（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E6%AC%8A%E8%AD%89%E5%B0%8F%E5%93%A5%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "股市隱者（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E5%B8%82%E9%9A%B1%E8%80%85%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "施雅棠（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E6%96%BD%E9%9B%85%E6%A3%A0%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "切格拉底（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E5%88%87%E6%A0%BC%E6%8B%89%E5%BA%95%22+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "市場先生（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%E5%B8%82%E5%A0%B4%E5%85%88%E7%94%9F+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "雷浩斯（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%E9%9B%B7%E6%B5%A9%E6%96%AF+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "綠角（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E7%B6%A0%E8%A7%92%E8%B2%A1%E7%B6%93%E7%AD%86%E8%A8%98%22+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "股魚（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E8%82%A1%E9%AD%9A%22%20%E5%AD%98%E8%82%A1+when:7d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "izaax 愛榭克（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E6%84%9B%E6%A6%AD%E5%85%8B%22%20OR%20izaax+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "怪老子（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%22%E6%80%AA%E8%80%81%E5%AD%90%22%20%E7%90%86%E8%B2%A1+when:14d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "投資專欄（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%E6%8A%95%E8%B3%87%E5%B0%88%E6%AC%84%20%E5%AD%98%E8%82%A1+when:3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    },
+    {
+      "name": "存股心得（Google 新聞）",
+      "url": "https://news.google.com/rss/search?q=%E5%AD%98%E8%82%A1%20%E5%BF%83%E5%BE%97+when:3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    }
   ],
-  "blogs_exclude": ["選舉", "參選", "候選人", "立委", "議員", "市長", "縣長", "鄉長", "里長", "民調", "藍綠", "國民黨", "民進黨", "民眾黨", "黨團", "罷免", "政見", "拜票", "掃街", "車掃", "競選", "投票", "當選", "落選", "造勢"],
-  "news_exclude": ["今彩539", "大樂透", "威力彩", "雙贏彩", "三星彩", "四星彩", "賓果賓果", "39樂合彩", "49樂合彩", "統一發票", "發票中獎", "頭獎", "刮刮樂"],
+  "blogs_exclude": [
+    "選舉",
+    "參選",
+    "候選人",
+    "立委",
+    "議員",
+    "市長",
+    "縣長",
+    "鄉長",
+    "里長",
+    "民調",
+    "藍綠",
+    "國民黨",
+    "民進黨",
+    "民眾黨",
+    "黨團",
+    "罷免",
+    "政見",
+    "拜票",
+    "掃街",
+    "車掃",
+    "競選",
+    "投票",
+    "當選",
+    "落選",
+    "造勢"
+  ],
+  "news_exclude": [
+    "今彩539",
+    "大樂透",
+    "威力彩",
+    "雙贏彩",
+    "三星彩",
+    "四星彩",
+    "賓果賓果",
+    "39樂合彩",
+    "49樂合彩",
+    "統一發票",
+    "發票中獎",
+    "頭獎",
+    "刮刮樂"
+  ],
   "tech": [
-    {"name": "Google 新聞・台股技術面", "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+%E6%8A%80%E8%A1%93%E9%9D%A2+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・加權指數均線", "url": "https://news.google.com/rss/search?q=%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8+%28%E5%9D%87%E7%B7%9A+OR+%E6%9C%88%E7%B7%9A+OR+%E5%AD%A3%E7%B7%9A+OR+%E5%B9%B4%E7%B7%9A+OR+KD+OR+MACD%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・券商晨訊", "url": "https://news.google.com/rss/search?q=%E5%88%B8%E5%95%86%E6%99%A8%E8%A8%8A+%E5%8F%B0%E8%82%A1+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・投顧盤後分析", "url": "https://news.google.com/rss/search?q=%E6%8A%95%E9%A1%A7+%E7%9B%A4%E5%BE%8C+%E6%8A%80%E8%A1%93+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・外資看台股", "url": "https://news.google.com/rss/search?q=%28%E9%AB%98%E7%9B%9B+OR+%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9+OR+%E5%A4%A7%E6%91%A9+OR+%E5%B0%8F%E6%91%A9+OR+%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A+OR+%E7%BE%8E%E9%8A%80+OR+%E8%8A%B1%E6%97%97+OR+%E7%91%9E%E9%8A%80+OR+%E9%87%8E%E6%9D%91%29+%E5%8F%B0%E8%82%A1+%28%E7%9B%AE%E6%A8%99+OR+%E9%BB%9E%E4%BD%8D+OR+%E6%94%AF%E6%92%90%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "台股"},
-    {"name": "Google 新聞・費半技術面", "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%8D%8A+%28%E6%8A%80%E8%A1%93%E9%9D%A2+OR+%E6%94%AF%E6%92%90+OR+%E5%A3%93%E5%8A%9B+OR+%E5%9D%87%E7%B7%9A%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "費半"},
-    {"name": "Google 新聞・費城半導體技術分析", "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%9F%8E%E5%8D%8A%E5%B0%8E%E9%AB%94+%E6%8A%80%E8%A1%93%E5%88%86%E6%9E%90+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant", "tag": "費半"},
-    {"name": "Google News・SOX technical", "url": "https://news.google.com/rss/search?q=semiconductor+index+SOX+%28technical+OR+chart+OR+support+OR+resistance%29+when%3A3d&hl=en-US&gl=US&ceid=US:en", "tag": "費半"}
+    {
+      "name": "Google 新聞・台股技術面",
+      "url": "https://news.google.com/rss/search?q=%E5%8F%B0%E8%82%A1+%E6%8A%80%E8%A1%93%E9%9D%A2+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・加權指數均線",
+      "url": "https://news.google.com/rss/search?q=%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8+%28%E5%9D%87%E7%B7%9A+OR+%E6%9C%88%E7%B7%9A+OR+%E5%AD%A3%E7%B7%9A+OR+%E5%B9%B4%E7%B7%9A+OR+KD+OR+MACD%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・券商晨訊",
+      "url": "https://news.google.com/rss/search?q=%E5%88%B8%E5%95%86%E6%99%A8%E8%A8%8A+%E5%8F%B0%E8%82%A1+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・投顧盤後分析",
+      "url": "https://news.google.com/rss/search?q=%E6%8A%95%E9%A1%A7+%E7%9B%A4%E5%BE%8C+%E6%8A%80%E8%A1%93+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・外資看台股",
+      "url": "https://news.google.com/rss/search?q=%28%E9%AB%98%E7%9B%9B+OR+%E6%91%A9%E6%A0%B9%E5%A3%AB%E4%B8%B9%E5%88%A9+OR+%E5%A4%A7%E6%91%A9+OR+%E5%B0%8F%E6%91%A9+OR+%E6%91%A9%E6%A0%B9%E5%A4%A7%E9%80%9A+OR+%E7%BE%8E%E9%8A%80+OR+%E8%8A%B1%E6%97%97+OR+%E7%91%9E%E9%8A%80+OR+%E9%87%8E%E6%9D%91%29+%E5%8F%B0%E8%82%A1+%28%E7%9B%AE%E6%A8%99+OR+%E9%BB%9E%E4%BD%8D+OR+%E6%94%AF%E6%92%90%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "台股"
+    },
+    {
+      "name": "Google 新聞・費半技術面",
+      "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%8D%8A+%28%E6%8A%80%E8%A1%93%E9%9D%A2+OR+%E6%94%AF%E6%92%90+OR+%E5%A3%93%E5%8A%9B+OR+%E5%9D%87%E7%B7%9A%29+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "費半"
+    },
+    {
+      "name": "Google 新聞・費城半導體技術分析",
+      "url": "https://news.google.com/rss/search?q=%E8%B2%BB%E5%9F%8E%E5%8D%8A%E5%B0%8E%E9%AB%94+%E6%8A%80%E8%A1%93%E5%88%86%E6%9E%90+when%3A3d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "tag": "費半"
+    },
+    {
+      "name": "Google News・SOX technical",
+      "url": "https://news.google.com/rss/search?q=semiconductor+index+SOX+%28technical+OR+chart+OR+support+OR+resistance%29+when%3A3d&hl=en-US&gl=US&ceid=US:en",
+      "tag": "費半"
+    }
   ],
-  "tech_require": ["技術", "均線", "月線", "季線", "年線", "日線", "週線", "支撐", "壓力", "KD", "MACD", "RSI", "型態", "頸線", "缺口", "量價", "K棒", "黑K", "紅K", "長黑", "長紅", "晨訊", "盤後", "大勢", "線圖", "斐波", "黃金分割", "布林", "乖離", "築底", "打底", "底背離", "頭部", "W底", "M頭", "點位", "目標價", "technical", "chart", "support", "resistance", "moving average", "Fibonacci", "oversold", "overbought"]
+  "tech_require": [
+    "技術",
+    "均線",
+    "月線",
+    "季線",
+    "年線",
+    "日線",
+    "週線",
+    "支撐",
+    "壓力",
+    "KD",
+    "MACD",
+    "RSI",
+    "型態",
+    "頸線",
+    "缺口",
+    "量價",
+    "K棒",
+    "黑K",
+    "紅K",
+    "長黑",
+    "長紅",
+    "晨訊",
+    "盤後",
+    "大勢",
+    "線圖",
+    "斐波",
+    "黃金分割",
+    "布林",
+    "乖離",
+    "築底",
+    "打底",
+    "底背離",
+    "頭部",
+    "W底",
+    "M頭",
+    "點位",
+    "目標價",
+    "technical",
+    "chart",
+    "support",
+    "resistance",
+    "moving average",
+    "Fibonacci",
+    "oversold",
+    "overbought"
+  ]
 }
