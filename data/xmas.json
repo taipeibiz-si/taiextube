@@ -1,14 +1,14 @@
 {
-"updated": "2026-12-14T22:07+08:00",
+"updated": "2026-12-15T01:07+08:00",
 "config": "f37cab86ec2dac81d41e9f2fd9b8403d",
 "videos": [
 {
 "id": "E8gmARGvPlI",
 "title": "Wham! - Last Christmas (Official Video)",
 "channel": "WHAM!",
-"views": 1180988323,
+"views": 1181254902,
 "sec": 279,
-"published": "2009-12-18",
+"published": "2009-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -17,9 +17,9 @@
 "id": "aAkMkVFwAoo",
 "title": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition)",
 "channel": "Mariah Carey",
-"views": 1032614139,
+"views": 1033033600,
 "sec": 243,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -28,9 +28,9 @@
 "id": "yXQViqx6GMY",
 "title": "Mariah Carey - All I Want For Christmas Is You (Official Video)",
 "channel": "Mariah Carey",
-"views": 853868680,
+"views": 853915618,
 "sec": 235,
-"published": "2009-12-18",
+"published": "2009-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -39,9 +39,9 @@
 "id": "LUjn3RpkcKY",
 "title": "Justin Bieber - Mistletoe (Official Music Video)",
 "channel": "Justin Bieber",
-"views": 595964066,
+"views": 596062996,
 "sec": 184,
-"published": "2011-12-18",
+"published": "2011-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -61,9 +61,9 @@
 "id": "nlR0MkrRklg",
 "title": "Ariana Grande - Santa Tell Me (Official Video)",
 "channel": "Ariana Grande",
-"views": 346644289,
+"views": 346692988,
 "sec": 340,
-"published": "2014-12-17",
+"published": "2014-12-18",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -83,9 +83,9 @@
 "id": "TFsZy9t-qDc",
 "title": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video)",
 "channel": "Brenda Lee",
-"views": 159194512,
+"views": 159343090,
 "sec": 129,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -94,9 +94,9 @@
 "id": "Q_yuO8UNGmY",
 "title": "Ed Sheeran & Elton John - Merry Christmas [Official Video]",
 "channel": "Ed Sheeran",
-"views": 124064015,
+"views": 124124206,
 "sec": 210,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -193,9 +193,9 @@
 "id": "4cP26ndrmtg",
 "title": "Trans-Siberian Orchestra - Christmas Canon (Official Music Video) [HD]",
 "channel": "Trans-Siberian Orchestra",
-"views": 64392808,
+"views": 64405656,
 "sec": 212,
-"published": "2009-12-18",
+"published": "2009-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -215,9 +215,9 @@
 "id": "3ZT9_H4-hbM",
 "title": "Gwen Stefani - You Make It Feel Like Christmas (Official Music Video) ft. Blake Shelton",
 "channel": "Gwen Stefani",
-"views": 52406195,
+"views": 52459271,
 "sec": 184,
-"published": "2018-12-16",
+"published": "2018-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -226,9 +226,9 @@
 "id": "ZnDmmiiFSUU",
 "title": "Bobby Helms - Jingle Bell Rock (Official Video)",
 "channel": "Christmas Music",
-"views": 48923229,
+"views": 48952452,
 "sec": 146,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -237,11 +237,22 @@
 "id": "4YBGRGBj7_w",
 "title": "Jingle Bells | Christmas Song | Super Simple Songs",
 "channel": "Super Simple Songs - Kids Songs",
-"views": 47207713,
+"views": 47244825,
 "sec": 156,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
+"tw": false
+},
+{
+"id": "SnA52s7qceM",
+"title": "Michael Bublé - Santa Claus Is Coming To Town (Official Music Video)",
+"channel": "Michael Bublé",
+"views": 42889668,
+"sec": 106,
+"published": "2011-12-19",
+"cat": "聖誕歌",
+"seen": "2026-12-06",
 "tw": false
 },
 {
@@ -264,17 +275,6 @@
 "published": "2020-12-13",
 "cat": "聖誕歌",
 "seen": "2026-12-12",
-"tw": false
-},
-{
-"id": "SnA52s7qceM",
-"title": "Michael Bublé - Santa Claus Is Coming To Town (Official Music Video)",
-"channel": "Michael Bublé",
-"views": 40445581,
-"sec": 106,
-"published": "2011-12-10",
-"cat": "聖誕歌",
-"seen": "2026-12-06",
 "tw": false
 },
 {
@@ -347,9 +347,9 @@
 "id": "pPv3cU61_-M",
 "title": "Wham! - Last Christmas (Lyrics in Polish and English)",
 "channel": "WHAM!",
-"views": 25435528,
+"views": 25501567,
 "sec": 279,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -369,9 +369,9 @@
 "id": "RH-xd5bPKTA",
 "title": "Band Aid - Do They Know It's Christmas? (Official Video) [4K]",
 "channel": "Live Aid",
-"views": 24706560,
+"views": 24747017,
 "sec": 273,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -380,9 +380,9 @@
 "id": "TUVKd2PsDs0",
 "title": "Last Christmas - Music Travel Love & Friends",
 "channel": "Music Travel Love",
-"views": 22921478,
+"views": 22951165,
 "sec": 226,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -446,9 +446,9 @@
 "id": "24oVZSPa5Us",
 "title": "Stray Kids 『Christmas Love』 Music Video",
 "channel": "Stray Kids Japan Official YouTube",
-"views": 12056921,
+"views": 12061200,
 "sec": 187,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -501,9 +501,9 @@
 "id": "DJ4v8fUcTvA",
 "title": "LISA - Christmas Came Early (Visualizer)",
 "channel": "LLOUD Official",
-"views": 11028132,
+"views": 11084050,
 "sec": 176,
-"published": "2026-12-04",
+"published": "2026-12-05",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -512,9 +512,9 @@
 "id": "uXymCnWk9LI",
 "title": "Olivia Rodrigo - take me home (4 christmas)",
 "channel": "Olivia Rodrigo",
-"views": 10996487,
+"views": 11009905,
 "sec": 188,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -556,9 +556,9 @@
 "id": "IXuhdnB2dAY",
 "title": "周杰倫 JAY CHOU (feat. 楊瑞代) 【聖誕星 Christmas Star】Official MV",
 "channel": "周杰倫 Jay Chou",
-"views": 9023051,
+"views": 9023814,
 "sec": 183,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -589,9 +589,9 @@
 "id": "FXbwcq6WZ-M",
 "title": "Girls' Generation-TTS 소녀시대-태티서 'Dear Santa' MV (ENG Ver.)",
 "channel": "SMTOWN",
-"views": 7670757,
+"views": 7672598,
 "sec": 261,
-"published": "2015-12-15",
+"published": "2015-12-18",
 "cat": "聖誕歌",
 "seen": "2026-12-12",
 "tw": false
@@ -600,9 +600,9 @@
 "id": "gvd_rqU3lm8",
 "title": "\"Feliz Navidad\" - First To Eleven (Christmas Rock Cover)",
 "channel": "First To Eleven",
-"views": 6532755,
+"views": 6533754,
 "sec": 218,
-"published": "2018-12-16",
+"published": "2018-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -622,9 +622,9 @@
 "id": "nYfk-qHUJOo",
 "title": "Tori Kelly - O Holy Night (From A Tori Kelly Christmas - Live From Capitol Studios)",
 "channel": "Tori Kelly",
-"views": 5064953,
+"views": 5069420,
 "sec": 282,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -644,9 +644,9 @@
 "id": "kDbdvD4jsTk",
 "title": "陳奕迅 Eason Chan《聖誕結(國)[OT:Lonely Christmas]》[Official MV]",
 "channel": "英皇娛樂 eeg music",
-"views": 5013147,
+"views": 5013762,
 "sec": 289,
-"published": "2013-12-17",
+"published": "2013-12-18",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -699,9 +699,9 @@
 "id": "wYq3M9q6CWw",
 "title": "聖誕鈴聲 Christmas Jingle",
 "channel": "WuMandarin",
-"views": 4114702,
+"views": 4115015,
 "sec": 117,
-"published": "2011-12-18",
+"published": "2011-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -710,9 +710,9 @@
 "id": "A8eWaR8ONvw",
 "title": "Nat King Cole - \"The Christmas Song\" | The Nat King Cole Show",
 "channel": "Nat King Cole",
-"views": 4022934,
+"views": 4045772,
 "sec": 125,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -754,9 +754,9 @@
 "id": "uaj1eNRzZgA",
 "title": "Teddy Swims - The Christmas Song (Cover)",
 "channel": "Teddy Swims",
-"views": 3543108,
+"views": 3544030,
 "sec": 285,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -765,9 +765,9 @@
 "id": "mjBNVwrVTX0",
 "title": "Olivia Dean - The Christmas Song (Live At Westminster Abbey)",
 "channel": "Olivia Dean",
-"views": 3474572,
+"views": 3480787,
 "sec": 204,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -853,9 +853,9 @@
 "id": "w2TKf1U5ZEo",
 "title": "ToNick - 聖誕歌 Last Christmas MV",
 "channel": "ToNick",
-"views": 2847382,
+"views": 2847497,
 "sec": 234,
-"published": "2010-12-18",
+"published": "2010-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -864,9 +864,9 @@
 "id": "vLJERILmd8w",
 "title": "The Christmas song. Chestnuts roasting on an open fire. Cover",
 "channel": "Anuc7777",
-"views": 2768553,
+"views": 2772627,
 "sec": 153,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -875,9 +875,9 @@
 "id": "nsfz0p5jC5E",
 "title": "Christmas Medley (White Christmas, Let It Snow, All I Want for Christmas Is You & More) - Mild Nawin",
 "channel": "Mild Nawin",
-"views": 2742806,
+"views": 2743176,
 "sec": 352,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -886,9 +886,9 @@
 "id": "JBQLEt8lQ78",
 "title": "聖誕鈴聲",
 "channel": "洪慧茹",
-"views": 2687035,
+"views": 2687618,
 "sec": 211,
-"published": "2014-12-17",
+"published": "2014-12-18",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -941,9 +941,9 @@
 "id": "C-ALvGIh6do",
 "title": "Jamie Miller - All I Want For Christmas Is You (Mariah Carey Cover)",
 "channel": "Jamie Miller",
-"views": 2042366,
+"views": 2044023,
 "sec": 240,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -963,9 +963,9 @@
 "id": "3MO5iTPMD8c",
 "title": "The Making of 'All I Want For Christmas Is You' (Make My Wish Come True Edition) (VEVO Footnotes)",
 "channel": "Mariah Carey",
-"views": 1671848,
+"views": 1673440,
 "sec": 247,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -974,9 +974,9 @@
 "id": "sMau-DxLpWY",
 "title": "聖誕節兒歌合集 (Jingle Bells  and more) | Chinese Song for Kids | By Little Fox",
 "channel": "Little Fox Chinese - Stories & Songs for Learners",
-"views": 1639887,
+"views": 1640429,
 "sec": 434,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -996,9 +996,9 @@
 "id": "m7vP9EYCYsA",
 "title": "Jingle Bells (鈴兒響叮噹) | Holidays | Chinese song | By Little Fox",
 "channel": "Little Fox Chinese - Stories & Songs for Learners",
-"views": 1373248,
+"views": 1373727,
 "sec": 135,
-"published": "2018-12-16",
+"published": "2018-12-17",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -1106,9 +1106,9 @@
 "id": "sifQpiViCYM",
 "title": "(EN/CN/Pinyin Lyrics) Chinese Version “Silent Night” by Siyun Gan -《平安夜 》中英歌詞加拼音- 甘思韻演唱",
 "channel": "The Baby Bamboo",
-"views": 989438,
+"views": 989883,
 "sec": 189,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -1161,9 +1161,9 @@
 "id": "CdrhhM3_RVU",
 "title": "Queen - Thank God It's Christmas... Again! (Official Video)",
 "channel": "Queen Official",
-"views": 671362,
+"views": 676885,
 "sec": 249,
-"published": "2026-12-04",
+"published": "2026-12-05",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -1205,9 +1205,9 @@
 "id": "brfiaQ92lls",
 "title": "V (BTS) 'Christmas Tree' MV",
 "channel": "SasiiChu",
-"views": 584203,
+"views": 584381,
 "sec": 209,
-"published": "2022-12-15",
+"published": "2022-12-16",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -1326,9 +1326,9 @@
 "id": "9DlD7-TykIU",
 "title": "3 Hours of Christmas Music | Traditional Instrumental Christmas Songs Playlist | Piano & Orchestra",
 "channel": "Soothing Relaxation",
-"views": 58120006,
+"views": 58129099,
 "sec": 11473,
-"published": "2015-12-17",
+"published": "2015-12-18",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1337,9 +1337,9 @@
 "id": "ncjuqj0WN6s",
 "title": "Instrumental Christmas Music • Piano Covers of Traditional Christmas Songs",
 "channel": "Soothing Relaxation",
-"views": 36761036,
+"views": 36763665,
 "sec": 10934,
-"published": "2016-12-16",
+"published": "2016-12-17",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1359,9 +1359,9 @@
 "id": "dfTCObc5BuE",
 "title": "Top 100 Christmas Songs of All Time 🎄 3 Hour Christmas Music Playlist",
 "channel": "Timeless Music",
-"views": 34481403,
+"views": 34483374,
 "sec": 9388,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1370,9 +1370,9 @@
 "id": "_H6nNysTQs8",
 "title": "Relaxing Christmas Carol Music | 8 Hours | Quiet and Comfortable Instrumental Music | Cozy and Calm",
 "channel": "Angel Music – LADOREMI",
-"views": 27944972,
+"views": 27953932,
 "sec": 28885,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1381,9 +1381,9 @@
 "id": "ajPqWxOIjaI",
 "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist",
 "channel": "Timeless Music",
-"views": 23323966,
+"views": 23351020,
 "sec": 7703,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1425,9 +1425,9 @@
 "id": "krhB_YlX90w",
 "title": "Christmas Relaxing Piano Collection (Piano Covered by kno)",
 "channel": "kno Disney Piano Channel",
-"views": 12331320,
+"views": 12332270,
 "sec": 4848,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1458,9 +1458,9 @@
 "id": "UJqzs7-0RXA",
 "title": "Relaxing Christmas Soft Piano Music | Calm, Relax, Sleep, Study, Healing Music",
 "channel": "Angel Music – LADOREMI",
-"views": 11391879,
+"views": 11394609,
 "sec": 10853,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1546,9 +1546,9 @@
 "id": "UMd7fcJd7Dc",
 "title": "🎄 Top 100 Christmas Songs of All Time 2027 🎅 Best Pop Christmas Hits & Holiday Music Playlist",
 "channel": "Christmas Cozy Haven",
-"views": 7858851,
+"views": 7868477,
 "sec": 6731,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "音樂合輯",
 "seen": "2026-12-05",
 "tw": false
@@ -1590,9 +1590,9 @@
 "id": "2BegA7SRYIQ",
 "title": "Playlist | Christmas jazz that is exciting just to hear🎅 | Christmas Jazz Playlist",
 "channel": "JazzNe",
-"views": 7276819,
+"views": 7279416,
 "sec": 37669,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1678,9 +1678,9 @@
 "id": "KzmtBgqap0s",
 "title": "Relaxing Christmas Music & Fireplace | Piano Music, Christmas Carol, Relaxing Music, Sleep Music",
 "channel": "Ocb Relax",
-"views": 4708421,
+"views": 4711303,
 "sec": 36853,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1689,9 +1689,9 @@
 "id": "3XGTb6OxZb4",
 "title": "Christmas Night Piano Music Collection for Deep Sleep and Soothing(No Mid-roll Ads)",
 "channel": "kno Music",
-"views": 4595746,
+"views": 4599465,
 "sec": 16096,
-"published": "2022-12-15",
+"published": "2022-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1788,20 +1788,9 @@
 "id": "MKHtXovAejs",
 "title": "Christmas Jazz Music 2027 with Warm Crackling Fireplace to Relax 🔥 Cozy Winter Coffee Shop Ambience",
 "channel": "Coffee Jazz Melody和Peaceful Jazz Rhythms",
-"views": 3848082,
+"views": 3848832,
 "sec": 33366,
-"published": "2024-12-14",
-"cat": "音樂合輯",
-"seen": "2026-12-04",
-"tw": false
-},
-{
-"id": "pOIGQ2Zu7a4",
-"title": "𝑃𝐿𝐴𝑌𝐿𝐼𝑆𝑇 | The Moment You Hear This Jazz, Christmas in New York Begins | Christmas Jazz",
-"channel": "Mellow Postcard Music",
-"views": 3839788,
-"sec": 9316,
-"published": "2026-11-14",
+"published": "2024-12-15",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1810,20 +1799,31 @@
 "id": "IawOmKGsgo8",
 "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist",
 "channel": "Christmas Songs and Carols - Love to Sing",
-"views": 3811210,
+"views": 3845338,
 "sec": 9095,
-"published": "2026-12-07",
+"published": "2026-12-08",
 "cat": "音樂合輯",
 "seen": "2026-12-08",
+"tw": false
+},
+{
+"id": "pOIGQ2Zu7a4",
+"title": "𝑃𝐿𝐴𝑌𝐿𝐼𝑆𝑇 | The Moment You Hear This Jazz, Christmas in New York Begins | Christmas Jazz",
+"channel": "Mellow Postcard Music",
+"views": 3844764,
+"sec": 9316,
+"published": "2026-11-15",
+"cat": "音樂合輯",
+"seen": "2026-12-04",
 "tw": false
 },
 {
 "id": "iuwmrSlCvIY",
 "title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
 "channel": "Christmas Glow Ambience",
-"views": 3555190,
+"views": 3583487,
 "sec": 13796,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1843,9 +1843,9 @@
 "id": "KBKAbghgtfA",
 "title": "美麗的聖誕節音樂2024：有史以來放鬆的聖誕節歌曲，聖誕節音樂＃21",
 "channel": "Healing Relaxation",
-"views": 3301851,
+"views": 3301872,
 "sec": 42898,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1854,9 +1854,9 @@
 "id": "0hJ-n7Q_7zI",
 "title": "Relaxing Instrumental Christmas Coffee Jazz 🎄 Smooth Holiday Music for a Festive Winter Morning",
 "channel": "Coffee Harmony和Relaxing Melody Haven",
-"views": 3215435,
+"views": 3221816,
 "sec": 11137,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1865,9 +1865,9 @@
 "id": "kQ0LWl1o3oo",
 "title": "Christmas in the Village | Vintage Christmas Jazz & Cozy Snowy Town Ambience",
 "channel": "Bramble & Melody",
-"views": 3203078,
+"views": 3218645,
 "sec": 9119,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1876,9 +1876,9 @@
 "id": "A7vapL80Vnw",
 "title": "Traditional Christmas Music - Christmas Songs, Piano Music, Piano Christmas Music, Relaxing Music",
 "channel": "Ocb Relax",
-"views": 3037609,
+"views": 3038735,
 "sec": 43170,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-05",
 "tw": false
@@ -1920,9 +1920,9 @@
 "id": "edlgybSeVcU",
 "title": "Ariana Grande, Mariah Carey, Justin Bieber Top Christmas Songs All Time ~ Christmas Playlist 2027🎄✨🎅",
 "channel": "Holiday Sceneny & ChristmasAmbience和3",
-"views": 2537013,
+"views": 2559864,
 "sec": 6478,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "音樂合輯",
 "seen": "2026-12-05",
 "tw": false
@@ -1953,9 +1953,9 @@
 "id": "FnspaNL81lk",
 "title": "Top 100 Christmas Songs of All Time 🎄 3 Hour Christmas Music Playlist",
 "channel": "Timeless Music",
-"views": 2390831,
+"views": 2391616,
 "sec": 11701,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "音樂合輯",
 "seen": "2026-12-05",
 "tw": false
@@ -2030,9 +2030,9 @@
 "id": "xdJxjYMpGug",
 "title": "Best Heavenly Christmas Choir Songs 2025 🎄Top Christmas Songs of All Time 🎄 Christmas Playlist",
 "channel": "Heavenly Christmas",
-"views": 1894375,
+"views": 1898701,
 "sec": 5903,
-"published": "2026-01-18",
+"published": "2025-12-15",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -2052,9 +2052,9 @@
 "id": "GrkCfQ66Lv4",
 "title": "Christmas Piano Music 10 Hours",
 "channel": "Relax Cafe Music",
-"views": 1765570,
+"views": 1765735,
 "sec": 36000,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -2085,9 +2085,9 @@
 "id": "m8300FYWcbU",
 "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist 🎅🏼 Christmas Playlist 2026",
 "channel": "Timeless Music和Christmas Songs",
-"views": 1658317,
+"views": 1662171,
 "sec": 9783,
-"published": "2026-12-05",
+"published": "2026-12-06",
 "cat": "音樂合輯",
 "seen": "2026-12-06",
 "tw": false
@@ -2118,9 +2118,9 @@
 "id": "eJVCxBV_DTo",
 "title": "Best Christmas Songs of All Time 🎄",
 "channel": "Graceful Music",
-"views": 1552806,
+"views": 1576036,
 "sec": 3089,
-"published": "2026-12-03",
+"published": "2026-12-04",
 "cat": "音樂合輯",
 "seen": "2026-12-10",
 "tw": false
@@ -2206,9 +2206,9 @@
 "id": "7BIHkZsrGeo",
 "title": "Top Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
 "channel": "Magic Club",
-"views": 1346431,
+"views": 1350307,
 "sec": 12259,
-"published": "2026-12-11",
+"published": "2026-12-12",
 "cat": "音樂合輯",
 "seen": "2026-12-12",
 "tw": false
@@ -2261,9 +2261,9 @@
 "id": "hzDc_gRm9X8",
 "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music with Fireplace 🎅🏼 Merry Christmas Songs",
 "channel": "Timeless Music",
-"views": 1062433,
+"views": 1092451,
 "sec": 11354,
-"published": "2026-12-08",
+"published": "2026-12-09",
 "cat": "音樂合輯",
 "seen": "2026-12-12",
 "tw": false
@@ -2272,9 +2272,9 @@
 "id": "JoyWUxI21vY",
 "title": "Top 100 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs 2027",
 "channel": "Snowlume Christmas Music和3",
-"views": 1050123,
+"views": 1082236,
 "sec": 8225,
-"published": "2026-12-10",
+"published": "2026-12-11",
 "cat": "音樂合輯",
 "seen": "2026-12-11",
 "tw": false
@@ -2558,9 +2558,9 @@
 "id": "j2fD8-Vd9dE",
 "title": "Top Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
 "channel": "Magic Club",
-"views": 629536,
+"views": 631807,
 "sec": 7464,
-"published": "2026-12-09",
+"published": "2026-12-10",
 "cat": "音樂合輯",
 "seen": "2026-12-11",
 "tw": false
@@ -2569,9 +2569,9 @@
 "id": "_4eBFv5U6Xw",
 "title": "Classic Christmas Songs & Carols 🎄🎅 Bing Crosby, Frank Sinatra, Nat king Cole, Elvis Presley & More",
 "channel": "Little Christmas",
-"views": 626565,
+"views": 629643,
 "sec": 6403,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -2588,6 +2588,28 @@
 "tw": false
 },
 {
+"id": "nimdSEKPCYA",
+"title": "Magical Christmas Ambience in a Winter Town ❄️ Sweet Jazz & Cozy Library Cafe for Happy Holidays 🎄",
+"channel": "Positive Jazz Music ",
+"views": 593563,
+"sec": 12237,
+"published": "2026-12-05",
+"cat": "音樂合輯",
+"seen": "2026-12-04",
+"tw": false
+},
+{
+"id": "w2_pMBA_lJA",
+"title": "Old Classic Christmas Songs All Time 🎅 Vintage Old Christmas Playlist 🎄 Classic Holiday Songs",
+"channel": "Winter Memory Radio和CroonFM",
+"views": 591847,
+"sec": 4589,
+"published": "2026-12-10",
+"cat": "音樂合輯",
+"seen": "2026-12-14",
+"tw": false
+},
+{
 "id": "M1uOlmG-sRs",
 "title": "Christmas Jazz in Old New York City 🎄 Vintage Holiday Ambience | Smooth Male Vocals",
 "channel": "Pages & Piano",
@@ -2599,23 +2621,12 @@
 "tw": false
 },
 {
-"id": "w2_pMBA_lJA",
-"title": "Old Classic Christmas Songs All Time 🎅 Vintage Old Christmas Playlist 🎄 Classic Holiday Songs",
-"channel": "Winter Memory Radio和CroonFM",
-"views": 576403,
-"sec": 4589,
-"published": "2026-12-09",
-"cat": "音樂合輯",
-"seen": "2026-12-14",
-"tw": false
-},
-{
-"id": "nimdSEKPCYA",
-"title": "Magical Christmas Ambience in a Winter Town ❄️ Sweet Jazz & Cozy Library Cafe for Happy Holidays 🎄",
-"channel": "Positive Jazz Music ",
-"views": 575295,
-"sec": 12237,
-"published": "2026-12-05",
+"id": "71IYUZLn2Yo",
+"title": "Christmas Hymns in Gentle Piano for Praising God & Celebrating the Birth of Jesus",
+"channel": "Sacred Calm ",
+"views": 564483,
+"sec": 11547,
+"published": "2026-11-15",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -2632,23 +2643,12 @@
 "tw": false
 },
 {
-"id": "71IYUZLn2Yo",
-"title": "Christmas Hymns in Gentle Piano for Praising God & Celebrating the Birth of Jesus",
-"channel": "Sacred Calm ",
-"views": 562839,
-"sec": 11547,
-"published": "2026-11-14",
-"cat": "音樂合輯",
-"seen": "2026-12-04",
-"tw": false
-},
-{
 "id": "4mUptqxrFvI",
 "title": "Virtual reality 360°: Balloon Ride with Santa Claus!",
 "channel": "Black Studios",
-"views": 7088474,
+"views": 7088534,
 "sec": 121,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2668,9 +2668,9 @@
 "id": "WlBr2DvGDGw",
 "title": "🎅CHRISTMAS 360° Video - SANTA CLAUS in VR",
 "channel": "VR Planet",
-"views": 3438244,
+"views": 3438305,
 "sec": 149,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2679,9 +2679,9 @@
 "id": "daaVCYV7t2I",
 "title": "VR Virtual Reality 360°: Sleigh ride with Santa!",
 "channel": "Black Studios",
-"views": 1487029,
+"views": 1487137,
 "sec": 115,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2690,9 +2690,9 @@
 "id": "d2C3f8QoyBg",
 "title": "Night Santa! Goo Goo Gaga in the House! | 360° VR",
 "channel": "Cryptid VR 360",
-"views": 1430849,
+"views": 1432716,
 "sec": 112,
-"published": "2026-03-19",
+"published": "2026-03-20",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2701,9 +2701,9 @@
 "id": "5VVqhJfvzhI",
 "title": "VR Navidad ALTA Santa Rosa - 360º",
 "channel": "Balele",
-"views": 1194108,
+"views": 1194122,
 "sec": 183,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2712,9 +2712,9 @@
 "id": "XhIm1B3fdKc",
 "title": "360° Nightmare Before Christmas Breaks into YOUR House!",
 "channel": "Variations 360",
-"views": 929747,
+"views": 940722,
 "sec": 59,
-"published": "2024-12-08",
+"published": "2024-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-08",
 "tw": false
@@ -2745,9 +2745,9 @@
 "id": "2i-MSmk7kM0",
 "title": "360° Santa's Christmas Journey 🎁",
 "channel": "KokosVR",
-"views": 681343,
+"views": 681390,
 "sec": 178,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2756,9 +2756,9 @@
 "id": "3RN50KCIfRY",
 "title": "The Grinch in 360/VR || Stole Christmas?",
 "channel": "VR Planet",
-"views": 603780,
+"views": 603795,
 "sec": 121,
-"published": "2022-12-15",
+"published": "2022-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2767,9 +2767,9 @@
 "id": "nMhaWOwy7O0",
 "title": "8K 360 video of the Aurora Borealis over Alaska's Chantanika River",
 "channel": "William Briscoe Photography",
-"views": 333940,
+"views": 333945,
 "sec": 307,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2778,9 +2778,9 @@
 "id": "SEF4jdmMKyE",
 "title": "360° VR - Meeting Another Santa Claus on Christmas!",
 "channel": "VR Planet - Stories 360",
-"views": 333868,
+"views": 333904,
 "sec": 134,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2789,9 +2789,9 @@
 "id": "WNUBYlQ2-6c",
 "title": "360° VR - GRINCH vs SANTA CLAUS on Christmas!",
 "channel": "VR Planet",
-"views": 333727,
+"views": 333822,
 "sec": 126,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2811,9 +2811,9 @@
 "id": "hbvQnO6blmM",
 "title": "[360° VR video] Want to visit Santa's house? REUTERS",
 "channel": "産経ニュース",
-"views": 290468,
+"views": 290469,
 "sec": 183,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-11",
 "tw": false
@@ -2833,9 +2833,9 @@
 "id": "V1JHr9YbpTo",
 "title": "Northern lights in Iceland. 360 video in 12K.",
 "channel": "AirPano VR",
-"views": 273152,
+"views": 273170,
 "sec": 124,
-"published": "2022-12-15",
+"published": "2022-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2855,9 +2855,9 @@
 "id": "sto1YBOS2bw",
 "title": "Snowy Fairytale. Lapland, Finland. Aerial 360 video in 12K",
 "channel": "AirPano VR",
-"views": 240764,
+"views": 240767,
 "sec": 120,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2888,9 +2888,9 @@
 "id": "Ep2BKWUsWQE",
 "title": "Northern Lights, Manpupuner Rock Formations. 360° video trailer in 8K",
 "channel": "AirPano VR",
-"views": 211665,
+"views": 211669,
 "sec": 97,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2910,9 +2910,9 @@
 "id": "PEV-cDoH2CM",
 "title": "Reindeer Sleigh Rides in Santa Claus Village, VR 360 video",
 "channel": "Virtual Reality 360 Video Channel",
-"views": 171195,
+"views": 171196,
 "sec": 152,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2921,9 +2921,9 @@
 "id": "STStWUzRaZQ",
 "title": "360 VR 15K video of the Aurora Borealis near Castner Glacier, Alaska",
 "channel": "William Briscoe Photography",
-"views": 150899,
+"views": 150908,
 "sec": 303,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2932,9 +2932,9 @@
 "id": "4-YUsmnqsFs",
 "title": "Santa Claus in 360° | VR / 4K",
 "channel": "NitroVR360",
-"views": 140943,
+"views": 141059,
 "sec": 80,
-"published": "2024-12-14",
+"published": "2024-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2954,9 +2954,9 @@
 "id": "VMgYfIwB3mM",
 "title": "360˚ Northern Lights | VR Wonders Of The World (4k)",
 "channel": "Mastering 360",
-"views": 128218,
+"views": 128219,
 "sec": 379,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2967,7 +2967,7 @@
 "channel": "William Briscoe Photography",
 "views": 125906,
 "sec": 77,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -2998,9 +2998,9 @@
 "id": "A0C5kiFtmjI",
 "title": "Gulkana 360: EPIC NORTHERN LIGHTS 360 VR  FOOTAGE MUST WATCH!",
 "channel": "William Briscoe Photography",
-"views": 107078,
+"views": 107079,
 "sec": 307,
-"published": "2016-12-16",
+"published": "2016-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-07",
 "tw": false
@@ -3009,9 +3009,9 @@
 "id": "pggjeNh4n4g",
 "title": "360 VR Northern Lights at Eureka, Alaska at 22K resolution!",
 "channel": "William Briscoe Photography",
-"views": 105687,
+"views": 105693,
 "sec": 107,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3020,9 +3020,9 @@
 "id": "Veos-pM09B8",
 "title": "Visit Santa's Village at the North Pole in Finland | Unframed by Gear 360 | NowThis",
 "channel": "NowThis Impact",
-"views": 105514,
+"views": 105515,
 "sec": 88,
-"published": "2018-12-16",
+"published": "2018-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3033,7 +3033,7 @@
 "channel": "Around The World - VR & 360 Travel Videos",
 "views": 104598,
 "sec": 156,
-"published": "2018-12-16",
+"published": "2018-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3053,9 +3053,9 @@
 "id": "3CFpeEpMGUA",
 "title": "Aurora vacation - Virtual tour, 360, Abisko, Sweden - Lights over Lapland AB",
 "channel": "Lights Over Lapland - Abisko National Park, Sweden",
-"views": 89647,
+"views": 89649,
 "sec": 287,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3066,7 +3066,7 @@
 "channel": "William Briscoe Photography",
 "views": 89182,
 "sec": 326,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3086,9 +3086,9 @@
 "id": "9WfPU0q1Wss",
 "title": "360° Christmas Santa Sleigh Ride Virtual Reality",
 "channel": "Vicinity360",
-"views": 70872,
+"views": 70902,
 "sec": 249,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3110,7 +3110,7 @@
 "channel": "William Briscoe Photography",
 "views": 64514,
 "sec": 85,
-"published": "2016-12-16",
+"published": "2016-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3141,9 +3141,9 @@
 "id": "xkQQ8HF5tlo",
 "title": "360 video - Christmas in New York City - Rockefeller Center Christmas Tree Lighting",
 "channel": "Jeremy Sciarappa",
-"views": 59728,
+"views": 59732,
 "sec": 287,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3176,7 +3176,7 @@
 "channel": "FinCloud Ltd",
 "views": 46588,
 "sec": 57,
-"published": "2015-12-17",
+"published": "2015-12-18",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3185,9 +3185,9 @@
 "id": "lXE5shyBBFk",
 "title": "🎅🔥 Christmas Train Ride to the North Pole! 🚂🎢 | 360° VR",
 "channel": "Black Studios",
-"views": 44103,
+"views": 44202,
 "sec": 122,
-"published": "2026-09-15",
+"published": "2026-09-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3209,7 +3209,7 @@
 "channel": "Adventures of Aiden and Aviana (The Twins)",
 "views": 34961,
 "sec": 489,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3218,9 +3218,9 @@
 "id": "mnzVc-w3feI",
 "title": "MAGICAL CHRISTMAS ELEVATOR 🎄✨ | A 360° Fantasy Adventure",
 "channel": "Black Studios",
-"views": 34290,
+"views": 34326,
 "sec": 110,
-"published": "2026-09-15",
+"published": "2026-09-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3231,7 +3231,7 @@
 "channel": "JLCarcioppolo",
 "views": 34137,
 "sec": 373,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3253,7 +3253,7 @@
 "channel": "Alex VR 180 3-D",
 "views": 33036,
 "sec": 30,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3295,9 +3295,9 @@
 "id": "Gk3aybQkAcw",
 "title": "360 VR Santa Sleigh Ride – First Person Christmas POV Experience",
 "channel": "360 Vacation VR",
-"views": 26899,
+"views": 26917,
 "sec": 333,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3350,9 +3350,9 @@
 "id": "bAR0bfNimdY",
 "title": "Gilla 360° VR- Santa's Deadly Obstacle Course",
 "channel": "VR Proof 360",
-"views": 19713,
+"views": 20038,
 "sec": 134,
-"published": "2026-12-10",
+"published": "2026-12-11",
 "cat": "360°身歷其境",
 "seen": "2026-12-11",
 "tw": false
@@ -3416,9 +3416,9 @@
 "id": "_hzbDDznIww",
 "title": "360 Virtual Tour №7. Winter, Snowy Forest",
 "channel": "AirPano VR",
-"views": 13837,
+"views": 13841,
 "sec": 207,
-"published": "2026-02-17",
+"published": "2026-02-18",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3429,7 +3429,7 @@
 "channel": "Piotr Loj",
 "views": 13623,
 "sec": 662,
-"published": "2019-12-16",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3438,9 +3438,9 @@
 "id": "6xo25QJ4XYo",
 "title": "Christmas Light Tour in Toronto: 360° VR Video (Full HD)",
 "channel": "Virtual Vacation",
-"views": 11783,
+"views": 11787,
 "sec": 339,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-10",
 "tw": false
@@ -3460,9 +3460,9 @@
 "id": "WZq7OsQUNj4",
 "title": "Relaxing Santa Sleigh Ride 360 - Christmas Village POV",
 "channel": "360 VR 3D",
-"views": 8932,
+"views": 8948,
 "sec": 342,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3473,7 +3473,7 @@
 "channel": "Random Max of Youtube",
 "views": 8706,
 "sec": 170,
-"published": "2020-12-15",
+"published": "2020-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3482,9 +3482,9 @@
 "id": "i45Mm07JwYA",
 "title": "Ice Skating in Orlando!  | SeaWorld Christmas 2026 | 3D 8K VR180 | Winter Wonderland on Ice",
 "channel": "Whirl VR180",
-"views": 8169,
+"views": 8188,
 "sec": 1578,
-"published": "2026-11-16",
+"published": "2026-11-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-06",
 "tw": false
@@ -3493,9 +3493,9 @@
 "id": "g4xhQjyr_Uo",
 "title": "Chasing Auroras - VR Northern Lights Photo Trip in Norway!",
 "channel": "Arthur Tonelli",
-"views": 7598,
+"views": 7603,
 "sec": 714,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3570,9 +3570,9 @@
 "id": "1xe1AJj8HsY",
 "title": "360 VR Aurora Borealis footage during a G3 Geomagnetic Storm at 21K resolution!",
 "channel": "William Briscoe Photography",
-"views": 6171,
+"views": 6185,
 "sec": 570,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3581,9 +3581,9 @@
 "id": "RC7r0g-DQxo",
 "title": "Strasbourg Christmas Market in 360° VR 🎄 Cathedral, Place Kléber & the Grand Sapin | France",
 "channel": "ProwalkTours 360和Prowalk Tours",
-"views": 5450,
+"views": 5466,
 "sec": 2794,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3608,6 +3608,17 @@
 "published": "2019-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
+"tw": false
+},
+{
+"id": "L8nQdqcHENE",
+"title": "Inside the World's Oldest Christmas Market in VR180 | Dresden Striezelmarkt Immersive Experience",
+"channel": "Hugh Hou",
+"views": 4582,
+"sec": 929,
+"published": "2026-12-09",
+"cat": "360°身歷其境",
+"seen": "2026-12-09",
 "tw": false
 },
 {
@@ -3636,9 +3647,9 @@
 "id": "mDpma1Li0vE",
 "title": "LIVE: Exploring Rovaniemi with 360 degree view!",
 "channel": "All About Lapland",
-"views": 4468,
+"views": 4469,
 "sec": 1362,
-"published": "2021-12-15",
+"published": "2021-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3652,17 +3663,6 @@
 "published": "2023-12-15",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
-"tw": false
-},
-{
-"id": "L8nQdqcHENE",
-"title": "Inside the World's Oldest Christmas Market in VR180 | Dresden Striezelmarkt Immersive Experience",
-"channel": "Hugh Hou",
-"views": 4371,
-"sec": 929,
-"published": "2026-12-09",
-"cat": "360°身歷其境",
-"seen": "2026-12-09",
 "tw": false
 },
 {
@@ -3682,7 +3682,7 @@
 "channel": "Veni Vidi VR",
 "views": 3872,
 "sec": 763,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3759,7 +3759,7 @@
 "channel": "Lights Over Lapland - Abisko National Park, Sweden",
 "views": 3189,
 "sec": 129,
-"published": "2022-12-15",
+"published": "2022-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-07",
 "tw": false
@@ -3856,9 +3856,9 @@
 "id": "F0EmV8LXUaU",
 "title": "Santa's Magical Toy Shop VR Tour | A Festive 360° Adventure",
 "channel": "Immersion Imagery",
-"views": 2108,
+"views": 2115,
 "sec": 639,
-"published": "2023-12-15",
+"published": "2023-12-16",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3869,7 +3869,7 @@
 "channel": "Kandao",
 "views": 2050,
 "sec": 66,
-"published": "2019-12-15",
+"published": "2019-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-07",
 "tw": false
@@ -3880,7 +3880,7 @@
 "channel": "FisheyeVR",
 "views": 2021,
 "sec": 196,
-"published": "2016-12-16",
+"published": "2016-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3955,9 +3955,9 @@
 "id": "MVKEeHs29Oo",
 "title": "Santa Claus' Village at the Arctic Circle, VR 360 video",
 "channel": "Virtual Reality 360 Video Channel",
-"views": 1627,
+"views": 1628,
 "sec": 85,
-"published": "2017-12-16",
+"published": "2017-12-17",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -3988,9 +3988,9 @@
 "id": "jr5eXfx1gzI",
 "title": "台北信義區15大百貨共同打造的耶誕城×歐洲冬季嘉年華 ｜4K HDR｜Taipei Christmas Walk 2025 - Xinyi District",
 "channel": "Taiwan Walker",
-"views": 63539,
+"views": 63542,
 "sec": 6253,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -3999,9 +3999,9 @@
 "id": "cintie5ZJx4",
 "title": "獨家／信義耶誕市集　被怨價格「很歐系」　可麗餅、牛肉盤最貴！｜#鏡新聞",
 "channel": "鏡新聞",
-"views": 62296,
+"views": 62305,
 "sec": 106,
-"published": "2026-12-06",
+"published": "2026-12-07",
 "cat": "市集美食",
 "seen": "2026-12-07",
 "tw": true
@@ -4021,9 +4021,9 @@
 "id": "BS-oel9q0yA",
 "title": "超夢幻！還有雪花飄落❄️ 高雄「星光之冠」聖誕樹主燈點亮✨｜2026高雄聖誕生活節",
 "channel": "陳其邁",
-"views": 57606,
+"views": 57661,
 "sec": 76,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4043,9 +4043,9 @@
 "id": "PEWwd6TkTIA",
 "title": "Taoyuan／桃園華泰名品城聖誕村來了 GLORIA OUTLETS Christmas Wonderland、Christmas Market 聖誕市集、復古馬戲團與Gloriday華泰穿越聖誕樹",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 50633,
+"views": 50639,
 "sec": 3722,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4054,9 +4054,9 @@
 "id": "q_MI1dFjX0w",
 "title": "台北信義區15大百貨共同打造的耶誕城×歐洲冬季嘉年華 ｜4K HDR｜Taipei Christmas Walk 2026 - Xinyi District",
 "channel": "Taiwan Walker",
-"views": 48801,
+"views": 49118,
 "sec": 5074,
-"published": "2026-12-06",
+"published": "2026-12-07",
 "cat": "市集美食",
 "seen": "2026-12-07",
 "tw": true
@@ -4078,7 +4078,7 @@
 "channel": "Taiwan Wanderer 台灣亂流散步",
 "views": 43602,
 "sec": 2388,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4087,9 +4087,9 @@
 "id": "Lj7VvzwQ-7Y",
 "title": "聖誕大餐 台北餐廳2000元up吃什麼？我會這樣選餐廳！",
 "channel": "Liz 的美食家自學之路 Self-taught Gourmet",
-"views": 40821,
+"views": 40840,
 "sec": 1235,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4100,7 +4100,7 @@
 "channel": "Allen單艾倫",
 "views": 40588,
 "sec": 676,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4131,9 +4131,9 @@
 "id": "mJtRVBBXXYE",
 "title": "台北統一時代水晶耶誕🎄一起點燈看雪❄️｜4K HDR｜Taipei Christmas Lights 2026 - Uni-President Department Store",
 "channel": "Taiwan Walker",
-"views": 28884,
+"views": 28895,
 "sec": 1535,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4164,9 +4164,9 @@
 "id": "PFtH2Sm-IzI",
 "title": "🎄 2026台北聖誕節景點巡禮｜10大聖誕樹與夢幻燈飾一次看！",
 "channel": "Marglue Channel",
-"views": 26204,
+"views": 26375,
 "sec": 1985,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4175,9 +4175,9 @@
 "id": "buO0mb9zUFQ",
 "title": "【中天直播 #LIVE】台北耶誕音樂會登場 蔣萬安巡禮耶誕市集 20261212 @大新聞大爆卦HotNewsTalk",
 "channel": "大新聞大爆卦",
-"views": 25308,
+"views": 25340,
 "sec": 2160,
-"published": "2026-12-12",
+"published": "2026-12-13",
 "cat": "市集美食",
 "seen": "2026-12-12",
 "tw": true
@@ -4186,9 +4186,9 @@
 "id": "WlIQjMzHhrM",
 "title": "台北中山站耶誕燈海~10米寶可夢聖誕樹、大象夜光森林與心中山市集 Taipei Zhongshan Station Christmas Lights｜南西商圈、巨型捷米、夜光雜貨店｜台灣｜Taiwan",
 "channel": "台灣小散步 Taiwan吃GoGo",
-"views": 24983,
+"views": 25181,
 "sec": 1114,
-"published": "2026-12-08",
+"published": "2026-12-09",
 "cat": "市集美食",
 "seen": "2026-12-09",
 "tw": true
@@ -4197,9 +4197,9 @@
 "id": "kSY0eAfwovg",
 "title": "Taichung／台中勤美草悟聖誕村，穿越40萬顆銀白燈泡「光之道」 Parklane Christmas／從PARK2 草悟廣場走到勤美誠品綠園道＆金典綠園道、廣三SOGO／台灣聖誕節 Taiwan",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 21624,
+"views": 21643,
 "sec": 2445,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4227,6 +4227,17 @@
 "tw": true
 },
 {
+"id": "4JsoGifYkvA",
+"title": "【中天直播 #LIVE】台北耶誕音樂會登場 蔣萬安巡禮耶誕市集 20261212 @中天新聞CtiNews",
+"channel": "中天電視",
+"views": 18226,
+"sec": 2146,
+"published": "2026-12-13",
+"cat": "市集美食",
+"seen": "2026-12-12",
+"tw": true
+},
+{
 "id": "9kqG0jPFAI8",
 "title": "Taoyuan／桃園最大！華泰名品城聖誕村與聖誕市集！2025 GLORIA OUTLETS Christmas Village and Christmas Market！20米飄雪穿越聖誕樹點燈秀！",
 "channel": "Taiwan Wanderer 台灣亂流散步",
@@ -4238,23 +4249,12 @@
 "tw": true
 },
 {
-"id": "4JsoGifYkvA",
-"title": "【中天直播 #LIVE】台北耶誕音樂會登場 蔣萬安巡禮耶誕市集 20261212 @中天新聞CtiNews",
-"channel": "中天電視",
-"views": 18184,
-"sec": 2146,
-"published": "2026-12-12",
-"cat": "市集美食",
-"seen": "2026-12-12",
-"tw": true
-},
-{
 "id": "gr38v3_J5IA",
 "title": "台北聖誕市集! 這裡根本就是國外!",
 "channel": "Just Go Bruce - 木頭石子",
-"views": 16964,
+"views": 16967,
 "sec": 116,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4263,9 +4263,9 @@
 "id": "Yup01YCFN2c",
 "title": "台北信義商圈耶誕城7看點 Taipei Xinyi - 2026 Christmas 7 Highlights｜台北101｜香堤廣場｜新光A8&A4｜BELLAVITA｜忠信廣場｜微風信義｜統一時代",
 "channel": "台灣小散步 Taiwan吃GoGo",
-"views": 16582,
+"views": 16697,
 "sec": 1313,
-"published": "2026-12-01",
+"published": "2026-12-02",
 "cat": "市集美食",
 "seen": "2026-12-11",
 "tw": true
@@ -4285,9 +4285,9 @@
 "id": "8EPrt_em1tk",
 "title": "台北信義商圈耶誕城來了！新光三越巨大聖誕樹飄雪秀、微風信義燈海、寶麗廣塲Dior聖誕快閃店 Taipei Xinyi - Giant Gold Snowing Xmas Tree｜台灣｜Taiwan",
 "channel": "台灣小散步 Taiwan吃GoGo",
-"views": 15412,
+"views": 15448,
 "sec": 785,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "市集美食",
 "seen": "2026-12-07",
 "tw": true
@@ -4298,7 +4298,7 @@
 "channel": "Taiwan Wanderer 台灣亂流散步",
 "views": 14692,
 "sec": 1995,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4307,9 +4307,9 @@
 "id": "BNSkaqFkEbI",
 "title": "🎄2026高雄聖誕生活節開箱！聖誕市集、夢幻燈飾、尋找BTS 紫色夢幻，夜晚美到不想回家！",
 "channel": "peter&文文 生活智慧玩",
-"views": 13801,
+"views": 13837,
 "sec": 487,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4331,7 +4331,7 @@
 "channel": "Taiwan Wanderer 台灣亂流散步",
 "views": 12643,
 "sec": 1126,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-05",
 "tw": true
@@ -4351,9 +4351,9 @@
 "id": "1Z3nmlPGcFo",
 "title": "2025台中勤美聖誕村🎄必拍！ 40萬顆燈海「光之道」7米飄雪聖誕樹完整攻略｜視旅台灣",
 "channel": "Virtual Taiwan 視旅台灣",
-"views": 11518,
+"views": 11521,
 "sec": 850,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4384,9 +4384,9 @@
 "id": "3sQBM-zhYDg",
 "title": "Kaohsiung／高雄夢時代聖誕節燈飾！14米水晶主樹，秒飛布拉格！和台北統一時代百貨哪裡不一樣？ Dream Mall's 14m Crystal Christmas Tree／台灣 Taiwan",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 10253,
+"views": 10260,
 "sec": 1762,
-"published": "2026-12-03",
+"published": "2026-12-04",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4395,9 +4395,9 @@
 "id": "6uLLKcyggIM",
 "title": "最新》信義區耶誕市集塞爆！主打15國歐洲美食「微奢」照排 @newsebc",
 "channel": "東森新聞 CH51",
-"views": 9828,
+"views": 9843,
 "sec": 78,
-"published": "2026-12-05",
+"published": "2026-12-06",
 "cat": "市集美食",
 "seen": "2026-12-06",
 "tw": true
@@ -4408,7 +4408,7 @@
 "channel": "EAT 吃吃喝喝",
 "views": 9264,
 "sec": 1032,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4417,9 +4417,9 @@
 "id": "5KVsqeKCX8I",
 "title": "2026高雄聖誕生活節開逛！中央公園巨型聖誕樹、夢幻光廊、聖誕市集美食一次看｜高雄旅遊｜空姐報報Emily的世界旅遊",
 "channel": "空姐報報Emily",
-"views": 8829,
+"views": 8856,
 "sec": 683,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4439,9 +4439,9 @@
 "id": "6Zw3cBaXBE4",
 "title": "Kaohsiung／高雄聖誕生活節，中央公園燈海散步！ Christmas Lights in Central Park／26公尺高飄雪聖誕樹、巨大的chill聖誕老人！／捷運中央公園站八大耶誕節燈區",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 8179,
+"views": 8185,
 "sec": 1576,
-"published": "2026-12-06",
+"published": "2026-12-07",
 "cat": "市集美食",
 "seen": "2026-12-07",
 "tw": true
@@ -4472,11 +4472,22 @@
 "id": "IKc63nGvx_0",
 "title": "Taipei／台北信義商圈耶誕城，看人潮現況！從微風信義走到台北101／Christmas Lights in Xinyi District 寶麗廣塲小熊夢幻裁縫工廠→香堤廣場巨大聖誕樹→信義威秀影城",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 7032,
+"views": 7106,
 "sec": 3603,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "市集美食",
 "seen": "2026-12-06",
+"tw": true
+},
+{
+"id": "yAqFpPmaADE",
+"title": "2026華泰名品城聖誕節登場！Christmas Wonderland｜20米聖誕樹、飄雪秀、馬戲遊行、冬季遊樂園",
+"channel": "Marglue Channel",
+"views": 6715,
+"sec": 515,
+"published": "2026-11-24",
+"cat": "市集美食",
+"seen": "2026-12-04",
 "tw": true
 },
 {
@@ -4499,17 +4510,6 @@
 "published": "2026-12-11",
 "cat": "市集美食",
 "seen": "2026-12-11",
-"tw": true
-},
-{
-"id": "yAqFpPmaADE",
-"title": "2026華泰名品城聖誕節登場！Christmas Wonderland｜20米聖誕樹、飄雪秀、馬戲遊行、冬季遊樂園",
-"channel": "Marglue Channel",
-"views": 6659,
-"sec": 515,
-"published": "2026-11-23",
-"cat": "市集美食",
-"seen": "2026-12-04",
 "tw": true
 },
 {
@@ -4549,11 +4549,22 @@
 "id": "AVPf-1RiZj8",
 "title": "新北歡樂耶誕城！ 主燈新秀、德國耶誕市集雙亮點",
 "channel": "台視新聞 TTV NEWS",
-"views": 6434,
+"views": 6440,
 "sec": 126,
 "published": "2026-12-05",
 "cat": "市集美食",
 "seen": "2026-12-05",
+"tw": true
+},
+{
+"id": "s6dLPgb5C4E",
+"title": "【中天直播 #LIVE】2026台中耶誕點燈 美食探索+夢幻童話燈飾20261214@中天新聞CtiNews",
+"channel": "中天電視",
+"views": 6139,
+"sec": 3570,
+"published": "2026-12-14",
+"cat": "市集美食",
+"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -4565,17 +4576,6 @@
 "published": "2025-12-07",
 "cat": "市集美食",
 "seen": "2026-12-07",
-"tw": true
-},
-{
-"id": "s6dLPgb5C4E",
-"title": "【中天直播 #LIVE】2026台中耶誕點燈 美食探索+夢幻童話燈飾20261214@中天新聞CtiNews",
-"channel": "中天電視",
-"views": 5733,
-"sec": 3570,
-"published": "2026-12-14",
-"cat": "市集美食",
-"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -4601,6 +4601,17 @@
 "tw": true
 },
 {
+"id": "MF9tPeScyC0",
+"title": "【完整公開】LIVE 2026台中耶誕嘉年華 開幕點燈",
+"channel": "台視新聞 TTV NEWS",
+"views": 4883,
+"sec": 2146,
+"published": "2026-12-14",
+"cat": "市集美食",
+"seen": "2026-12-14",
+"tw": true
+},
+{
 "id": "Ch-BKyeN1Ww",
 "title": "【中天直播 #LIVE】2026台中耶誕\"夢幻童話\" 柳川奇幻城堡試點燈記者會20261211@中天新聞CtiNews",
 "channel": "中天電視",
@@ -4609,17 +4620,6 @@
 "published": "2026-12-11",
 "cat": "市集美食",
 "seen": "2026-12-11",
-"tw": true
-},
-{
-"id": "MF9tPeScyC0",
-"title": "【完整公開】LIVE 2026台中耶誕嘉年華 開幕點燈",
-"channel": "台視新聞 TTV NEWS",
-"views": 4588,
-"sec": 2146,
-"published": "2026-12-14",
-"cat": "市集美食",
-"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -4659,9 +4659,9 @@
 "id": "jYSMV_FxCGI",
 "title": "免飛出國！ 耶誕市集信義區登場　匯集歐洲美食",
 "channel": "壹電視NEXT TV",
-"views": 3492,
+"views": 3495,
 "sec": 136,
-"published": "2026-12-05",
+"published": "2026-12-06",
 "cat": "市集美食",
 "seen": "2026-12-06",
 "tw": true
@@ -4683,7 +4683,7 @@
 "channel": "三立新聞LIVE",
 "views": 3088,
 "sec": 101,
-"published": "2026-12-13",
+"published": "2026-12-14",
 "cat": "市集美食",
 "seen": "2026-12-13",
 "tw": true
@@ -4716,7 +4716,7 @@
 "channel": "民視新聞網 Formosa TV News network",
 "views": 2652,
 "sec": 109,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4835,20 +4835,20 @@
 "id": "9ZznwNVou1I",
 "title": "慕尼黑聖誕市集全攻略！誤闖中世紀？德國老婆帶路吃隱藏版美食 (熱紅酒/炸麵球/年輪蛋糕) 德國人妻的私房景點！帶台灣老公逛「中世紀」聖誕市集 🇩🇪🇹🇼 必吃清單大公開",
 "channel": "德義的一天",
-"views": 2042,
+"views": 2045,
 "sec": 1057,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
 },
 {
 "id": "0GnW1gv_ylU",
-"title": "【2026台北聖誕節VLOG】77棵聖誕樹、20米巨樹還會下雪！信義區愛Sharing・寶麗廣場・台北101",
+"title": "【2026台北聖誕節VLOG】不用出國就能過歐洲聖誕節！信義區奇幻布拉格、夢幻熊熊、史努比與聖誕市集",
 "channel": "Yuka旅日記",
-"views": 1937,
+"views": 1947,
 "sec": 1792,
-"published": "2026-12-04",
+"published": "2026-12-05",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4912,9 +4912,9 @@
 "id": "V9bLcLCCdak",
 "title": "TAIWAN 全台唯一能看飛機聖誕市集 | 台北圓山花博公園 | 逛90攤吃德國美食 #德國商品聖誕市集 #台北圓山花博公園  #台北市 #中山區 💗TAIWAN Walking Tour 2025😊",
 "channel": "LouisLin旅圖趣",
-"views": 1540,
+"views": 1542,
 "sec": 967,
-"published": "2026-01-18",
+"published": "2026-01-19",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -4934,9 +4934,9 @@
 "id": "IkzeIR-xBo4",
 "title": "雪花飄聖誕燈歐風市集 中央公園變身聖誕小鎮 ◆高雄進行式2025",
 "channel": "高雄市政府 Kaohsiung City Government",
-"views": 1464,
+"views": 1466,
 "sec": 208,
-"published": "2026-01-17",
+"published": "2026-01-19",
 "cat": "市集美食",
 "seen": "2026-12-10",
 "tw": true
@@ -5123,9 +5123,20 @@
 "channel": "TVBS NEWS",
 "views": 930,
 "sec": 110,
-"published": "2026-12-08",
+"published": "2026-12-09",
 "cat": "市集美食",
 "seen": "2026-12-08",
+"tw": true
+},
+{
+"id": "1Gn4PJ8Guac",
+"title": "菜奇鴨 夜奇鴨應援 品牌耶誕市集台南登場@newsebc",
+"channel": "東森新聞 CH51",
+"views": 891,
+"sec": 41,
+"published": "2026-12-14",
+"cat": "市集美食",
+"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -5162,17 +5173,6 @@
 "tw": true
 },
 {
-"id": "1Gn4PJ8Guac",
-"title": "菜奇鴨 夜奇鴨應援 品牌耶誕市集台南登場@newsebc",
-"channel": "東森新聞 CH51",
-"views": 811,
-"sec": 41,
-"published": "2026-12-14",
-"cat": "市集美食",
-"seen": "2026-12-14",
-"tw": true
-},
-{
 "id": "OW1PGCGQI9w",
 "title": "🎄新北耶誕市集美食地圖開吃啦✨💫",
 "channel": "新北旅客 New Taipei Tour",
@@ -5200,7 +5200,7 @@
 "channel": "Just Go Bruce - 木頭石子",
 "views": 696,
 "sec": 148,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "市集美食",
 "seen": "2026-12-04",
 "tw": true
@@ -5272,14 +5272,14 @@
 "tw": true
 },
 {
-"id": "MdugMaNm-Eg",
-"title": "【2026年台灣最早的聖誕市集】- 屏東公園- 拍立得照片免費【Taiwan’s FIRST 2026 Christmas Market 】Pingtung Park - Polaroid photo",
-"channel": "Mi Soul",
-"views": 512,
-"sec": 1216,
-"published": "2026-11-14",
+"id": "glI3WTeBTXw",
+"title": "🎄 台北聖誕節最美街區快閃！中山站聖誕市集＋赤峰街 11 個必逛景點 🇹🇼✨ #台北景點 #中山站 BOBBY & FRIENDS, 日式洋麵館, 二屋牡蠣拉麵",
+"channel": "小龍姊姊 LStory Travel",
+"views": 527,
+"sec": 869,
+"published": "2026-12-14",
 "cat": "市集美食",
-"seen": "2026-12-04",
+"seen": "2026-12-15",
 "tw": true
 },
 {
@@ -5374,7 +5374,7 @@
 "id": "BP-eVNNB75M",
 "title": "I’m gonna make this every Christmas 😍",
 "channel": "The Shaba Kitchen",
-"views": 1713233,
+"views": 1819224,
 "sec": 166,
 "published": "2026-12-05",
 "cat": "過節好玩",
@@ -5396,9 +5396,9 @@
 "id": "CepEjXhqs-w",
 "title": "A little Christmas treat to make December special!🎄🍰 #shorts #christmas #yt #youtubeshorts",
 "channel": "Shailja Tripathi",
-"views": 1461100,
+"views": 1566577,
 "sec": 41,
-"published": "2026-12-08",
+"published": "2026-12-09",
 "cat": "過節好玩",
 "seen": "2026-12-11",
 "tw": false
@@ -5451,9 +5451,9 @@
 "id": "LvLyKcAJuzc",
 "title": "Christmas Mini Cakes Gift Box Tutorial🎄SIMPLE Cake Decorations recipe",
 "channel": "CakeAcake",
-"views": 976951,
+"views": 977695,
 "sec": 728,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -5462,9 +5462,9 @@
 "id": "sdBrmqGaiPc",
 "title": "making my 2026 christmas list! ❄️#christmaslist #christmas #aesthetic #vlog #fyp #trending",
 "channel": "riri ☃️",
-"views": 861731,
+"views": 870359,
 "sec": 10,
-"published": "2026-12-04",
+"published": "2026-12-05",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -5638,9 +5638,9 @@
 "id": "A6RdyWHgL78",
 "title": "ULTIMATE NYC CHRISTMAS PREP VLOG | vlogmas",
 "channel": "erica ha",
-"views": 462674,
+"views": 463510,
 "sec": 2783,
-"published": "2026-12-01",
+"published": "2026-12-02",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -5649,9 +5649,9 @@
 "id": "GMj_RRcQddE",
 "title": "12 Days of Christmas Party Food: Day 10! #hasselback #christmasfood #recipe",
 "channel": "Home Chef Geoff",
-"views": 432216,
+"views": 432268,
 "sec": 31,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -5726,9 +5726,9 @@
 "id": "hwMImPddErw",
 "title": "WW2 Christmas Dinner",
 "channel": "Big Nibbles",
-"views": 375160,
+"views": 378350,
 "sec": 67,
-"published": "2026-12-10",
+"published": "2026-12-11",
 "cat": "過節好玩",
 "seen": "2026-12-14",
 "tw": false
@@ -5767,23 +5767,23 @@
 "tw": false
 },
 {
+"id": "KYs5PlmhI4A",
+"title": "CHRISTMAS SHOPPING AND DECORATING 2026🎄🛒💗",
+"channel": "Erika Diane",
+"views": 324594,
+"sec": 1771,
+"published": "2026-12-02",
+"cat": "過節好玩",
+"seen": "2026-12-04",
+"tw": false
+},
+{
 "id": "laD215xih9g",
 "title": "CHRISTMAS DECORATE WITH ME 2026 | A Cosy, Nostalgic Christmas | Part 1 🎄",
 "channel": "Gemma Louise Miles",
 "views": 322389,
 "sec": 1569,
 "published": "2026-11-14",
-"cat": "過節好玩",
-"seen": "2026-12-04",
-"tw": false
-},
-{
-"id": "KYs5PlmhI4A",
-"title": "CHRISTMAS SHOPPING AND DECORATING 2026🎄🛒💗",
-"channel": "Erika Diane",
-"views": 321552,
-"sec": 1771,
-"published": "2026-12-01",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -5913,9 +5913,9 @@
 "id": "QZrJWODUcqw",
 "title": "bakemas day 11!! grinch inspired cinnamon rolls 💚#grinch #cinnamonrolls #Recipe #baking #christmas",
 "channel": "sugarspiceddreams ",
-"views": 200980,
+"views": 201181,
 "sec": 14,
-"published": "2026-12-12",
+"published": "2026-12-13",
 "cat": "過節好玩",
 "seen": "2026-12-14",
 "tw": false
@@ -5979,9 +5979,9 @@
 "id": "oBJT9syDYKc",
 "title": "〖卡特〗千元買到Aesop六瓶香水！「千元聖誕交換禮物🎁」2024聖誕禮物“絕對中”全場都驚豔的實用家電😍",
 "channel": "卡特Kart",
-"views": 176919,
+"views": 176970,
 "sec": 1290,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -6034,9 +6034,9 @@
 "id": "xmndgvo8gA4",
 "title": "《五堅情聖誕節特別企劃5.0》第五屆啦！這次跟路人交換禮物！ft. @TysonYoshi",
 "channel": "五堅情W0LFS Life",
-"views": 153476,
+"views": 153482,
 "sec": 2081,
-"published": "2025-12-14",
+"published": "2025-12-15",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -6045,9 +6045,9 @@
 "id": "oPN2-XAHPjA",
 "title": "CHRISTMAS VLOG!!🎄🎅",
 "channel": "Lola Winters",
-"views": 148836,
+"views": 148886,
 "sec": 562,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -6097,6 +6097,17 @@
 "tw": false
 },
 {
+"id": "XV7tDJdchcU",
+"title": "Christmas Isn't a Holiday in Japan 🇯🇵 KFC, Strawberry Shortcake and the Umeda Lights at age 32",
+"channel": "Rin Life in Japan (Takarazuka)",
+"views": 127493,
+"sec": 2018,
+"published": "2026-12-11",
+"cat": "過節好玩",
+"seen": "2026-12-13",
+"tw": false
+},
+{
 "id": "KmJPBjQ0bvU",
 "title": "最後那份禮物你們敢收嗎？聖誕交換禮物地獄篇🎄🤶",
 "channel": "開根號 FTL",
@@ -6116,17 +6127,6 @@
 "published": "2026-11-14",
 "cat": "過節好玩",
 "seen": "2026-12-14",
-"tw": false
-},
-{
-"id": "XV7tDJdchcU",
-"title": "Christmas Isn't a Holiday in Japan 🇯🇵 KFC, Strawberry Shortcake and the Umeda Lights at age 32",
-"channel": "Rin Life in Japan (Takarazuka)",
-"views": 125901,
-"sec": 2018,
-"published": "2026-12-10",
-"cat": "過節好玩",
-"seen": "2026-12-13",
 "tw": false
 },
 {
@@ -6218,6 +6218,17 @@
 "tw": false
 },
 {
+"id": "yTEC-w2GRmg",
+"title": "Easiest Homemade Cheesecake Recipe | Christmas",
+"channel": "Chef Sapumal",
+"views": 106818,
+"sec": 60,
+"published": "2026-12-11",
+"cat": "過節好玩",
+"seen": "2026-12-11",
+"tw": false
+},
+{
 "id": "QdgbqgV2L64",
 "title": "VLOGMAS DAY 1 | Christmas in NYC, shopping at Bergdorfs, Butterfield Market & walking Manhattan",
 "channel": "Cierra Miller",
@@ -6226,17 +6237,6 @@
 "published": "2026-12-04",
 "cat": "過節好玩",
 "seen": "2026-12-05",
-"tw": false
-},
-{
-"id": "yTEC-w2GRmg",
-"title": "Easiest Homemade Cheesecake Recipe | Christmas",
-"channel": "Chef Sapumal",
-"views": 104761,
-"sec": 60,
-"published": "2026-12-10",
-"cat": "過節好玩",
-"seen": "2026-12-11",
 "tw": false
 },
 {
@@ -6259,6 +6259,17 @@
 "published": "2026-11-30",
 "cat": "過節好玩",
 "seen": "2026-12-05",
+"tw": false
+},
+{
+"id": "XaMTuZitLEk",
+"title": "聖誕節交換禮物🎁1000元上下可以買什麼？CP值最高的送禮🔥好禮物VS換禮物！有人要被整了？｜一隻阿圓",
+"channel": "一隻阿圓 I am CIRCLE",
+"views": 98348,
+"sec": 1974,
+"published": "2026-12-14",
+"cat": "過節好玩",
+"seen": "2026-12-14",
 "tw": false
 },
 {
@@ -6350,14 +6361,14 @@
 "tw": false
 },
 {
-"id": "XaMTuZitLEk",
-"title": "1000元交換禮物怎麼買？聖誕節交換禮物！好禮物VS壞禮物誰送的最好？｜一隻阿圓",
-"channel": "一隻阿圓 I am CIRCLE",
-"views": 78630,
-"sec": 1974,
-"published": "2026-12-13",
+"id": "zxvSm4ke1c4",
+"title": "CHRISTMAS IN CHICAGO ❄️🧣 Vlogmas Ep. 3 ",
+"channel": "Bonnie Barton",
+"views": 78327,
+"sec": 1634,
+"published": "2026-12-09",
 "cat": "過節好玩",
-"seen": "2026-12-14",
+"seen": "2026-12-11",
 "tw": false
 },
 {
@@ -6367,17 +6378,6 @@
 "views": 77908,
 "sec": 39,
 "published": "2026-12-11",
-"cat": "過節好玩",
-"seen": "2026-12-11",
-"tw": false
-},
-{
-"id": "zxvSm4ke1c4",
-"title": "CHRISTMAS IN CHICAGO ❄️🧣 Vlogmas Ep. 3 ",
-"channel": "Bonnie Barton",
-"views": 77568,
-"sec": 1634,
-"published": "2026-12-09",
 "cat": "過節好玩",
 "seen": "2026-12-11",
 "tw": false
@@ -6405,6 +6405,17 @@
 "tw": false
 },
 {
+"id": "2G4RvLTlhCs",
+"title": "PREPARING FOR CHRISTMAS 🎄 christmas shopping, decorating, baking cookies & hauls | VLOGMAS DAY 1",
+"channel": "Alexia Mekhael",
+"views": 72152,
+"sec": 1801,
+"published": "2026-12-04",
+"cat": "過節好玩",
+"seen": "2026-12-04",
+"tw": false
+},
+{
 "id": "EdzWS0vtjRM",
 "title": "🎄Charcuterie Christmas Tree! ✨🧀#shorts",
 "channel": "Inspo by Rio",
@@ -6416,21 +6427,10 @@
 "tw": false
 },
 {
-"id": "2G4RvLTlhCs",
-"title": "PREPARING FOR CHRISTMAS 🎄 christmas shopping, decorating, baking cookies & hauls | VLOGMAS DAY 1",
-"channel": "Alexia Mekhael",
-"views": 71828,
-"sec": 1801,
-"published": "2026-12-03",
-"cat": "過節好玩",
-"seen": "2026-12-04",
-"tw": false
-},
-{
 "id": "jE6f4Bb1Xuo",
 "title": "CHRISTMAS IN NEW YORK CITY! 🎄VLOGMAS 2026",
 "channel": "LaurDIY Vlogs",
-"views": 71404,
+"views": 71612,
 "sec": 1545,
 "published": "2026-12-05",
 "cat": "過節好玩",
@@ -6441,9 +6441,9 @@
 "id": "muqVgsFkhg4",
 "title": "第六屆聖誕節會員交換禮物",
 "channel": "霸軒日常短片",
-"views": 69382,
+"views": 70427,
 "sec": 12293,
-"published": "2026-12-11",
+"published": "2026-12-12",
 "cat": "過節好玩",
 "seen": "2026-12-11",
 "tw": false
@@ -6452,9 +6452,9 @@
 "id": "cL7TMKhP0QU",
 "title": "the ULTIMATE nyc christmas itinerary 2026 🌟 local recs + viral tourist spots WORTH the hype",
 "channel": "Katelyn DeWitt",
-"views": 68915,
+"views": 69911,
 "sec": 1201,
-"published": "2026-12-02",
+"published": "2026-12-03",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -6471,6 +6471,17 @@
 "tw": false
 },
 {
+"id": "_nDHZmCW7nU",
+"title": "christmas days in london: shopping, bakeries and how I film my vlogs | daily vlog",
+"channel": "Nicoline Solberg",
+"views": 63236,
+"sec": 1243,
+"published": "2026-11-24",
+"cat": "過節好玩",
+"seen": "2026-12-13",
+"tw": false
+},
+{
 "id": "tRxIhmOUNyo",
 "title": "GETTING IN THE CHRISTMAS SPIRIT 🎄 vlogmas day 1",
 "channel": "Kennedy Rae",
@@ -6482,25 +6493,25 @@
 "tw": false
 },
 {
-"id": "_nDHZmCW7nU",
-"title": "christmas days in london: shopping, bakeries and how I film my vlogs | daily vlog",
-"channel": "Nicoline Solberg",
-"views": 62975,
-"sec": 1243,
-"published": "2026-11-23",
-"cat": "過節好玩",
-"seen": "2026-12-13",
-"tw": false
-},
-{
 "id": "ZWRq8C6jy1s",
 "title": "getting into the christmas spirit!! ☃️ VLOGMAS DAY 1",
 "channel": "Emily Enchanted",
-"views": 61948,
+"views": 62087,
 "sec": 1748,
-"published": "2026-12-02",
+"published": "2026-12-03",
 "cat": "過節好玩",
 "seen": "2026-12-07",
+"tw": false
+},
+{
+"id": "AJJ-DZFlhrw",
+"title": "getting ready for Christmas🎄| decor shopping & decorating my home | silent vlog",
+"channel": "Ashley",
+"views": 61633,
+"sec": 917,
+"published": "2026-11-15",
+"cat": "過節好玩",
+"seen": "2026-12-05",
 "tw": false
 },
 {
@@ -6512,17 +6523,6 @@
 "published": "2026-11-14",
 "cat": "過節好玩",
 "seen": "2026-12-04",
-"tw": false
-},
-{
-"id": "AJJ-DZFlhrw",
-"title": "getting ready for Christmas🎄| decor shopping & decorating my home | silent vlog",
-"channel": "Ashley",
-"views": 59783,
-"sec": 917,
-"published": "2026-11-20",
-"cat": "過節好玩",
-"seen": "2026-12-05",
 "tw": false
 },
 {
@@ -6551,9 +6551,9 @@
 "id": "YcQfbMD09VA",
 "title": "DECORATING MY APARTMENT FOR CHRISTMAS 2026 🎄🎀❄️",
 "channel": "Hannah Elise",
-"views": 54414,
+"views": 55681,
 "sec": 1034,
-"published": "2026-12-12",
+"published": "2026-12-13",
 "cat": "過節好玩",
 "seen": "2026-12-14",
 "tw": false
@@ -6573,7 +6573,7 @@
 "id": "3nZbNtG2J6Q",
 "title": "the ULTIMATE DECEMBER RESET | organising my life, romanticising & Christmas prep (VLOGMAS 1)",
 "channel": "STELLA",
-"views": 51799,
+"views": 52150,
 "sec": 867,
 "published": "2026-12-01",
 "cat": "過節好玩",
@@ -6617,9 +6617,9 @@
 "id": "yf5qKVJ5S-s",
 "title": "今年新北耶誕城值得去嗎？2026卡娜赫拉聯名、四大展區、光雕主燈一次看！白天再逛板橋黃石市場，厚切蘿蔔糕、古早味珍奶必喝！｜三歲半",
 "channel": "三歲半 Three Age Half",
-"views": 116063,
+"views": 116322,
 "sec": 1358,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -6628,20 +6628,9 @@
 "id": "8UlLs4htYag",
 "title": "新北耶誕城開城首日POV帶您全區開箱🎄✨｜4K HDR｜2026 Christmasland in New Taipei City｜Taiwan Walking Tour",
 "channel": "Taiwan Walker",
-"views": 82621,
+"views": 82744,
 "sec": 5231,
-"published": "2026-11-14",
-"cat": "景點燈飾",
-"seen": "2026-12-04",
-"tw": true
-},
-{
-"id": "8egx8RaO3AE",
-"title": "凱基金控耶誕點燈登場 24米科技聖誕樹點亮台北",
-"channel": "TVBS NEWS",
-"views": 76976,
-"sec": 119,
-"published": "2026-11-23",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -6650,11 +6639,22 @@
 "id": "-2nEipyCgLk",
 "title": "1213新北歡樂耶誕城-玖壹壹",
 "channel": "洪子杰",
-"views": 52795,
+"views": 81206,
 "sec": 1851,
-"published": "2026-12-13",
+"published": "2026-12-14",
 "cat": "景點燈飾",
 "seen": "2026-12-14",
+"tw": true
+},
+{
+"id": "8egx8RaO3AE",
+"title": "凱基金控耶誕點燈登場 24米科技聖誕樹點亮台北",
+"channel": "TVBS NEWS",
+"views": 76982,
+"sec": 119,
+"published": "2026-11-24",
+"cat": "景點燈飾",
+"seen": "2026-12-04",
 "tw": true
 },
 {
@@ -6683,7 +6683,7 @@
 "id": "Pn-dDbu67MA",
 "title": "2026.12.12 曾沛慈 新北歡樂耶誕城｜全程〈數到十、我愛你、牽掛、一個人想著一個人〉",
 "channel": "星一痕的追星小棧",
-"views": 20906,
+"views": 21879,
 "sec": 1193,
 "published": "2026-12-13",
 "cat": "景點燈飾",
@@ -6727,9 +6727,9 @@
 "id": "zdfiwdVWsMA",
 "title": "板橋新北耶誕城開幕了，新板特區全城開箱！卡娜赫拉的小動物們啟程！Christmasland in New Taipei City（Banqiao）新北歡樂耶誕城在板橋車站、市政府市民廣場、萬坪都會公園",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 16645,
+"views": 16683,
 "sec": 4707,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -6746,12 +6746,23 @@
 "tw": true
 },
 {
+"id": "vuopEbS17MY",
+"title": "2026.12 新北歡樂耶誕城 - 盧廣仲 - 手機錢包鑰匙菸 -  魚仔 - 藍寶 - 太陽與地球 - 幾分之幾 - 我愛你",
+"channel": "EZTV",
+"views": 15618,
+"sec": 1682,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-13",
+"tw": true
+},
+{
 "id": "n1p3nqJFr2g",
 "title": "直擊新北歡樂耶誕城彩排! 幻藍小熊.婁峻碩曲目曝光｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
-"views": 15202,
+"views": 15225,
 "sec": 147,
-"published": "2026-12-11",
+"published": "2026-12-12",
 "cat": "景點燈飾",
 "seen": "2026-12-11",
 "tw": true
@@ -6768,6 +6779,17 @@
 "tw": true
 },
 {
+"id": "5pEOp90ebJY",
+"title": "2026新北歡樂耶誕城萌幻巨星耶誕演唱會 Day1 幻藍小熊、李東軒、FEniX & X-TONE、魏嘉瑩、黃偉晉、ARKiS、婁峻碩SHOU、曾沛慈、盧廣仲 演出片段（2026/12/12）",
+"channel": "超級聽團仔",
+"views": 14546,
+"sec": 14487,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-13",
+"tw": true
+},
+{
 "id": "FSj5DcLpwQo",
 "title": "2026新北歡樂耶誕城「萌幻巨星耶誕演唱會」12/12-12/13盧廣仲與玖壹壹接力壓軸 | TVBS歡樂台 四季線上",
 "channel": "四季線上4gTV",
@@ -6779,34 +6801,12 @@
 "tw": true
 },
 {
-"id": "vuopEbS17MY",
-"title": "2026.12 新北歡樂耶誕城 - 盧廣仲 - 手機錢包鑰匙菸 -  魚仔 - 藍寶 - 太陽與地球 - 幾分之幾 - 我愛你",
-"channel": "EZTV",
-"views": 13813,
-"sec": 1682,
-"published": "2026-12-13",
-"cat": "景點燈飾",
-"seen": "2026-12-13",
-"tw": true
-},
-{
-"id": "5pEOp90ebJY",
-"title": "2026新北歡樂耶誕城萌幻巨星耶誕演唱會 Day1 幻藍小熊、李東軒、FEniX & X-TONE、魏嘉瑩、黃偉晉、ARKiS、婁峻碩SHOU、曾沛慈、盧廣仲 演出片段（2026/12/12）",
-"channel": "超級聽團仔",
-"views": 13796,
-"sec": 14487,
-"published": "2026-12-13",
-"cat": "景點燈飾",
-"seen": "2026-12-13",
-"tw": true
-},
-{
 "id": "hSs9eTx_9OE",
 "title": "2026新北歡樂耶誕城｜卡娜赫拉熱氣球兔兔主燈！璀璨燈海點亮新北耶誕夜",
 "channel": "Marglue Channel",
-"views": 12645,
+"views": 12697,
 "sec": 938,
-"published": "2026-11-16",
+"published": "2026-11-17",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -6815,9 +6815,9 @@
 "id": "wFHp5U9urXc",
 "title": "2026新北耶誕城開箱！聯名卡娜赫拉　熱氣球主燈、四大區亮點整理｜NOWNEWS",
 "channel": "NOWNEWS",
-"views": 10822,
+"views": 10958,
 "sec": 89,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -6845,6 +6845,17 @@
 "tw": true
 },
 {
+"id": "x51YNLXlMXE",
+"title": "2026.12.13-玖壹壹-新北歡樂耶誕城-萌幻巨星耶誕演唱會",
+"channel": "義昆",
+"views": 10284,
+"sec": 1544,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-14",
+"tw": true
+},
+{
 "id": "-aCa5z6v78c",
 "title": "#獨家專訪 曾沛慈重返新北萌幻巨星耶誕演唱會! 親曝巡演回台進度｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
@@ -6853,6 +6864,17 @@
 "published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
+"tw": true
+},
+{
+"id": "q_WthBwhry4",
+"title": "2026/12/13 新北歡樂耶誕城-玖壹壹【做你的格、打鐵、LOCAL、心內的話組曲、一生只督妳一人、來個蹦蹦、鄉下來的、世界都看見】",
+"channel": "猛哲",
+"views": 9857,
+"sec": 2223,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -6911,17 +6933,6 @@
 "tw": true
 },
 {
-"id": "x51YNLXlMXE",
-"title": "2026.12.13-玖壹壹-新北歡樂耶誕城-萌幻巨星耶誕演唱會",
-"channel": "義昆",
-"views": 8689,
-"sec": 1544,
-"published": "2026-12-14",
-"cat": "景點燈飾",
-"seen": "2026-12-14",
-"tw": true
-},
-{
 "id": "I7F-qR6ARvE",
 "title": "新北歡樂耶誕城11/13開城! 卡娜赫拉萌翻｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
@@ -6930,17 +6941,6 @@
 "published": "2026-11-12",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
-"tw": true
-},
-{
-"id": "q_WthBwhry4",
-"title": "2026/12/13 新北歡樂耶誕城-玖壹壹【做你的格、打鐵、LOCAL、心內的話組曲、一生只督妳一人、來個蹦蹦、鄉下來的、世界都看見】",
-"channel": "猛哲",
-"views": 7675,
-"sec": 2223,
-"published": "2026-12-13",
-"cat": "景點燈飾",
-"seen": "2026-12-14",
 "tw": true
 },
 {
@@ -6980,9 +6980,9 @@
 "id": "dghklvZdAdc",
 "title": "結合卡娜赫拉! 新北歡樂耶誕城盛大開城｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
-"views": 6451,
+"views": 6454,
 "sec": 95,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -7065,6 +7065,17 @@
 "tw": true
 },
 {
+"id": "A_6srtXP8qI",
+"title": "2026新北歡樂耶誕城 萌幻巨星耶誕演唱會｜Day 2 小男孩樂團、李傑明、陳華、周予天、陳忻玥、陳勢安、Ozone、品冠、玖壹壹",
+"channel": "脆脆 cris",
+"views": 4792,
+"sec": 14539,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-14",
+"tw": true
+},
+{
 "id": "JFlzXWWwnA8",
 "title": "新北歡樂耶誕城萌幻巨星Day2 Ozone勁歌熱舞 品冠.陳勢安帶「回憶殺」｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
@@ -7098,12 +7109,23 @@
 "tw": true
 },
 {
+"id": "dDoC0Gj3Te0",
+"title": "2026.12 新北歡樂耶誕城 - GENBLUE 幻藍小熊",
+"channel": "EZTV",
+"views": 4075,
+"sec": 1142,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-13",
+"tw": true
+},
+{
 "id": "GsxZYwv0i7U",
 "title": "2026新北歡樂耶誕城盛大開城",
 "channel": "中視新聞",
-"views": 4051,
+"views": 4058,
 "sec": 31,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -7115,17 +7137,6 @@
 "views": 4008,
 "sec": 238,
 "published": "2026-12-12",
-"cat": "景點燈飾",
-"seen": "2026-12-13",
-"tw": true
-},
-{
-"id": "dDoC0Gj3Te0",
-"title": "2026.12 新北歡樂耶誕城 - GENBLUE 幻藍小熊",
-"channel": "EZTV",
-"views": 3849,
-"sec": 1142,
-"published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
 "tw": true
@@ -7145,9 +7156,9 @@
 "id": "7JeX6FwVwHY",
 "title": "❣️2026台北耶誕必拍 | 信義區20米星願永珍耶誕樹11/12正式點燈＋夢幻雪花秀 | 100位耶誕老人送禮物 | Taipei Christmas  2026",
 "channel": "Music Travel 音樂旅行",
-"views": 3746,
+"views": 3747,
 "sec": 801,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -7164,23 +7175,12 @@
 "tw": true
 },
 {
-"id": "A_6srtXP8qI",
-"title": "2026新北歡樂耶誕城 萌幻巨星耶誕演唱會｜Day 2 小男孩樂團、李傑明、陳華、周予天、陳忻玥、陳勢安、Ozone、品冠、玖壹壹",
-"channel": "脆脆 cris",
-"views": 3399,
-"sec": 14539,
-"published": "2026-12-14",
-"cat": "景點燈飾",
-"seen": "2026-12-14",
-"tw": true
-},
-{
 "id": "MXhNyaVIycc",
 "title": "新北歡樂耶誕城11/13啟動 四大主題燈區升級",
 "channel": "台視新聞 TTV NEWS",
-"views": 3227,
+"views": 3232,
 "sec": 114,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -7263,6 +7263,17 @@
 "tw": true
 },
 {
+"id": "0MyiTXvnBmg",
+"title": "2026新北歡樂耶誕城全攻略🗺️必拍光雕、隱藏版打卡點一次看！👀",
+"channel": "新北旅客 New Taipei Tour",
+"views": 2410,
+"sec": 181,
+"published": "2026-11-24",
+"cat": "景點燈飾",
+"seen": "2026-12-08",
+"tw": true
+},
+{
 "id": "zHBpx3EJ2-U",
 "title": "2026.12 新北歡樂耶誕城 - FEniX - 蓋亞 - 千萬分之一 - Play 我呸",
 "channel": "EZTV",
@@ -7274,23 +7285,12 @@
 "tw": true
 },
 {
-"id": "0MyiTXvnBmg",
-"title": "2026新北歡樂耶誕城全攻略🗺️必拍光雕、隱藏版打卡點一次看！👀",
-"channel": "新北旅客 New Taipei Tour",
-"views": 2385,
-"sec": 181,
-"published": "2026-11-23",
-"cat": "景點燈飾",
-"seen": "2026-12-08",
-"tw": true
-},
-{
 "id": "lINyyy8X-OU",
 "title": "淡水耶誕逐光點燈 逾10米主燈閃耀老街｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
 "views": 2206,
 "sec": 120,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-12",
 "tw": true
@@ -7348,6 +7348,17 @@
 "published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
+"tw": true
+},
+{
+"id": "wSzgcfj_3jo",
+"title": "2026.12 新北歡樂耶誕城 - 玖壹壹",
+"channel": "EZTV",
+"views": 1830,
+"sec": 1704,
+"published": "2026-12-14",
+"cat": "景點燈飾",
+"seen": "2026-12-15",
 "tw": true
 },
 {
@@ -7444,7 +7455,7 @@
 "channel": "泛遊情報TO'GO",
 "views": 783,
 "sec": 76,
-"published": "2026-11-14",
+"published": "2026-11-15",
 "cat": "景點燈飾",
 "seen": "2026-12-04",
 "tw": true
@@ -7750,9 +7761,9 @@
 "id": "OgCsOsDoLz8",
 "title": "2026/11/19 台北車站大聖誕樹點燈！後來好像有男團要表演，現場一堆痴情女粉絲聚集等候！只是我播到沒電只好先走了 #台北車站#直播",
 "channel": "lala20090211",
-"views": 160,
+"views": 161,
 "sec": 4648,
-"published": "2026-11-23",
+"published": "2026-11-24",
 "cat": "景點燈飾",
 "seen": "2026-12-08",
 "tw": true
@@ -7910,20 +7921,16 @@
 "cat": "景點燈飾",
 "seen": "2026-12-10",
 "tw": true
-},
-{
-"id": "8SyYPAI8ERU",
-"title": "2026中山站寶可夢聖誕樹登場！雪白星願奇幻聖誕樹、捷運光聚落　雙連站一路浪漫點燈#2026台北聖誕節#寶可夢聖誕樹#星願奇幻聖誕樹#中山站#心中山線形公園#捷運光聚落#捷米#台北聖誕景點",
-"channel": "漫遊與彈奏",
-"views": 80,
-"sec": 255,
-"published": "2026-12-11",
-"cat": "景點燈飾",
-"seen": "2026-12-11",
-"tw": true
 }
 ],
 "events": [
+{
+"title": "Audi Q3、Q5 登場 2026 德國聖誕市集",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNGstdkg1RVJmOGMyY254RnVtMUptWTNaazd5VFFvRjQ5ajJkRnB2TVJHTjU4STMxNDJoSUpsX0tnZXhVZWdTSTgyRzR4Mi1TMjBWWQ?oc=5",
+"source": "2GameSome",
+"time": "2026-12-14T23:03+08:00",
+"city": ""
+},
 {
 "title": "2026桃園聖誕村11/19起快閃46天！華泰名品城聖誕村20米高巨型聖誕樹、36攤聖誕市集一次看！",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0ZURXktRExSdElNaEg2blVVTm8zbFBMVGFMSFp4YllNNDIxQ3NaQmp4TlBQRmpUc1RFaE1IUUlQN1kyUU5YVjlpb3pZaGhpeDR2Z1FJSHYtVk8zdG55bVRrcS1NNEZMNk5LQzcyNkFVN3YwNjUzUHZQdFVaclNxZ3NQRTYzdVFrbnB6M3hpOGJIWFlTLV9TcQ?oc=5",
@@ -7958,6 +7965,13 @@
 "source": "Yahoo新聞",
 "time": "2026-12-14T20:09+08:00",
 "city": "彰化"
+},
+{
+"title": "聖誕節訪花蓮！幸福聖誕城「愛的辦桌」用山海石田邀全台入坐",
+"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUbXJjZmRMVnBCOEhxX1VwZW1VZFd0SXVUM24yRzJ0UzNnRVhUX0VuVzVrZS1tWlB5Z2FEdkxzckJOalRPVGp2UW5n?oc=5",
+"source": "更生新聞網",
+"time": "2026-12-14T19:44+08:00",
+"city": "花蓮"
 },
 {
 "title": "台中福華推歐洲五國聖誕甜點　跨年夜辦制服派對",
@@ -8081,6 +8095,13 @@
 {
 "title": "王品集團青花驕與原燒推聖誕跨年優惠！大啖A5和牛與海陸雙饗",
 "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNWlQ1UDN2cWEwZU8wbUpFUnJzenBkXzNwY013eU9PVXVHVDUwUnFIaGQ5aWtudDVKMzBobXR1UW9LVnBpUVA0VjZjRVpyMnhyblduWnFSQVNUUEdLVnR2SjVocHZGbGl5dExNQlE4dWp1aU9RTTFNbGxPclBLTlIwVXM1LVl6Mk91eVVBNHRPS25WUm9XY3dWNHlrOXljVmJNT3Q5eEFvVEVySUtIdnJhTW51VXVpMjRYaVE2QU9iMkVOckc0ZnJUVGx2TE1LTUE4M2JTSWp6UnJsN2lMYTl5TlhDREk4dnFqV3pCWTZMUkpZVFVkM2RXNjZHQTJxNWRlcW9IVXExNGtTczB4V3RUeGpncENKRFFaMmVHbGEwZEdfcXFPSlhjcTNUYU5uT1p2eHh2dEZaYmpEZ3AwOElua3ZZY0xHWGVMVTFES2x4NWs2UHZYYUZJcWJTNlVrSVQwanVMckFubld2TERwdXhEdjlDc2lHU01QcDJKc2Y3NTZxX1E?oc=5",
+"source": "LIFE 生活網",
+"time": "2026-12-14T09:17+08:00",
+"city": ""
+},
+{
+"title": "青花驕與原燒推聖誕跨年優惠 大啖A5和牛與海陸雙饗",
+"link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNa2Q0X1MxM3BmcVY5WGgwZXduRV82Z3lxNnZUNWlMUHNGeVVwNTg2ZDY5V01CTXFFR09yYWxES093ME5pRE9VZmxuUTRXSXNuUlN6WGhEV3hnVzBhRVlqVERjWnpyR0R6UlBWNlgtQUJkNDFnbTJrX2VDZ3FRam8xS3lfNnZNVU9LbXkteGJ1Q0hNZDJRWFl6NUNsRVhlOFRvM0ZrTEU3YVRBMHN3OUh5MGE2UGlObWM0dHdwNTJLTW01cjhRR3BPek5zLXU0QTZFN3NnMjZOeGNkMjF5dGp4UFJ2ZmE1eHVzR1B5VFpTcnpyeU1Lc0VsdTdoWHdZcG9Zd2gwUlIySjR2S0lEQ3o5YmdDQm4xY0NyUXpQcVYtY2VCMkpyM0tEbGRzanBTbE5EYVFaaThtSml4QlFNNEFVdlhiZzVCRUJPSnJpYTBOa0lfb1k?oc=5",
 "source": "LIFE 生活網",
 "time": "2026-12-14T09:17+08:00",
 "city": ""
@@ -9955,6 +9976,13 @@
 "city": ""
 },
 {
+"title": "獻給最懂吃的你——台北晶華集結3家日本甜點名店，將奢華一次收進聖誕禮籃",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TYUdHbnNUOHItSjFrUnM3NERKS0s0ekY2amcyNEtFR05mMXRWaGktRTdIZzd3N2ZlX3ZLdllJY3ExbUtqYllrOWNwMmdDQ0JuOVNlTExfVW9kUXhWLXc?oc=5",
+"source": "VERSE雜誌",
+"time": "2026-12-06T16:00+08:00",
+"city": "台北"
+},
+{
 "title": "台南好味 登上東京鐵塔聖誕市集",
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80TnYzUHZqWUlQejVBbXRDR29ubXZpSVI3dHI0RkxVcFlQOG1mWmJxTTFnWWdUNC1xWHBFc0FiTUxmUHVDbVRyXzRzVVg5MnJSU1VlQWtuVWJzT2dFN29uWWxOTUvSAWpBVV95cUxQbkluRllCSWNGTkE3N0J6RXNxTF9fUXlhakREYkVzSnNPTmI0Q1l4QUstSHc3cGRHVUhzcDQzYWdUT1pSdVVkREtPMTF5SzRkZkcyLTN4SVJzUWVhSV9HSF90U2psNzNoMTh3?oc=5",
 "source": "自由時報",
@@ -9995,34 +10023,6 @@
 "source": "中華新聞雲／中華日報",
 "time": "2026-12-06T12:40+08:00",
 "city": ""
-},
-{
-"title": "虎尾綠園道點燈儀式啟動 雲林縣聖誕氛圍升溫",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94N1ZWRDNGN1ZGdUxCQWkzRzVDYWM2djhfNFRGak9MUlZjclo0NTZTQlNYX2wweGt4QllONXBlN0ZlbEppczdsdEtvNU04X1lGMWc?oc=5",
-"source": "蕃新聞",
-"time": "2026-12-06T11:47+08:00",
-"city": "雲林"
-},
-{
-"title": "台新新光金控點亮雙北八大據點聖誕燈飾吳東亮邀英國、法國等駐台代表參與點燈傳祝福| 信傳媒",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDNhZnJRSWVWMjFqNTAwWVU3RmdTQ3Q3X216T0FaamotVHRjVVY1UUFHdWNpeWZxTmJCcmotR2duWDl1VDdRdkdRd3hOVFVpdGlTcmRJa1hOV2J6Qkszcmgydk16TlItenpIaGg4Q3dwU1pIRlQwUVktMVNFbmhoQlo1VQ?oc=5",
-"source": "LINE TODAY",
-"time": "2026-12-06T11:43+08:00",
-"city": ""
-},
-{
-"title": "虎尾綠園道光環境啟燈 營造溫暖聖誕氛圍",
-"link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9rM2MxUC1wWnFPRk1BTmVXZmhKNl9UXzFDZDgtWUREeno2UVAxX3J6TnVQZUVtM082YmF0NTBWMVF4dw?oc=5",
-"source": "墨新聞-MORE News",
-"time": "2026-12-06T11:33+08:00",
-"city": ""
-},
-{
-"title": "2026新竹FUN聖誕點燈啟動 高虹安市長攜手民眾傳遞祝福",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiT3NPZ1RDXzFHYlJaZWx2QklCc3hEbWhJajRyYUlnWUdmMWg0MVJ2MjJyWDFDOVE3eFU5dEhVTWN5bGdhb2IzcGx4TkJYa09DbFE?oc=5",
-"source": "蕃新聞",
-"time": "2026-12-06T11:16+08:00",
-"city": "新竹"
 }
 ],
 "live": [
@@ -10030,14 +10030,21 @@
 "id": "l4rnl78GSbw",
 "title": "🔴 North Pole Live: Webcams from Santa's Workshop",
 "channel": "Nordpol Live",
-"watching": 809,
+"watching": 1212,
 "top": true
 },
 {
 "id": "fYzlgOXdocs",
 "title": "North Pole Live 2026 🎅🏼 (Classic Edition)",
 "channel": "Festive Studio",
-"watching": 550,
+"watching": 814,
+"top": true
+},
+{
+"id": "LfY3ThzoXlw",
+"title": "Live @ Santa Claus Village",
+"channel": "City of Rovaniemi",
+"watching": 303,
 "top": true
 },
 {
@@ -10048,6 +10055,13 @@
 "top": true
 },
 {
+"id": "MH8ZIb1UT8M",
+"title": "🔴 NORTH POLE LIVE 2027 🎅 Santa's Workshop Camera & Christmas Countdown",
+"channel": "Soothing Sounds",
+"watching": 193,
+"top": true
+},
+{
 "id": "GnOIWxtAhaw",
 "title": "Live @ Santa Claus Village",
 "channel": "Visit Rovaniemi",
@@ -10055,24 +10069,17 @@
 "top": true
 },
 {
-"id": "LfY3ThzoXlw",
-"title": "Live @ Santa Claus Village",
-"channel": "City of Rovaniemi",
-"watching": 123,
-"top": true
-},
-{
-"id": "MH8ZIb1UT8M",
-"title": "🔴 NORTH POLE LIVE 2027 🎅 Santa's Workshop Camera & Christmas Countdown",
-"channel": "Soothing Sounds",
-"watching": 117,
-"top": true
-},
-{
 "id": "0QyMbAz3AcM",
 "title": "🔴 LIVE North Pole Cam 24/7 – Santa's Workshop, Elves & Reindeer 🎅 Christmas Countdown",
 "channel": "Nordpol – Santa's Headquarter",
-"watching": 43,
+"watching": 56,
+"top": true
+},
+{
+"id": "r-IWc8jwsmw",
+"title": "🔴 North Pole Live Cams 24/7 – 22 Cameras Inside Santa's Headquarters 🎄 Elves, Reindeer & Santa",
+"channel": "Nordpol – Santa's Headquarter",
+"watching": 28,
 "top": true
 },
 {
@@ -10083,13 +10090,6 @@
 "top": true
 },
 {
-"id": "r-IWc8jwsmw",
-"title": "🔴 North Pole Live Cams 24/7 – 22 Cameras Inside Santa's Headquarters 🎄 Elves, Reindeer & Santa",
-"channel": "Nordpol – Santa's Headquarter",
-"watching": 18,
-"top": true
-},
-{
 "id": "wT8Zhh9MBEE",
 "title": "Apukka Resort Live Cam Rovaniemi, Lapland by Aurora Alert Realtime",
 "channel": "Apukka Resort Rovaniemi - Glass Igloo Hotel",
@@ -10097,17 +10097,10 @@
 "top": true
 },
 {
-"id": "u0XaJX8edjg",
-"title": "🔴 LIVE: North Pole Live 🎅 Follow Santa's Journey & Count Down to Christmas ✨",
-"channel": "Merry Melodies - Christmas Carols",
-"watching": 10,
-"top": true
-},
-{
 "id": "uPeJmOJY3MY",
 "title": "🔴 Santa Claus Village LIVE 24/7 🎅 Lapland Christmas Webcam & Christmas Music | Finland",
 "channel": "Volcoholics - Wild Horizons",
-"watching": 5,
+"watching": 7,
 "top": true
 },
 {
@@ -10125,6 +10118,13 @@
 "top": true
 },
 {
+"id": "w3Yr8Z2GDHY",
+"title": "Ounasvaara Ski Resort | Rovaniemi Finland",
+"channel": "Ounasvaara Ski Resort",
+"watching": 4,
+"top": true
+},
+{
 "id": "or_QaQFlPJ0",
 "title": "🎄Santa's Workshop Live Cam 2026 🎅🏻 with Christmas Countdown & Nice List 🔴  North Pole Live 24/7",
 "channel": "Antonio Otalvaro",
@@ -10132,16 +10132,16 @@
 "top": true
 },
 {
-"id": "ULh4HzFRUwM",
-"title": "🔴 Santa Claus LIVE 24/7 🎅 Inside the North Pole Workshop | Christmas 2026",
-"channel": "Video From Santai",
+"id": "u0XaJX8edjg",
+"title": "🔴 LIVE: North Pole Live 🎅 Follow Santa's Journey & Count Down to Christmas ✨",
+"channel": "Merry Melodies - Christmas Carols",
 "watching": 3,
 "top": true
 },
 {
-"id": "w3Yr8Z2GDHY",
-"title": "Ounasvaara Ski Resort | Rovaniemi Finland",
-"channel": "Ounasvaara Ski Resort",
+"id": "ULh4HzFRUwM",
+"title": "🔴 Santa Claus LIVE 24/7 🎅 Inside the North Pole Workshop | Christmas 2026",
+"channel": "Video From Santai",
 "watching": 3,
 "top": true
 },
@@ -10153,30 +10153,9 @@
 "top": true
 },
 {
-"id": "SRxM6P5kD5c",
-"title": "North Pole Live 2026 🎅 Santa's Workshop with Elves, Mrs. Claus & Toy Train · Family Christmas Music",
-"channel": "G&J Family Fun",
-"watching": 2,
-"top": true
-},
-{
-"id": "jDkwyfltwZY",
-"title": "North Pole LIVE 2026 🎅 Santa Cam 24/7 | Watch Santa's Workshop & the Elves | Christmas Countdown",
-"channel": "SantaSecurityCam",
-"watching": 1,
-"top": true
-},
-{
 "id": "EmoTKMm5sDI",
 "title": "Live Camera - Elves Village - Levi  Resort - Lapland - Finland",
 "channel": "Hullu Poro & Elves Village",
-"watching": 0,
-"top": true
-},
-{
-"id": "ZzpHKi-3OVw",
-"title": "🔴 North Pole LIVE 2026 🎅 Santa's Village, Christmas Stories & Music 24/7",
-"channel": "World News Radio ",
 "watching": 0,
 "top": true
 },
@@ -10188,24 +10167,66 @@
 "top": true
 },
 {
-"id": "jS1t8V3Wtfk",
-"title": "🎅 Santa Tracker LIVE 🎄 Christmas Eve at the North Pole | Christmas Music 24/7",
-"channel": "Christmas Hits",
-"watching": 0,
-"top": true
-},
-{
 "id": "4t4AQ15yj1M",
 "title": "christmas lofi radio 🎄 cozy ambience to relax to",
 "channel": "Lofi Girl",
-"watching": 7002,
+"watching": 11676,
+"top": false
+},
+{
+"id": "oNUwy8HpvPY",
+"title": "🎄 Cozy Christmas Fireplace Ambience 🔥 Relaxing Christmas Music & Fireplace 🔥 Christmas Ambience",
+"channel": "Emberwood Lounge",
+"watching": 5768,
+"top": false
+},
+{
+"id": "IojxR3SGg28",
+"title": "Peaceful Christmas Music for Relaxation 🎄 Beautiful Christmas Ambience 🔥Warm Fireplace & Soft Snow❄️",
+"channel": "Harmonia Bliss",
+"watching": 4357,
+"top": false
+},
+{
+"id": "YuO31FibG38",
+"title": "Relaxing Christmas Music with Fireplace Ambience🎄Merry Christmas 2027🎅 Top Christmas Songs Playlist",
+"channel": "Winternelle Holiday",
+"watching": 4132,
+"top": false
+},
+{
+"id": "YNdaOUe_ahE",
+"title": "(NO MID-ROLL ADS) Cozy Snowfall & Christmas Porch Ambience ❄️ Winter Jazz & Fireplace Glow for Relax",
+"channel": "Calmed Cabin Ambience",
+"watching": 3792,
 "top": false
 },
 {
 "id": "8L8WE87s6S4",
 "title": "Top 50 Christmas Songs of All Time 2027 🎅🏼 Best Christmas Music Playlist",
 "channel": "Holiday Glow",
-"watching": 2293,
+"watching": 3787,
+"top": false
+},
+{
+"id": "a4osJ3eOF8k",
+"title": "🔴 LIVE! Christmas Cartoons 24/7 MARATHON 🎄📺 | Tom & Jerry, Looney Tunes, Scooby-Doo! | @wbkids",
+"channel": "WB Kids",
+"watching": 3458,
+"top": false
+},
+{
+"id": "HuP9HDzVJi8",
+"title": "🌎 LIVE Christmas 2026 Countdown Holiday World Cams | Relaxing Music 🎄",
+"channel": "WorldCam",
+"watching": 2081,
+"top": false
+},
+{
+"id": "mKCieTImjvU",
+"title": "🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026",
+"channel": "FOBOS PLANET",
+"watching": 2075,
 "top": false
 },
 {
@@ -10216,24 +10237,10 @@
 "top": false
 },
 {
-"id": "IojxR3SGg28",
-"title": "Peaceful Christmas Music for Relaxation 🎄 Beautiful Christmas Ambience 🔥Warm Fireplace & Soft Snow❄️",
-"channel": "Harmonia Bliss",
-"watching": 1780,
-"top": false
-},
-{
-"id": "YuO31FibG38",
-"title": "Relaxing Christmas Music with Fireplace Ambience🎄Merry Christmas 2027🎅 Top Christmas Songs Playlist",
-"channel": "Winternelle Holiday",
-"watching": 1648,
-"top": false
-},
-{
-"id": "mKCieTImjvU",
-"title": "🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026",
-"channel": "FOBOS PLANET",
-"watching": 1591,
+"id": "kPY6kJqg7NM",
+"title": "Cozy Christmas Living Room Winter Serenity Ambience ❄️ Snowfall Outside, Crackling Fireplace Sounds",
+"channel": "The Firelit Window",
+"watching": 1784,
 "top": false
 },
 {
@@ -10251,10 +10258,10 @@
 "top": false
 },
 {
-"id": "HuP9HDzVJi8",
-"title": "🌎 LIVE Christmas 2026 Countdown Holiday World Cams | Relaxing Music 🎄",
-"channel": "WorldCam",
-"watching": 1223,
+"id": "8pw0_tNBFkY",
+"title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
+"channel": "The Cozy Retreat",
+"watching": 1199,
 "top": false
 },
 {
@@ -10265,10 +10272,24 @@
 "top": false
 },
 {
+"id": "70bXc9U06Cw",
+"title": "Burning Logs Fireplace 4K  | Crackling Fire, Christmas Decor & Dancing Flames for Warm Nights",
+"channel": "Calmora Ęverywhere",
+"watching": 1134,
+"top": false
+},
+{
 "id": "OOH6fMCqnWg",
 "title": "RELAXING CHRISTMAS MUSIC: Soft Piano Music, Best Christmas Songs for Relax, Sleep, Study",
 "channel": "Relaxing Christmas Melodies",
 "watching": 979,
+"top": false
+},
+{
+"id": "U7fDWWcjdSs",
+"title": "RELAXING BEST CHRISTMAS 2027 🎁 Instrumental Christmas for Study, Sleep, Meditation & Relax",
+"channel": "Beautiful Instrumental Music",
+"watching": 960,
 "top": false
 },
 {
@@ -10279,31 +10300,10 @@
 "top": false
 },
 {
-"id": "70bXc9U06Cw",
-"title": "Burning Logs Fireplace 4K  | Crackling Fire, Christmas Decor & Dancing Flames for Warm Nights",
-"channel": "Calmora Ęverywhere",
-"watching": 831,
-"top": false
-},
-{
-"id": "RFWXQobZ1ts",
-"title": "Christmas Jazz Instrumental & Fireplace Sounds🎄Jazz Music in Cozy Christmas Ambience to Work, Study",
-"channel": "Cozy Little Nook",
-"watching": 828,
-"top": false
-},
-{
-"id": "8pw0_tNBFkY",
-"title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
-"channel": "The Cozy Retreat",
-"watching": 652,
-"top": false
-},
-{
-"id": "gYvIDIDjGlo",
-"title": "🔴 CHRISTMAS LIVE! 🎅 🎁  | FULL EPISODES | Teen Titans Go!, Gumball & More!",
-"channel": "Cartoon Network UK",
-"watching": 605,
+"id": "8ukA6Q4ndwE",
+"title": "Cozy Christmas Living Room Ambience ❄️ Snowfall Outside, Crackling Fireplace Sounds",
+"channel": "Winterlit Hearth",
+"watching": 848,
 "top": false
 }
 ]
