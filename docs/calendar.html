@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>下一個重要日子｜台股美股行事曆</title>
+<meta name="description" content="台指結算、四巫日、FOMC、CPI、台股美股休市日，一頁看完，全部換算成台灣時間">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ef; --panel:#ffffff; --ink:#1b1a17; --muted:#6d685e; --line:#e3ded3;
+  --accent:#d6282e; --chip:#efebe2; --row:#faf8f4; --link:#1f4fbf; --visited:#7b4fa8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121212; --panel:#1c1b1a; --ink:#f1eee8; --muted:#a29d93; --line:#2f2d2a;
+    --accent:#ff5a5f; --chip:#262422; --row:#201f1d; --link:#8fb4ff; --visited:#c5a3ef;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#121212; --panel:#1c1b1a; --ink:#f1eee8; --muted:#a29d93; --line:#2f2d2a;
+  --accent:#ff5a5f; --chip:#262422; --row:#201f1d; --link:#8fb4ff; --visited:#c5a3ef;
+}
+*{box-sizing:border-box;min-width:0}
+:root{--hot:#c2272d;--on:#f3ece0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--on:#35302a}}
+:root[data-theme="dark"]{--on:#35302a}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.5;overflow-x:clip}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;gap:12px;padding:12px 0}
+.logo{font-weight:900;font-size:22px;text-decoration:none;color:var(--ink);white-space:nowrap}.logo b{color:var(--accent)}
+.tag{color:var(--muted);font-size:13px;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit;font-size:13px;text-decoration:none;white-space:nowrap}
+@media(max-width:760px){.top{flex-wrap:wrap;gap:8px}.logo{width:100%}.tag{display:none}}
+main{max-width:900px!important;padding-top:20px!important;padding-bottom:28px!important}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;padding:18px 0 30px}footer a{color:var(--link)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><div class="top">
+    <a class="logo" href="./calendar.html">重要<b>日子</b></a>
+    <div class="tag">結算、四巫日、FOMC、CPI、休市日，全部是台灣時間</div>
+    <a class="btn" href="./news.html">📰 新聞牆</a>
+    <a class="btn" href="./">🎬 台股Tube</a>
+    <a class="btn" href="./us.html">🇺🇸 美股Tube</a>
+    <button class="btn" id="theme" aria-label="切換深淺色">深／淺</button>
+  </div></div>
+</header>
+<main class="wrap">
+<style>
+#nd{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#hero{background:var(--panel);border-bottom:1px solid var(--line);padding:24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 24px;align-items:end}
+#hero.hot{background:var(--hot);color:#fff}
+#hero p{margin:0}#hero h1{margin:4px 0 6px;font-size:clamp(25px,4.6vw,38px);line-height:1.2;font-weight:900;text-wrap:balance}
+#left{font-size:clamp(36px,8vw,64px);font-weight:900;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
+#left small{font-size:.36em;font-weight:700;margin-inline:.2em}
+#warn{grid-column:1/-1;border-top:1px solid #ffffff66;padding-top:10px;font-weight:700}
+@media(max-width:560px){#hero{grid-template-columns:minmax(0,1fr)}}
+#grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+#grid div{background:var(--panel);min-height:78px;padding:6px 7px;font-size:13px;line-height:1.35}
+#grid b{display:block;font-size:17px;font-variant-numeric:tabular-nums}#grid .we{color:var(--muted)}
+#grid .on{background:var(--on)}#grid .ov{background:var(--hot);color:#fff}#grid .now{box-shadow:inset 0 0 0 3px var(--ink)}
+#list{padding:8px 24px 16px}
+.r{display:grid;grid-template-columns:92px 52px minmax(0,1fr);gap:2px 12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.r:last-child{border:0}.r b{white-space:nowrap;font-variant-numeric:tabular-nums}.r span{color:var(--muted)}.r div small{display:block;font-size:14px;color:var(--muted)}
+.r.o b,.r.o em{color:var(--accent)}.r em{font-style:normal;font-weight:700;font-size:14px;display:block}.r.past{opacity:.55}
+@media(max-width:560px){#list{padding-inline:16px}#hero{padding:20px 16px}.r{grid-template-columns:max-content minmax(0,1fr)}.r div{grid-column:1/-1}}
+@media(max-width:560px){#grid div{padding:6px 4px}#grid b{font-size:14px}}
+details{border-top:1px solid var(--line);padding:0 24px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:700}summary::after{content:"展開";margin-left:auto;color:var(--muted);font-weight:400}details[open] summary::after{content:"收合"}
+details h3{margin:20px 0 0;font-size:20px}@media(max-width:560px){details{padding-inline:16px}}
+</style>
+<section id="nd" aria-label="下一個重要日子">
+<div id="hero"><div><p id="when"></p><h1 id="what"></h1><p id="note"></p></div><div id="left"></div><p id="warn" hidden></p></div>
+<div id="grid" aria-hidden="true"></div>
+<div id="list"></div>
+<details><summary>2027 全年重要日子</summary><div id="all"></div></details>
+</section>
+</main>
+<footer><div class="wrap">
+  資料來源：<a href="https://www.taifex.com.tw/file/taifex/CHINESE/4/2027Calendar.pdf">期交所</a>、<a href="https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=html">證交所</a>、<a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">聯準會</a>、<a href="https://www.bls.gov/schedule/news_release/cpi.htm">美國勞工統計局</a>、<a href="https://www.nyse.com/trade/hours-calendars">NYSE</a>、<a href="https://www.cmegroup.com/trading/equity-index/rolldates.html">CME</a>。核對日期：2026/12/18。<br>
+  FOMC 日期在前一次會議確認前屬暫定，颱風等臨時休市以官方公告為準。內容<b>不構成任何投資建議</b>。
+</div></footer>
+<script>
+{
+const EV=[["2026-12-18", "2026-12-18", "21:30", "21:30", "期貨", "小那斯達克、微道瓊 12 月期貨最後交易", ""],
+["2026-12-18", "2026-12-18", "收盤", "23:59", "結算", "四巫日：美股 12 月選擇權到期", "台灣時間隔天 05:00 收盤"],
+["2026-12-24", "2026-12-24", "收盤", "23:59", "提早收", "美股提前收盤", "台灣時間隔天 02:00 收盤"],
+["2026-12-25", "2026-12-25", "", "", "休市", "台股、美股休市", "行憲紀念日、聖誕節"],
+["2026-12-31", "2026-12-31", "收盤", "23:59", "結算", "標普 500 年底選擇權到期", "據報導 7,245 與 7,250 有大量賣權；台灣時間隔天 05:00 收盤"],
+["2027-01-01", "2027-01-01", "", "", "休市", "台股、美股休市", "元旦"],
+["2027-01-04", "2027-01-04", "", "", "開盤", "台股新年首個交易日", ""],
+["2027-01-13", "2027-01-13", "21:30", "21:30", "CPI", "美國 CPI（2026/12 數據）", ""],
+["2027-01-15", "2027-01-15", "收盤", "23:59", "結算", "美股 1 月選擇權到期", "台灣時間隔天 05:00 收盤"],
+["2027-01-18", "2027-01-18", "", "", "休市", "美股休市", "馬丁路德金恩日"],
+["2027-01-20", "2027-01-20", "13:30", "13:30", "結算", "1 月台指期、選擇權結算", ""],
+["2027-01-28", "2027-01-28", "03:00", "03:00", "FOMC", "FOMC 利率決議", "美東 1/27 14:00 公布"],
+["2027-02-01", "2027-02-01", "13:30", "13:30", "開盤", "台股農曆年封關日", ""],
+["2027-02-02", "2027-02-10", "", "", "休市", "台股春節休市", "2/2、2/3 僅辦理交割"],
+["2027-02-11", "2027-02-11", "09:00", "09:00", "開盤", "台股開紅盤", ""],
+["2027-02-11", "2027-02-11", "21:30", "21:30", "CPI", "美國 CPI（2027/01 數據）", "台股開紅盤當晚"],
+["2027-02-15", "2027-02-15", "", "", "休市", "美股休市", "華盛頓誕辰（總統日）"],
+["2027-02-17", "2027-02-17", "13:30", "13:30", "結算", "2 月台指期、選擇權結算", ""],
+["2027-02-19", "2027-02-19", "收盤", "23:59", "結算", "美股 2 月選擇權到期", "台灣時間隔天 05:00 收盤"],
+["2027-03-01", "2027-03-01", "", "", "休市", "台股休市", "和平紀念日補假"],
+["2027-03-10", "2027-03-10", "21:30", "21:30", "CPI", "美國 CPI（2027/02 數據）", ""],
+["2027-03-15", "2027-03-15", "", "", "期貨", "小那斯達克、微道瓊慣例轉倉日（H7 → M7）", "CME 慣例，非強制"],
+["2027-03-17", "2027-03-17", "13:30", "13:30", "結算", "3 月台指期、選擇權結算", ""],
+["2027-03-18", "2027-03-18", "02:00", "02:00", "FOMC", "FOMC 利率決議＋點陣圖", "美東 3/17 14:00 公布"],
+["2027-03-19", "2027-03-19", "21:30", "21:30", "期貨", "小那斯達克、微道瓊 H7 最後交易日", ""],
+["2027-03-19", "2027-03-19", "收盤", "23:59", "結算", "四巫日：美股 3 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-03-26", "2027-03-26", "", "", "休市", "美股休市", "耶穌受難日"],
+["2027-04-05", "2027-04-06", "", "", "休市", "台股休市", "兒童節、清明節"],
+["2027-04-13", "2027-04-13", "20:30", "20:30", "CPI", "美國 CPI（2027/03 數據）", ""],
+["2027-04-16", "2027-04-16", "收盤", "23:59", "結算", "美股 4 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-04-21", "2027-04-21", "13:30", "13:30", "結算", "4 月台指期、選擇權結算", ""],
+["2027-04-29", "2027-04-29", "02:00", "02:00", "FOMC", "FOMC 利率決議", "美東 4/28 14:00 公布"],
+["2027-04-30", "2027-04-30", "", "", "休市", "台股休市", "勞動節補假"],
+["2027-05-12", "2027-05-12", "20:30", "20:30", "CPI", "美國 CPI（2027/04 數據）", ""],
+["2027-05-19", "2027-05-19", "13:30", "13:30", "結算", "5 月台指期、選擇權結算", ""],
+["2027-05-21", "2027-05-21", "收盤", "23:59", "結算", "美股 5 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-05-31", "2027-05-31", "", "", "休市", "美股休市", "陣亡將士紀念日"],
+["2027-06-09", "2027-06-09", "", "", "休市", "台股休市", "端午節"],
+["2027-06-10", "2027-06-10", "02:00", "02:00", "FOMC", "FOMC 利率決議＋點陣圖", "美東 6/9 14:00 公布"],
+["2027-06-10", "2027-06-10", "20:30", "20:30", "CPI", "美國 CPI（2027/05 數據）", ""],
+["2027-06-14", "2027-06-14", "", "", "期貨", "小那斯達克、微道瓊慣例轉倉日（M7 → U7）", "CME 慣例，非強制"],
+["2027-06-16", "2027-06-16", "13:30", "13:30", "結算", "6 月台指期、選擇權結算", ""],
+["2027-06-17", "2027-06-17", "21:30", "21:30", "期貨", "小那斯達克、微道瓊 M7 最後交易日", "原定第三個週五遇六月節，提前一天"],
+["2027-06-17", "2027-06-17", "收盤", "23:59", "結算", "四巫日：美股 6 月選擇權到期", "台灣時間隔天 04:00 收盤；因六月節提前一天"],
+["2027-06-18", "2027-06-18", "", "", "休市", "美股休市", "六月節（補假）"],
+["2027-07-05", "2027-07-05", "", "", "休市", "美股休市", "獨立紀念日（補假）"],
+["2027-07-14", "2027-07-14", "20:30", "20:30", "CPI", "美國 CPI（2027/06 數據）", ""],
+["2027-07-16", "2027-07-16", "收盤", "23:59", "結算", "美股 7 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-07-21", "2027-07-21", "13:30", "13:30", "結算", "7 月台指期、選擇權結算", ""],
+["2027-07-29", "2027-07-29", "02:00", "02:00", "FOMC", "FOMC 利率決議", "美東 7/28 14:00 公布"],
+["2027-08-11", "2027-08-11", "20:30", "20:30", "CPI", "美國 CPI（2027/07 數據）", ""],
+["2027-08-18", "2027-08-18", "13:30", "13:30", "結算", "8 月台指期、選擇權結算", ""],
+["2027-08-20", "2027-08-20", "收盤", "23:59", "結算", "美股 8 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-09-06", "2027-09-06", "", "", "休市", "美股休市", "勞動節"],
+["2027-09-13", "2027-09-13", "", "", "期貨", "小那斯達克、微道瓊慣例轉倉日（U7 → Z7）", "CME 慣例，非強制"],
+["2027-09-14", "2027-09-14", "20:30", "20:30", "CPI", "美國 CPI（2027/08 數據）", ""],
+["2027-09-15", "2027-09-15", "", "", "休市", "台股休市", "中秋節"],
+["2027-09-16", "2027-09-16", "02:00", "02:00", "FOMC", "FOMC 利率決議＋點陣圖", "美東 9/15 14:00 公布"],
+["2027-09-16", "2027-09-16", "13:30", "13:30", "結算", "9 月台指期、選擇權結算", "原定 9/15 遇中秋節，順延一天"],
+["2027-09-17", "2027-09-17", "21:30", "21:30", "期貨", "小那斯達克、微道瓊 U7 最後交易日", ""],
+["2027-09-17", "2027-09-17", "收盤", "23:59", "結算", "四巫日：美股 9 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-09-28", "2027-09-28", "", "", "休市", "台股休市", "教師節"],
+["2027-10-11", "2027-10-11", "", "", "休市", "台股休市", "國慶日補假"],
+["2027-10-14", "2027-10-14", "20:30", "20:30", "CPI", "美國 CPI（2027/09 數據）", ""],
+["2027-10-15", "2027-10-15", "收盤", "23:59", "結算", "美股 10 月選擇權到期", "台灣時間隔天 04:00 收盤"],
+["2027-10-20", "2027-10-20", "13:30", "13:30", "結算", "10 月台指期、選擇權結算", ""],
+["2027-10-25", "2027-10-25", "", "", "休市", "台股休市", "臺灣光復紀念日"],
+["2027-10-27", "2027-10-27", "", "", "FOMC", "FOMC 貨幣政策策略會議（10/26–27）", "不做利率決議、不發政策聲明"],
+["2027-11-10", "2027-11-10", "21:30", "21:30", "CPI", "美國 CPI（2027/10 數據）", ""],
+["2027-11-17", "2027-11-17", "13:30", "13:30", "結算", "11 月台指期、選擇權結算", ""],
+["2027-11-18", "2027-11-18", "03:00", "03:00", "FOMC", "FOMC 利率決議＋點陣圖", "美東 11/17 14:00 公布"],
+["2027-11-19", "2027-11-19", "收盤", "23:59", "結算", "美股 11 月選擇權到期", "台灣時間隔天 05:00 收盤"],
+["2027-11-25", "2027-11-25", "", "", "休市", "美股休市", "感恩節"],
+["2027-11-26", "2027-11-26", "收盤", "23:59", "提早收", "美股提前收盤（感恩節隔天）", "台灣時間隔天 02:00 收盤"],
+["2027-12-10", "2027-12-10", "21:30", "21:30", "CPI", "美國 CPI（2027/11 數據）", ""],
+["2027-12-13", "2027-12-13", "", "", "期貨", "小那斯達克、微道瓊慣例轉倉日（Z7 → H8）", "CME 慣例，非強制"],
+["2027-12-15", "2027-12-15", "13:30", "13:30", "結算", "12 月台指期、選擇權結算", ""],
+["2027-12-17", "2027-12-17", "22:30", "22:30", "期貨", "小那斯達克、微道瓊 Z7 最後交易日", ""],
+["2027-12-17", "2027-12-17", "收盤", "23:59", "結算", "四巫日：美股 12 月選擇權到期", "台灣時間隔天 05:00 收盤"],
+["2027-12-24", "2027-12-24", "", "", "休市", "台股、美股休市", "行憲紀念日補假、聖誕節（補假）"],
+["2027-12-30", "2027-12-30", "13:30", "13:30", "開盤", "台股全年最後交易日", ""],
+["2027-12-31", "2027-12-31", "", "", "休市", "台股休市", "2028 年元旦補假"]];
+const OV={"2026-12-18": "四巫日與期貨到期同一天", "2027-02-11": "開紅盤遇上 CPI", "2027-06-10": "FOMC 與 CPI 同一天", "2027-09-16": "FOMC 與台指結算同一天", "2027-03-19": "四巫日與期貨到期同一天", "2027-06-17": "四巫日與期貨到期同一天", "2027-09-17": "四巫日與期貨到期同一天", "2027-12-17": "四巫日與期貨到期同一天"};
+const $=i=>document.getElementById(i),DAY=864e5,WK="日一二三四五六";
+const at=(d,t)=>Date.parse(d+"T"+(t||"00:00")+":00+08:00");
+const iso=t=>new Date(t+8*36e5).toISOString().slice(0,10);
+const md=d=>+d.slice(5,7)+"/"+ +d.slice(8),wd=d=>WK[new Date(d+"T00:00:00Z").getUTCDay()];
+const row=(e,now)=>{const o=OV[e[0]],past=now&&end(e)<now;return `<div class="r${o?" o":""}${past?" past":""}"><b>${md(e[0])}${e[1]!==e[0]?"–"+md(e[1]):"（"+wd(e[0])+"）"}</b><span>${e[2]||"全天"}</span><div>${e[5]}${o?`<em>重疊日：${o}</em>`:""}${e[6]?`<small>${e[6]}</small>`:""}</div></div>`};
+const end=e=>e[3]?at(e[0],e[3]):at(e[1])+DAY;
+const SH={結算:"結算",期貨:"期貨",FOMC:"FOMC",CPI:"CPI",休市:"休市",開盤:"開盤",提早收:"提早收"};
+function draw(){
+ const now=Date.now(),today=iso(now),t0=at(today);
+ const nowOn=EV.filter(e=>!e[2]&&e[0]<=today&&today<=e[1]);
+ const up=EV.filter(e=>e[2]?end(e)>now:e[0]>today).sort((a,b)=>at(a[0],a[3])-at(b[0],b[3])),n=up[0];
+ if(!n){$("what").textContent="2027 年的日子都過完了";$("when").textContent="";$("note").textContent="請更新 2028 年資料";$("left").textContent="";$("warn").hidden=true}
+ else{
+  const o=OV[n[0]],days=Math.round((at(n[0])-t0)/DAY),ms=at(n[0],n[3])-now;
+  $("hero").className=o?"hot":"";
+  $("when").textContent=`${md(n[0])}（${wd(n[0])}）${n[2]?" "+n[2]:n[1]!==n[0]?" 至 "+md(n[1]):" 全天"}`;
+  $("what").textContent=n[5];$("note").textContent=[n[6],nowOn.length?"今天："+nowOn.map(e=>e[5]).join("、"):""].filter(Boolean).join("　");
+  const clock=n[2]&&n[2]!=="收盤"&&ms<DAY;
+  $("left").innerHTML=clock?(ms>=36e5?`${Math.floor(ms/36e5)}<small>小時</small>`:"")+`${Math.floor(ms%36e5/6e4)}<small>分</small>`:days<=0?"今天":days===1?"明天":`${days}<small>天後</small>`;
+  $("warn").hidden=!o;
+  if(o){const s=EV.filter(e=>e[0]===n[0]&&e!==n);$("warn").textContent="重疊日："+o+(s.length?`，同一天還有${s.map(e=>(/\d/.test(e[2])?" "+e[2]+" ":"")+e[5]).join("、")}`:"")}
+ }
+ $("grid").innerHTML=[...Array(14)].map((_,i)=>{const d=iso(t0+i*DAY),x=EV.filter(e=>e[0]<=d&&d<=e[1]),k=[...new Set(x.map(e=>SH[e[4]]))],w=wd(d);
+  return `<div class="${"日六".includes(w)?"we ":""}${OV[d]?"ov ":x.length?"on ":""}${i?"":"now"}">${i?"週"+w:"今天"}<b>${md(d)}</b>${k.join("<br>")}</div>`}).join("");
+ const last=iso(t0+13*DAY),L=EV.filter(e=>e[1]>=today&&e[0]<=last);
+ $("list").innerHTML=L.length?L.map(e=>row(e,now)).join(""):`<p>未來 14 天沒有重要日子。</p>`;
+}
+let m="";$("all").innerHTML=EV.filter(e=>e[0]>="2027").map(e=>{const x=+e[0].slice(5,7);const h=x!==m?`<h3>${x} 月</h3>`:"";m=x;return h+row(e)}).join("");
+try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+$("theme").onclick=()=>{const c=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";document.documentElement.dataset.theme=n;try{localStorage.setItem("theme",n)}catch(e){}};
+draw();setInterval(draw,30000);
+}
+</script></body></html>
