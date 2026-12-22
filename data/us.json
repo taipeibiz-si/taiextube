@@ -1,11 +1,38 @@
 [
 {
+"id": "0JXliEyVZtM",
+"title": "The 8:30 (8:30–9:30 a.m. ET)",
+"channel": "Yahoo Finance",
+"lang": "英文",
+"published": "2026-12-22T22:32+08:00",
+"views": 525,
+"ptt": []
+},
+{
+"id": "24MoESjLU7E",
+"title": "Albanese Faces Mounting Cybersecurity Concerns in Australia",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-22T22:07+08:00",
+"views": 191,
+"ptt": []
+},
+{
+"id": "IoJNqNWDjjw",
+"title": "Wall Street Mentalist Oz Pearlman stuns 'Squawk Box' crew again",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-22T21:54+08:00",
+"views": 831,
+"ptt": []
+},
+{
 "id": "Zmf-ZaWcfl0",
 "title": "Expect the Fed to be 'one and done' after January, says JPMorgan's Stephen Parker",
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T21:04+08:00",
-"views": 1651,
+"views": 3105,
 "ptt": []
 },
 {
@@ -14,7 +41,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T21:03+08:00",
-"views": 506,
+"views": 817,
 "ptt": []
 },
 {
@@ -23,7 +50,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T21:02+08:00",
-"views": 1117,
+"views": 1638,
 "ptt": []
 },
 {
@@ -32,7 +59,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-22T20:00+08:00",
-"views": 481,
+"views": 983,
 "ptt": []
 },
 {
@@ -41,7 +68,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T19:11+08:00",
-"views": 1513,
+"views": 2551,
 "ptt": []
 },
 {
@@ -50,7 +77,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T19:05+08:00",
-"views": 2589,
+"views": 4209,
 "ptt": []
 },
 {
@@ -59,7 +86,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T17:18+08:00",
-"views": 5291,
+"views": 6250,
 "ptt": []
 },
 {
@@ -68,7 +95,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T16:30+08:00",
-"views": 7447,
+"views": 8641,
 "ptt": []
 },
 {
@@ -77,7 +104,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T16:00+08:00",
-"views": 1934,
+"views": 2299,
 "ptt": []
 },
 {
@@ -86,7 +113,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T15:33+08:00",
-"views": 3243,
+"views": 3440,
 "ptt": []
 },
 {
@@ -95,7 +122,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T15:17+08:00",
-"views": 5335,
+"views": 6009,
 "ptt": []
 },
 {
@@ -104,7 +131,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T14:41+08:00",
-"views": 2698,
+"views": 2901,
 "ptt": []
 },
 {
@@ -113,7 +140,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T13:59+08:00",
-"views": 7041,
+"views": 7462,
 "ptt": []
 },
 {
@@ -122,7 +149,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T13:20+08:00",
-"views": 3577,
+"views": 3686,
 "ptt": []
 },
 {
@@ -131,7 +158,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T13:18+08:00",
-"views": 4451,
+"views": 4663,
 "ptt": []
 },
 {
@@ -167,16 +194,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T09:39+08:00",
-"views": 0,
-"ptt": []
-},
-{
-"id": "0JXliEyVZtM",
-"title": "The 8:30 (8:30–9:30 a.m. ET)",
-"channel": "Yahoo Finance",
-"lang": "英文",
-"published": "2026-12-22T09:37+08:00",
-"views": 224,
+"views": 216,
 "ptt": []
 },
 {
@@ -185,7 +203,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-22T09:06+08:00",
-"views": 157862,
+"views": 161766,
 "ptt": []
 },
 {
@@ -194,7 +212,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T08:56+08:00",
-"views": 10944,
+"views": 11298,
 "ptt": []
 },
 {
@@ -203,7 +221,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-22T08:50+08:00",
-"views": 55613,
+"views": 56469,
 "ptt": []
 },
 {
@@ -212,7 +230,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-22T08:39+08:00",
-"views": 81753,
+"views": 83294,
 "ptt": []
 },
 {
@@ -221,7 +239,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-12-22T08:34+08:00",
-"views": 71843,
+"views": 74185,
 "ptt": []
 },
 {
@@ -230,7 +248,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T08:26+08:00",
-"views": 10176,
+"views": 10520,
 "ptt": []
 },
 {
@@ -239,16 +257,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T06:51+08:00",
-"views": 126345,
-"ptt": []
-},
-{
-"id": "DMUTS9mBijc",
-"title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-22T06:19+08:00",
-"views": 1796,
+"views": 131139,
 "ptt": []
 },
 {
@@ -258,6 +267,15 @@
 "lang": "英文",
 "published": "2026-12-22T06:19+08:00",
 "views": 14601,
+"ptt": []
+},
+{
+"id": "DMUTS9mBijc",
+"title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-22T06:19+08:00",
+"views": 1935,
 "ptt": []
 },
 {
@@ -284,7 +302,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T05:42+08:00",
-"views": 2580,
+"views": 2574,
 "ptt": []
 },
 {
@@ -293,7 +311,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T05:41+08:00",
-"views": 4136,
+"views": 4210,
 "ptt": []
 },
 {
@@ -311,7 +329,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T04:27+08:00",
-"views": 27551,
+"views": 27759,
 "ptt": []
 },
 {
@@ -320,7 +338,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T04:01+08:00",
-"views": 2520,
+"views": 2551,
 "ptt": []
 },
 {
@@ -329,7 +347,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T04:00+08:00",
-"views": 1748,
+"views": 1781,
 "ptt": []
 },
 {
@@ -365,7 +383,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T02:56+08:00",
-"views": 3411,
+"views": 3430,
 "ptt": []
 },
 {
@@ -374,7 +392,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T02:47+08:00",
-"views": 2479,
+"views": 2526,
 "ptt": []
 },
 {
@@ -383,7 +401,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T02:36+08:00",
-"views": 11042,
+"views": 11133,
 "ptt": []
 },
 {
@@ -392,7 +410,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T02:35+08:00",
-"views": 66193,
+"views": 66819,
 "ptt": []
 },
 {
@@ -401,7 +419,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-22T02:27+08:00",
-"views": 4104,
+"views": 4145,
 "ptt": []
 },
 {
@@ -410,7 +428,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T02:00+08:00",
-"views": 36221,
+"views": 36607,
 "ptt": []
 },
 {
@@ -446,7 +464,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T01:30+08:00",
-"views": 3481,
+"views": 3524,
 "ptt": []
 },
 {
@@ -459,21 +477,21 @@
 "ptt": []
 },
 {
-"id": "NOWjCmSYabk",
-"title": "NTT CEO Doug Adams on data centers: Demand is 'extraordinarily strong'",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-22T00:44+08:00",
-"views": 6944,
-"ptt": []
-},
-{
 "id": "4JixsBqLfzk",
 "title": "How AI Could Transform America’s Infrastructure",
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-22T00:44+08:00",
 "views": 3803,
+"ptt": []
+},
+{
+"id": "NOWjCmSYabk",
+"title": "NTT CEO Doug Adams on data centers: Demand is 'extraordinarily strong'",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-22T00:44+08:00",
+"views": 6944,
 "ptt": []
 },
 {
@@ -509,7 +527,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-22T00:15+08:00",
-"views": 47421,
+"views": 48124,
 "ptt": []
 },
 {
@@ -599,7 +617,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-21T23:03+08:00",
-"views": 7544,
+"views": 7587,
 "ptt": []
 },
 {
@@ -626,7 +644,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-21T22:31+08:00",
-"views": 4596,
+"views": 4676,
 "ptt": []
 },
 {
@@ -738,21 +756,12 @@
 "ptt": []
 },
 {
-"id": "yaILbhzy0ig",
-"title": "OpenAI Pauses Experimental AI Model",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-21T14:43+08:00",
-"views": 105498,
-"ptt": []
-},
-{
 "id": "WckxJjzKXDI",
 "title": "2026/12/21(一)晶片禁令再升級 外資放假 臺股集氣 臺股封關拚四萬?【早晨財經速解讀】",
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-21T09:08+08:00",
-"views": 210479,
+"views": 210684,
 "ptt": []
 },
 {
@@ -761,7 +770,7 @@
 "channel": "美股探路客",
 "lang": "中文",
 "published": "2026-12-20T21:00+08:00",
-"views": 176633,
+"views": 177191,
 "ptt": []
 },
 {
@@ -797,7 +806,7 @@
 "channel": "股癌 Gooaye",
 "lang": "中文",
 "published": "2026-12-19T15:30+08:00",
-"views": 55997,
+"views": 56121,
 "ptt": []
 },
 {
@@ -824,7 +833,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-19T08:33+08:00",
-"views": 130741,
+"views": 130767,
 "ptt": []
 },
 {
@@ -1017,15 +1026,6 @@
 "ptt": []
 },
 {
-"id": "zlEfjtJG5eU",
-"title": "Sen. Kevin Cramer on Lutnick testimony: The most disappointing thing was the deflection",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-18T22:23+08:00",
-"views": 4889,
-"ptt": []
-},
-{
 "id": "1aVtpw0a6FM",
 "title": "老黃洗清嫌疑！AI融資新套路？美光缺貨到2028！微軟AI賣不動？癌症疫苗又成了！",
 "channel": "美投侃新聞",
@@ -1040,7 +1040,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-18T09:09+08:00",
-"views": 234176,
+"views": 234193,
 "ptt": []
 },
 {
@@ -1049,7 +1049,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-18T09:03+08:00",
-"views": 129900,
+"views": 129915,
 "ptt": []
 },
 {
@@ -1157,7 +1157,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-17T20:30+08:00",
-"views": 143138,
+"views": 143311,
 "ptt": []
 },
 {
@@ -1175,7 +1175,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-17T09:08+08:00",
-"views": 207850,
+"views": 207890,
 "ptt": []
 },
 {
@@ -1184,7 +1184,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-17T09:07+08:00",
-"views": 119985,
+"views": 120008,
 "ptt": []
 },
 {
@@ -1283,7 +1283,7 @@
 "channel": "凱基證券樂活投資人",
 "lang": "中文",
 "published": "2026-12-16T11:03+08:00",
-"views": 70,
+"views": 71,
 "ptt": []
 },
 {
@@ -1310,7 +1310,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-16T09:18+08:00",
-"views": 75698,
+"views": 75708,
 "ptt": []
 },
 {
@@ -1319,7 +1319,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-16T09:08+08:00",
-"views": 219639,
+"views": 219665,
 "ptt": []
 },
 {
@@ -1355,7 +1355,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-12-15T07:59+08:00",
-"views": 163843,
+"views": 163845,
 "ptt": []
 },
 {
@@ -1382,7 +1382,7 @@
 "channel": "美股探路客",
 "lang": "中文",
 "published": "2026-12-13T11:21+08:00",
-"views": 249593,
+"views": 249619,
 "ptt": []
 },
 {
@@ -1391,7 +1391,7 @@
 "channel": "財經M平方",
 "lang": "中文",
 "published": "2026-12-13T09:00+08:00",
-"views": 38137,
+"views": 38140,
 "ptt": []
 }
 ]
