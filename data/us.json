@@ -1,11 +1,65 @@
 [
 {
+"id": "D7cBA-C6AfY",
+"title": "Market Midday: Stocks Lower, Tech Leaders Called to Washington, Home Prices Rise",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-30T01:32+08:00",
+"views": 69,
+"ptt": []
+},
+{
+"id": "6l4vd9RiuXc",
+"title": "Big Tech signals more AI spending",
+"channel": "CNBC Television",
+"lang": "英文",
+"published": "2026-12-30T01:24+08:00",
+"views": 432,
+"ptt": []
+},
+{
+"id": "K1_aw_obhsw",
+"title": "Trump’s Next Steps in Question Following Cuban Airstrikes",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-30T01:10+08:00",
+"views": 709,
+"ptt": []
+},
+{
+"id": "TQMGZmOMuac",
+"title": "What Anthropic’s privacy backlash means for AI",
+"channel": "Yahoo Finance",
+"lang": "英文",
+"published": "2026-12-30T01:00+08:00",
+"views": 76,
+"ptt": []
+},
+{
+"id": "KctbIeHDUuk",
+"title": "Oil Analyst Sen Says Shorting Crude Is ‘Dangerous Trade’",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-30T00:57+08:00",
+"views": 164,
+"ptt": []
+},
+{
+"id": "FyltHo3E53s",
+"title": "The Geopolitical Implications of US Airstrikes on Cuba",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-30T00:57+08:00",
+"views": 2338,
+"ptt": []
+},
+{
 "id": "UgnESRCApnk",
 "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-30T00:41+08:00",
-"views": 40,
+"views": 109,
 "ptt": []
 },
 {
@@ -14,7 +68,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-30T00:32+08:00",
-"views": 156,
+"views": 524,
 "ptt": []
 },
 {
@@ -23,16 +77,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-30T00:30+08:00",
-"views": 255,
-"ptt": []
-},
-{
-"id": "msNEtttXIWs",
-"title": "Earnings Expectations Are Too High, Says Crossmark's Fernandez",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-30T00:29+08:00",
-"views": 132,
+"views": 881,
 "ptt": []
 },
 {
@@ -41,7 +86,16 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-30T00:29+08:00",
-"views": 323,
+"views": 500,
+"ptt": []
+},
+{
+"id": "msNEtttXIWs",
+"title": "Earnings Expectations Are Too High, Says Crossmark's Fernandez",
+"channel": "Bloomberg Television",
+"lang": "英文",
+"published": "2026-12-30T00:29+08:00",
+"views": 254,
 "ptt": []
 },
 {
@@ -50,7 +104,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-30T00:00+08:00",
-"views": 495,
+"views": 524,
 "ptt": []
 },
 {
@@ -59,7 +113,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-29T23:40+08:00",
-"views": 797,
+"views": 1182,
 "ptt": []
 },
 {
@@ -68,7 +122,7 @@
 "channel": "CNBC Television",
 "lang": "英文",
 "published": "2026-12-29T23:38+08:00",
-"views": 2109,
+"views": 3534,
 "ptt": []
 },
 {
@@ -104,7 +158,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T22:31+08:00",
-"views": 1806,
+"views": 2014,
 "ptt": []
 },
 {
@@ -149,7 +203,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-29T09:10+08:00",
-"views": 150644,
+"views": 151792,
 "ptt": []
 },
 {
@@ -158,7 +212,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T08:28+08:00",
-"views": 8010,
+"views": 8262,
 "ptt": []
 },
 {
@@ -176,7 +230,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-29T07:57+08:00",
-"views": 81844,
+"views": 82966,
 "ptt": []
 },
 {
@@ -185,7 +239,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-29T07:53+08:00",
-"views": 30533,
+"views": 31035,
 "ptt": []
 },
 {
@@ -194,7 +248,7 @@
 "channel": "Bloomberg Television",
 "lang": "英文",
 "published": "2026-12-29T07:07+08:00",
-"views": 39013,
+"views": 39831,
 "ptt": []
 },
 {
@@ -239,7 +293,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T06:07+08:00",
-"views": 13938,
+"views": 14079,
 "ptt": []
 },
 {
@@ -257,7 +311,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T06:00+08:00",
-"views": 0,
+"views": 20,
 "ptt": []
 },
 {
@@ -293,7 +347,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T05:00+08:00",
-"views": 2331,
+"views": 2356,
 "ptt": []
 },
 {
@@ -311,7 +365,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-29T04:00+08:00",
-"views": 2578,
+"views": 2624,
 "ptt": []
 },
 {
@@ -482,7 +536,7 @@
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-28T23:42+08:00",
-"views": 838,
+"views": 1075,
 "ptt": []
 },
 {
@@ -554,7 +608,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-28T19:00+08:00",
-"views": 149085,
+"views": 152904,
 "ptt": []
 },
 {
@@ -563,7 +617,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-28T19:00+08:00",
-"views": 4648,
+"views": 4739,
 "ptt": []
 },
 {
@@ -608,7 +662,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-28T09:07+08:00",
-"views": 190197,
+"views": 190326,
 "ptt": []
 },
 {
@@ -671,7 +725,7 @@
 "channel": "美股探路客",
 "lang": "中文",
 "published": "2026-12-27T09:38+08:00",
-"views": 116912,
+"views": 117037,
 "ptt": []
 },
 {
@@ -680,7 +734,7 @@
 "channel": "財經M平方",
 "lang": "中文",
 "published": "2026-12-27T09:00+08:00",
-"views": 40006,
+"views": 40062,
 "ptt": []
 },
 {
@@ -707,7 +761,7 @@
 "channel": "股癌 Gooaye",
 "lang": "中文",
 "published": "2026-12-26T17:00+08:00",
-"views": 40422,
+"views": 40506,
 "ptt": []
 },
 {
@@ -716,7 +770,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-26T10:00+08:00",
-"views": 71658,
+"views": 71795,
 "ptt": []
 },
 {
@@ -743,7 +797,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-25T06:54+08:00",
-"views": 76476,
+"views": 76482,
 "ptt": []
 },
 {
@@ -945,30 +999,12 @@
 "ptt": []
 },
 {
-"id": "tQ3PKkdB8Pk",
-"title": "Myles Garrett on life with the Rams, the NFL’s push for 18 games and his ambitions as a team owner",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-24T23:00+08:00",
-"views": 6467,
-"ptt": []
-},
-{
 "id": "OMmmCr6GZZM",
 "title": "Rare Earth Stocks Are Trading on Headlines, Not Fundamentals | The 8:30",
 "channel": "Yahoo Finance",
 "lang": "英文",
 "published": "2026-12-24T22:31+08:00",
 "views": 5379,
-"ptt": []
-},
-{
-"id": "_EM6t1PK9O4",
-"title": "Fed won't bend to Trump's rate-cut demands: Former Dallas Fed president Fisher",
-"channel": "CNBC Television",
-"lang": "英文",
-"published": "2026-12-24T22:14+08:00",
-"views": 19326,
 "ptt": []
 },
 {
@@ -1004,7 +1040,7 @@
 "channel": "CNBC International",
 "lang": "英文",
 "published": "2026-12-24T19:00+08:00",
-"views": 42575,
+"views": 42606,
 "ptt": []
 },
 {
@@ -1044,33 +1080,6 @@
 "ptt": []
 },
 {
-"id": "3784m32vyvk",
-"title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-24T15:16+08:00",
-"views": 14770,
-"ptt": []
-},
-{
-"id": "4MzYvCuDUUQ",
-"title": "US and China Play Truce or Dare With Chips and Rare Earths",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-24T14:58+08:00",
-"views": 5187,
-"ptt": []
-},
-{
-"id": "tkszehoxCcY",
-"title": "US-China Trade Truce at Risk From New Tech Curbs",
-"channel": "Bloomberg Television",
-"lang": "英文",
-"published": "2026-12-24T14:10+08:00",
-"views": 16337,
-"ptt": []
-},
-{
 "id": "lWccXy7MeQw",
 "title": "中美休戰再續半年！通脹何時見頂？馬黃聯手擴算力！AI股誰能笑到最後？AI炒股大翻車？",
 "channel": "美投侃新聞",
@@ -1085,7 +1094,7 @@
 "channel": "游庭皓的財經皓角",
 "lang": "中文",
 "published": "2026-12-24T09:08+08:00",
-"views": 185923,
+"views": 185937,
 "ptt": []
 },
 {
@@ -1103,7 +1112,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-24T08:09+08:00",
-"views": 122098,
+"views": 122123,
 "ptt": []
 },
 {
@@ -1121,7 +1130,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-12-24T05:07+08:00",
-"views": 137397,
+"views": 137532,
 "ptt": []
 },
 {
@@ -1220,7 +1229,7 @@
 "channel": "視野環球財經",
 "lang": "中文",
 "published": "2026-12-23T08:54+08:00",
-"views": 109391,
+"views": 109399,
 "ptt": []
 },
 {
@@ -1269,15 +1278,6 @@
 "ptt": []
 },
 {
-"id": "brc97HFmSw8",
-"title": "What Washington's Chip Crackdown Means for AI Stocks | Market Hang",
-"channel": "Yahoo Finance",
-"lang": "英文",
-"published": "2026-12-23T03:24+08:00",
-"views": 2534,
-"ptt": []
-},
-{
 "id": "wzMM3m5YYcM",
 "title": "Can Abu Dhabi Build Fintech Talent as AI Changes the Jobs?",
 "channel": "CNBC International",
@@ -1301,7 +1301,7 @@
 "channel": "美投侃新聞",
 "lang": "中文",
 "published": "2026-12-22T08:50+08:00",
-"views": 64082,
+"views": 64091,
 "ptt": []
 },
 {
@@ -1319,7 +1319,7 @@
 "channel": "老李玩錢",
 "lang": "中文",
 "published": "2026-12-22T08:34+08:00",
-"views": 124010,
+"views": 124062,
 "ptt": []
 },
 {
@@ -1337,7 +1337,7 @@
 "channel": "美股探路客",
 "lang": "中文",
 "published": "2026-12-20T21:00+08:00",
-"views": 207644,
+"views": 207665,
 "ptt": []
 },
 {
