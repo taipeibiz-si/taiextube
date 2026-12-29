@@ -56,6 +56,7 @@ header{padding:22px 0 8px;text-align:center}
 .seg button{border:none;background:var(--bg2);color:var(--muted);padding:9px 14px;font:inherit;font-size:14px;cursor:pointer}
 .seg button.on{background:var(--gold);color:#2b1d00;font-weight:700}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}
+.chips:empty{display:none}
 .chip{flex:none;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
 .chip.on{background:var(--gold);border-color:var(--gold);color:#2b1d00;font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding-bottom:30px}
@@ -104,9 +105,9 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
     <a class="btn" href="./">🎬 台股Tube</a>
   </div>
   <header>
-    <h1 class="logo">🎄 <em>聖誕</em>特輯<span>Tube</span></h1>
+    <h1 class="logo" id="logo">🎄 <em>聖誕</em>特輯<span>Tube</span></h1>
     <div class="count" id="count"></div>
-    <div><button class="livebtn" id="liveBtn" hidden><span class="dot"></span>聖誕直播・芬蘭聖誕老人村 24 小時</button></div>
+    <div><button class="livebtn" id="liveBtn" hidden><span class="dot"></span><span id="liveText">聖誕直播・芬蘭聖誕老人村 24 小時</span></button></div>
     <div class="lights" aria-hidden="true"></div>
   </header>
 
@@ -118,6 +119,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;paddin
       <button data-sort="new">🆕 最新</button>
     </div>
   </div>
+  <div class="chips" id="kinds"></div>
   <div class="chips" id="chips"></div>
   <main id="main"></main>
 </div>
@@ -151,11 +153,30 @@ const store = {
 };
 let later = new Set(store.get("xmas_later", [])), watched = new Set(store.get("xmas_watched", []));
 DATA.live = DATA.live || [];
-const TABS = [...(DATA.live.length ? [{key:"live", label:"🔴 聖誕直播"}] : []),
+DATA.kinds = DATA.kinds || [];
+// ── 現在是哪個節慶：12/1～12/25 聖誕、12/26～1/6 跨年、1/7～3/7 春節元宵 ──
+const LUNAR_NY = new Date(2027, 1, 6), LANTERN = new Date(2027, 1, 20), LANTERN_END = new Date(2027, 2, 7);
+const SEASON = (() => { const n = new Date(), m = n.getMonth(), d = n.getDate();
+  if(m===11 && d<=25) return "xmas";
+  if((m===11 && d>25) || (m===0 && d<=6)) return "newyear";
+  return "lunar"; })();
+const SEASON_INFO = {
+  xmas:    {logo:"🎄 <em>聖誕</em>特輯<span>Tube</span>", title:"聖誕特輯Tube 🎄", live:"聖誕直播・芬蘭聖誕老人村 24 小時", tab:"🔴 聖誕直播"},
+  newyear: {logo:"🎆 <em>跨年</em>特輯<span>Tube</span>", title:"跨年特輯Tube 🎆", live:"跨年直播・倒數煙火、聖誕老人村", tab:"🔴 跨年直播"},
+  lunar:   {logo:"🧧 <em>新春</em>特輯<span>Tube</span>", title:"新春特輯Tube 🧧", live:"新春直播・燈會、廟會、聖誕老人村", tab:"🔴 新春直播"},
+}[SEASON];
+$("logo").innerHTML = SEASON_INFO.logo; document.title = SEASON_INFO.title; $("liveText").textContent = SEASON_INFO.live;
+// 跨年、春節期間，台灣的直播排前面（聖誕期間是聖誕老人村排前面）
+if(SEASON!=="xmas") DATA.live.sort((a, b) => ((b.badge||"").includes("台灣") ? 1 : 0) - ((a.badge||"").includes("台灣") ? 1 : 0));
+// 當季的分類排前面
+const ORDER = {xmas:["xmas","newyear","lunar"], newyear:["newyear","xmas","lunar"], lunar:["lunar","newyear","xmas"]}[SEASON];
+DATA.cats = DATA.cats.map((c, i) => ({...c, i})).sort((a, b) =>
+  ORDER.indexOf(a.season||"xmas") - ORDER.indexOf(b.season||"xmas") || a.i - b.i);
+const TABS = [...(DATA.live.length ? [{key:"live", label:SEASON_INFO.tab}] : []),
               ...DATA.cats.map(c => ({key:c.name, label:c.icon + " " + c.name})),
               {key:"events", label:"📍 活動情報"}, {key:"later", label:"🔖 稍後觀看"}];
 // 網址加 #live 會直接打開直播，例如 xmas.html#live
-let state = {tab: location.hash==="#live" && DATA.live.length ? "live" : DATA.cats[0].name, sort:"hot", q:"", chip:"全部", shown:48};
+let state = {tab: location.hash==="#live" && DATA.live.length ? "live" : DATA.cats[0].name, sort:"hot", q:"", chip:"全部", kind:"全部", shown:48};
 $("updated").textContent = UPDATED;
 
 // ── 倒數 ──
@@ -164,11 +185,21 @@ $("updated").textContent = UPDATED;
   const xmas = new Date(y, 11, 25), eve = new Date(y, 11, 24), ny = new Date(now.getMonth()===0 ? y : y+1, 0, 1);
   const days = d => Math.ceil((d - new Date(y, now.getMonth(), now.getDate())) / 864e5);
   let html;
+  const same = (a, b) => a.getMonth()===b.getMonth() && a.getDate()===b.getDate() && a.getFullYear()===b.getFullYear();
+  const eveLunar = new Date(LUNAR_NY - 864e5);
   if(now.getMonth()===11 && now.getDate()===24) html = "🌟 今天是<b>平安夜</b>";
   else if(now.getMonth()===11 && now.getDate()===25) html = "🎅 <b>聖誕快樂！</b>Merry Christmas";
+  else if(now.getMonth()===11 && now.getDate()===31) html = "🎆 今晚<b>跨年</b>！一起倒數";
   else if(now < eve) html = `距離聖誕節還有 <b>${days(xmas)}</b> 天`;
-  else if(now.getMonth()===0 && now.getDate()<=6) html = "🎆 <b>新年快樂！</b>";
-  else html = `距離新年還有 <b>${days(ny)}</b> 天`;
+  else if(now.getMonth()===11) html = `距離跨年還有 <b>${days(ny)}</b> 天`;
+  else if(now.getMonth()===0 && now.getDate()<=6) html = "🎆 <b>新年快樂！</b>Happy New Year";
+  else if(same(now, eveLunar)) html = "🧨 今天是<b>除夕</b>，圍爐團圓";
+  else if(now < LUNAR_NY) html = `距離春節（大年初一 2/6）還有 <b>${days(LUNAR_NY)}</b> 天`;
+  else if(now < new Date(2027, 1, 11)) html = "🧧 <b>新年快樂！</b>羊年行大運";
+  else if(same(now, LANTERN)) html = "🏮 <b>元宵節快樂！</b>台灣燈會今晚開燈";
+  else if(now < LANTERN) html = `距離元宵節還有 <b>${days(LANTERN)}</b> 天`;
+  else if(now <= LANTERN_END) html = "🏮 <b>台灣燈會</b>苗栗展出到 3/7";
+  else html = `距離聖誕節還有 <b>${days(new Date(y, 11, 25))}</b> 天`;
   $("count").innerHTML = html;
 })();
 
@@ -254,7 +285,7 @@ function liveCard(v){
       <div class="title" data-play="${v.id}">${esc(v.title)}</div>
       <div class="ch">${esc(v.channel)}</div>
       <div class="meta">
-        ${v.top ? `<span class="pill top">🎅 聖誕老人村・北極圈</span>` : ""}
+        ${v.badge || v.top ? `<span class="pill top">${esc(v.badge || "🎅 聖誕老人村・北極圈")}</span>` : ""}
         ${v.watching ? `<span class="pill">${v.watching.toLocaleString()} 人正在看</span>` : ""}
       </div>
       <div class="acts"><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">YouTube 開啟</a></div>
@@ -263,13 +294,20 @@ function liveCard(v){
 }
 
 function drawEvents(){
+  const kc = {};
+  DATA.events.forEach(e => { if(e.kind) kc[e.kind] = (kc[e.kind]||0) + 1; });
+  const kindRow = DATA.kinds.length ? ["全部", ...DATA.kinds.map(k => k[0]).filter(k => kc[k])].map(k => {
+    const label = k==="全部" ? "🎉 所有節慶" : DATA.kinds.find(x => x[0]===k)[1] + " " + kc[k];
+    return `<button class="chip ${k===state.kind?"on":""}" data-kind="${esc(k)}">${esc(label)}</button>`; }).join("") : "";
+  const pool = state.kind==="全部" ? DATA.events : DATA.events.filter(e => e.kind===state.kind);
   const counts = {};
-  DATA.events.forEach(e => { if(e.city) counts[e.city] = (counts[e.city]||0) + 1; });
+  pool.forEach(e => { if(e.city) counts[e.city] = (counts[e.city]||0) + 1; });
   const cities = Object.keys(counts).sort((a,b)=>counts[b]-counts[a]);
   if(state.chip!=="全部" && !cities.includes(state.chip)) state.chip = "全部";
+  $("kinds").innerHTML = kindRow;
   $("chips").innerHTML = ["全部", ...cities].map(c =>
     `<button class="chip ${c===state.chip?"on":""}" data-chip="${esc(c)}">${c==="全部"?"🇹🇼 全台":"📍 "+esc(c)+" "+counts[c]}</button>`).join("");
-  let arr = DATA.events;
+  let arr = pool;
   if(state.chip!=="全部") arr = arr.filter(e => e.city===state.chip);
   if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(e => (e.title+" "+e.source+" "+e.city).toLowerCase().includes(q)); }
   const rows = arr.slice(0, state.shown * 3).map(e => {
@@ -277,13 +315,13 @@ function drawEvents(){
     return `<div class="ev"><time>${d.getMonth()+1}/${d.getDate()}</time><span>${e.city?`<span class="city">${esc(e.city)}</span>`:""}<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a><span class="src">${esc(e.source)}</span></span></div>`;
   }).join("");
   $("main").innerHTML = rows ? `<div class="events">${rows}</div>` + (arr.length > state.shown*3 ? `<button class="more" id="more">再看更多</button>` : "")
-                             : `<div class="empty">目前還沒有活動消息，晚一點再來看看 🎄</div>`;
+                             : `<div class="empty">目前還沒有活動消息，晚一點再來看看 🎉</div>`;
 }
 
 function draw(){
   drawTabs();
   if(state.tab==="events"){ drawEvents(); return; }
-  $("chips").innerHTML = "";
+  $("chips").innerHTML = ""; $("kinds").innerHTML = "";
   if(state.tab==="live"){
     let arr = DATA.live;
     if(state.q){ const q = state.q.toLowerCase(); arr = arr.filter(v => (v.title+" "+v.channel).toLowerCase().includes(q)); }
@@ -301,13 +339,14 @@ function draw(){
 }
 
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-tab],[data-sort],[data-chip],[data-play],[data-later],#more");
+  const t = e.target.closest("[data-tab],[data-sort],[data-chip],[data-kind],[data-play],[data-later],#more");
   if(!t) return;
   if(t.id==="more"){ state.shown += 48; draw(); return; }
   const d = t.dataset;
   if(d.tab){ state.tab = d.tab; state.shown = 48; state.chip = "全部"; draw(); scrollTo({top:0}); }
   else if(d.sort){ state.sort = d.sort; document.querySelectorAll("#sort button").forEach(b => b.classList.toggle("on", b===t)); draw(); }
   else if(d.chip){ state.chip = d.chip; draw(); }
+  else if(d.kind){ state.kind = d.kind; state.chip = "全部"; draw(); }
   else if(d.play){ openPlayer(d.play); }
   else if(d.later){ later.has(d.later) ? later.delete(d.later) : later.add(d.later); store.set("xmas_later", [...later]); draw(); }
 });

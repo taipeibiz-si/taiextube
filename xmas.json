@@ -1,5 +1,5 @@
 {
-  "說明": "聖誕特輯的搜尋設定。每個分類可以有好幾個搜尋關鍵字；min_sec / max_sec 是影片長度限制（秒）。標題一定要符合 must 才會留下，出現 exclude 裡的字就不要。12/1～1/6 才會更新，想全年更新就把 always_on 改成 true。 events 是「活動情報」欄的新聞來源（Google 新聞，最近 30 天），會列出台灣各地聖誕市集、點燈、聖誕大餐的消息。 prefer 是優先排前面的關鍵字（台灣各地名稱、百貨商場），max_days 是只留幾天內上傳的影片。 events_exclude 是活動情報要排除的字，標題或媒體名稱出現就不顯示（例如港澳、中國、星馬的新聞）。 live 是「聖誕直播」的搜尋設定：只找正在直播的影片，prefer 裡的（芬蘭聖誕老人村、拉普蘭、北極）排最前面。 分類裡的 must 會取代全站的 must，must_also 是額外還要符合的字；note 是顯示在分頁上方的說明。 分類裡的 exclude 是這個分類額外要排除的字（例如 360° 分頁排除卡通、遊戲）。",
+  "說明": "聖誕特輯的搜尋設定。每個分類可以有好幾個搜尋關鍵字；min_sec / max_sec 是影片長度限制（秒）。標題一定要符合 must 才會留下，出現 exclude 裡的字就不要。12/1～1/6 才會更新，想全年更新就把 always_on 改成 true。 events 是「活動情報」欄的新聞來源（Google 新聞，最近 30 天），會列出台灣各地聖誕市集、點燈、聖誕大餐的消息。 prefer 是優先排前面的關鍵字（台灣各地名稱、百貨商場），max_days 是只留幾天內上傳的影片。 events_exclude 是活動情報要排除的字，標題或媒體名稱出現就不顯示（例如港澳、中國、星馬的新聞）。 live 是「聖誕直播」的搜尋設定：只找正在直播的影片，prefer 裡的（芬蘭聖誕老人村、拉普蘭、北極）排最前面。 分類裡的 must 會取代全站的 must，must_also 是額外還要符合的字；note 是顯示在分頁上方的說明。 分類裡的 exclude 是這個分類額外要排除的字（例如 360° 分頁排除卡通、遊戲）。 season 是分類屬於哪個節慶（xmas 聖誕、newyear 跨年、lunar 春節），網頁會把當季的分類排前面；until 是更新到哪一天為止（每年 12/1 起更新）；event_kinds 是活動情報的節慶分類；live 的 badges 是直播優先排前面的關鍵字和標籤。",
   "always_on": false,
   "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Jingle|Noel|Navidad|クリスマス|크리스마스|聖夜|平安夜|雪人|麋鹿|Rudolph|Snowman|Mistletoe|Silent Night|Feliz|熱紅酒|薑餅|Gluhwein|Glühwein",
   "exclude": [
@@ -29,7 +29,8 @@
         "中文 聖誕歌",
         "聖誕歌曲 華語",
         "Christmas song cover"
-      ]
+      ],
+      "season": "xmas"
     },
     {
       "name": "音樂合輯",
@@ -40,7 +41,8 @@
         "Christmas jazz",
         "聖誕音樂 合輯",
         "Christmas piano music"
-      ]
+      ],
+      "season": "xmas"
     },
     {
       "name": "360°身歷其境",
@@ -95,7 +97,8 @@
         "動畫",
         "卡通",
         "遊戲"
-      ]
+      ],
+      "season": "xmas"
     },
     {
       "name": "市集美食",
@@ -113,7 +116,8 @@
         "聖誕 蛋糕 2026"
       ],
       "prefer": "台灣|臺灣|台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|耶誕城|101|信義|板橋|大稻埕|駁二|華泰|新光三越|夢時代|SOGO|漢神|誠品|微風|統一時代|台茂|三井|淡水|九份|劍湖山|六福|義大世界|圓山",
-      "max_days": 400
+      "max_days": 400,
+      "season": "xmas"
     },
     {
       "name": "景點燈飾",
@@ -125,7 +129,8 @@
         "新北 歡樂耶誕城 2026"
       ],
       "prefer": "台灣|臺灣|台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|耶誕城|101|信義|板橋|大稻埕|駁二|華泰|新光三越|夢時代|SOGO|漢神|誠品|微風|統一時代|台茂|三井|淡水|九份|劍湖山|六福|義大世界|圓山",
-      "max_days": 400
+      "max_days": 400,
+      "season": "xmas"
     },
     {
       "name": "過節好玩",
@@ -137,7 +142,60 @@
         "聖誕 甜點 做法"
       ],
       "prefer": "台灣|臺灣|台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|耶誕城|101|信義|板橋|大稻埕|駁二|華泰|新光三越|夢時代|SOGO|漢神|誠品|微風|統一時代|台茂|三井|淡水|九份|劍湖山|六福|義大世界|圓山",
-      "max_days": 400
+      "max_days": 400,
+      "season": "xmas"
+    },
+    {
+      "name": "跨年煙火",
+      "icon": "🎆",
+      "season": "newyear",
+      "must": "跨年|元旦|New Year|Countdown|倒數|煙火|Fireworks|NYE|曙光",
+      "prefer": "台灣|臺灣|台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|耶誕城|101|信義|板橋|大稻埕|駁二|華泰|新光三越|夢時代|SOGO|漢神|誠品|微風|統一時代|台茂|三井|淡水|九份|劍湖山|六福|義大世界|圓山",
+      "max_days": 400,
+      "exclude": [
+        "Minecraft",
+        "Roblox",
+        "Fortnite",
+        "遊戲",
+        "gaming"
+      ],
+      "queries": [
+        "2027 跨年 煙火",
+        "台北101 跨年煙火",
+        "跨年晚會 2027",
+        "跨年 景點 2027",
+        "高雄 跨年 2027",
+        "台中 跨年 2027",
+        "元旦 曙光",
+        "New Year fireworks 2027"
+      ]
+    },
+    {
+      "name": "新春過年",
+      "icon": "🧧",
+      "season": "lunar",
+      "must": "春節|過年|新春|年貨|年菜|圍爐|拜年|紅包|除夕|初一|燈會|元宵|舞龍|舞獅|羊年|賀歲|恭喜發財|新年歌|賀新年|過新年|新年好|走春|發財",
+      "prefer": "台灣|臺灣|台北|臺北|新北|基隆|桃園|新竹|苗栗|台中|臺中|彰化|南投|雲林|嘉義|台南|臺南|高雄|屏東|宜蘭|花蓮|台東|臺東|澎湖|金門|耶誕城|101|信義|板橋|大稻埕|駁二|華泰|新光三越|夢時代|SOGO|漢神|誠品|微風|統一時代|台茂|三井|淡水|九份|劍湖山|六福|義大世界|圓山",
+      "max_days": 400,
+      "exclude": [
+        "Minecraft",
+        "Roblox",
+        "遊戲",
+        "gaming"
+      ],
+      "queries": [
+        "2027 春節 活動",
+        "年貨大街 2027",
+        "迪化街 年貨大街",
+        "年菜 做法",
+        "圍爐 年菜 2027",
+        "新年歌",
+        "賀歲歌 2027",
+        "2027 台灣燈會",
+        "元宵 燈會 2027",
+        "羊年 2027",
+        "走春 景點"
+      ]
     }
   ],
   "events": [
@@ -145,9 +203,17 @@
     "https://news.google.com/rss/search?q=%E8%80%B6%E8%AA%95%E5%B8%82%E9%9B%86+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
     "https://news.google.com/rss/search?q=%E8%81%96%E8%AA%95+%E6%B4%BB%E5%8B%95+2026+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
     "https://news.google.com/rss/search?q=%E8%81%96%E8%AA%95+%E5%A4%A7%E9%A4%90+OR+%E8%81%96%E8%AA%95+%E7%94%9C%E9%BB%9E+OR+%E8%81%96%E8%AA%95+%E8%9B%8B%E7%B3%95+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
-    "https://news.google.com/rss/search?q=%E8%80%B6%E8%AA%95%E5%9F%8E+OR+%E8%81%96%E8%AA%95+%E9%BB%9E%E7%87%88+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+    "https://news.google.com/rss/search?q=%E8%80%B6%E8%AA%95%E5%9F%8E+OR+%E8%81%96%E8%AA%95+%E9%BB%9E%E7%87%88+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%B7%A8%E5%B9%B4+%E6%B4%BB%E5%8B%95+2027+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E8%B7%A8%E5%B9%B4%E7%85%99%E7%81%AB+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E5%85%83%E6%97%A6+%28%E5%8D%87%E6%97%97+OR+%E6%9B%99%E5%85%89%29+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E6%98%A5%E7%AF%80+%E6%B4%BB%E5%8B%95+2027+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%97+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E7%87%88%E6%9C%83+2027+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%E5%85%83%E5%AE%B5+%E6%B4%BB%E5%8B%95+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+    "https://news.google.com/rss/search?q=%28%E5%B9%B4%E8%8F%9C+OR+%E5%9C%8D%E7%88%90%29+2027+when%3A30d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
   ],
-  "events_must": "聖誕|耶誕|Christmas|X'?mas|熱紅酒|薑餅",
+  "events_must": "聖誕|耶誕|Christmas|X'?mas|熱紅酒|薑餅|跨年|元旦|煙火|曙光|New Year|春節|過年|新春|年貨|年菜|圍爐|除夕|紅包|走春|燈會|元宵|羊年",
   "events_exclude": [
     "香港",
     "澳門",
@@ -186,9 +252,43 @@
       "Christmas live stream 24/7",
       "Christmas music radio live 24/7",
       "Christmas fireplace live",
-      "聖誕 直播"
+      "聖誕 直播",
+      "跨年 直播",
+      "台北101 跨年煙火 直播",
+      "New Year countdown live",
+      "Times Square New Year live",
+      "春節 直播",
+      "燈會 直播"
     ],
-    "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Rovaniemi|Lapland|Joulupukki|North Pole|Arctic Circle|Noel|クリスマス|크리스마스",
-    "prefer": "Santa Claus Village|Santa Claus Holiday Village|Rovaniemi|Joulupukki|聖誕老人村|Lapland|拉普蘭|North Pole|Arctic Circle|北極圈"
-  }
+    "must": "聖誕|耶誕|Christmas|Xmas|X'mas|Santa|Rovaniemi|Lapland|Joulupukki|North Pole|Arctic Circle|Noel|クリスマス|크리스마스|跨年|New Year|Countdown|倒數|煙火|Fireworks|元旦|春節|新春|燈會|元宵",
+    "prefer": "Santa Claus Village|Santa Claus Holiday Village|Rovaniemi|Joulupukki|聖誕老人村|Lapland|拉普蘭|North Pole|Arctic Circle|北極圈",
+    "badges": [
+      [
+        "Santa Claus Village|Santa Claus Holiday Village|Rovaniemi|Joulupukki|聖誕老人村|Lapland|拉普蘭|North Pole|Arctic Circle|北極圈",
+        "🎅 聖誕老人村・北極圈"
+      ],
+      [
+        "Taipei|Kaohsiung|Taichung|Taiwan|台北|臺北|101|台灣|臺灣|高雄|台中|臺中|台南|臺南|新北|苗栗",
+        "🇹🇼 台灣"
+      ]
+    ]
+  },
+  "until": "2027-03-07",
+  "event_kinds": [
+    [
+      "聖誕",
+      "🎄 聖誕",
+      "聖誕|耶誕|Christmas|X'?mas|熱紅酒|薑餅"
+    ],
+    [
+      "跨年",
+      "🎆 跨年元旦",
+      "跨年|元旦|煙火|曙光|New Year|倒數"
+    ],
+    [
+      "春節",
+      "🧧 春節元宵",
+      "春節|過年|新春|年貨|年菜|圍爐|除夕|紅包|走春|燈會|元宵|羊年"
+    ]
+  ]
 }

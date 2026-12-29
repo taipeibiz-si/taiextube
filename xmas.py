@@ -169,6 +169,13 @@ def find_city(title):
     return min(hits)[1].replace("臺", "台") if hits else ""
 
 
+def find_kind(cfg, title):
+    for key, _label, pat in cfg.get("event_kinds", []):
+        if re.search(pat, title, re.I):
+            return key
+    return ""
+
+
 def events(cfg, old, now):
     """「活動情報」：用 Google 新聞找台灣各地的聖誕市集、點燈、大餐消息。"""
     must = re.compile(cfg.get("events_must", "聖誕|耶誕"), re.I)
@@ -176,7 +183,8 @@ def events(cfg, old, now):
     def ok(title, src):
         text = (title + " " + src).lower()
         return must.search(title) and not any(w in text for w in bad)
-    merged = {e["link"]: {**e, "city": find_city(e["title"])} for e in old if ok(e["title"], e.get("source", ""))}
+    merged = {e["link"]: {**e, "city": find_city(e["title"]), "kind": find_kind(cfg, e["title"])}
+              for e in old if ok(e["title"], e.get("source", ""))}
     for url in cfg.get("events", []):
         raw = fetch(url, tries=2)
         if not raw:
@@ -198,7 +206,7 @@ def events(cfg, old, now):
                 continue
             if not title or not link or not ok(title, src):
                 continue
-            merged.setdefault(link, {"title": title, "link": link, "source": src,
+            merged.setdefault(link, {"title": title, "link": link, "source": src, "kind": find_kind(cfg, title),
                                      "time": when.isoformat(timespec="minutes"),
                                      "city": find_city(title)})
             n += 1
@@ -218,11 +226,11 @@ def lives(cfg, old):
     """聖誕直播：芬蘭聖誕老人村等 24 小時直播。直播會換網址，所以每次都重新找。"""
     lc = cfg.get("live", {})
     must = re.compile(lc.get("must", "聖誕|Christmas|Santa"), re.I)
-    prefer = re.compile(lc.get("prefer", "Santa Claus Village|Rovaniemi"), re.I)
+    badges = [(re.compile(p, re.I), label) for p, label in lc.get("badges", [[lc.get("prefer", "Santa Claus Village|Rovaniemi"), "🎅 聖誕老人村・北極圈"]])]
     bad = [w.lower() for w in cfg.get("exclude", [])]
     found, ok = {}, 0
     for q in lc.get("queries", []):
-        print(f"[聖誕直播] {q}")
+        print(f"[節慶直播] {q}")
         got = search(q, live=True)
         if got:
             ok += 1
@@ -232,7 +240,10 @@ def lives(cfg, old):
             if not must.search(t) or any(w in t.lower() for w in bad):
                 continue
             v["title"] = to_tw(t)
-            v["top"] = bool(prefer.search(t + " " + v["channel"]))
+            hit = [i for i, (pat, _l) in enumerate(badges) if pat.search(t + " " + v["channel"])]
+            v["rank"] = hit[0] if hit else len(badges)
+            v["badge"] = badges[hit[0]][1] if hit else ""
+            v["top"] = bool(hit)
             found.setdefault(v["id"], v)
             n += 1
         print(f"  正在直播 {len(got)} 個，留下 {n} 個")
@@ -240,7 +251,7 @@ def lives(cfg, old):
     if not found:
         print("  這次沒找到直播，保留上次的清單")
         return old
-    return sorted(found.values(), key=lambda v: (not v["top"], -v["watching"]))[:40]
+    return sorted(found.values(), key=lambda v: (v["rank"], -v["watching"]))[:40]
 
 
 def main():
@@ -254,8 +265,10 @@ def main():
     if not force and last and now - datetime.fromisoformat(last) < timedelta(hours=EVERY_HOURS):
         print(f"聖誕特輯：距離上次搜尋不到 {EVERY_HOURS} 小時，這次跳過")
         return
-    if not force and not cfg.get("always_on") and not (now.month == 12 or (now.month == 1 and now.day <= 6)):
-        print("聖誕特輯：不在 12/1～1/6 之間，不更新")
+    until = cfg.get("until", "")
+    active = now.month == 12 or (until and now.date().isoformat() <= until) or (now.month == 1 and now.day <= 6)
+    if not force and not cfg.get("always_on") and not active:
+        print(f"節慶特輯：不在 12/1～{until or '1/6'} 之間，不更新")
         return
 
     must = re.compile(cfg.get("must", "聖誕|耶誕|Christmas|Xmas"), re.I)
@@ -323,7 +336,9 @@ def main():
     DATA_FILE.write_text(json.dumps({"updated": now.isoformat(timespec="minutes"), "config": cfg_hash,
                                      "videos": items,
                                      "events": news, "live": live}, ensure_ascii=False, indent=0), encoding="utf-8")
-    payload = json.dumps({"cats": [{"name": c["name"], "icon": c.get("icon", "🎄"), "note": c.get("note", "")}
+    payload = json.dumps({"kinds": [[k, label] for k, label, _p in cfg.get("event_kinds", [])],
+                          "cats": [{"name": c["name"], "icon": c.get("icon", "🎄"), "note": c.get("note", ""),
+                                    "season": c.get("season", "xmas")}
                                    for c in cfg.get("categories", [])], "videos": items,
                           "events": news, "live": live},
                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
