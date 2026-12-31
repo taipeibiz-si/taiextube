@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-31T14:10+08:00",
+"updated": "2026-12-31T18:07+08:00",
 "config": "97dbfe23f8f678cd00663b0d888a8e08",
 "videos": [
 {
 "id": "E8gmARGvPlI",
 "title": "Wham! - Last Christmas (Official Video)",
 "channel": "WHAM!",
-"views": 1226255040,
+"views": 1226393330,
 "sec": 279,
 "published": "2010-01-04",
 "cat": "聖誕歌",
@@ -17,7 +17,7 @@
 "id": "aAkMkVFwAoo",
 "title": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition)",
 "channel": "Mariah Carey",
-"views": 1098985663,
+"views": 1099211592,
 "sec": 243,
 "published": "2020-01-02",
 "cat": "聖誕歌",
@@ -39,7 +39,7 @@
 "id": "LUjn3RpkcKY",
 "title": "Justin Bieber - Mistletoe (Official Music Video)",
 "channel": "Justin Bieber",
-"views": 611938753,
+"views": 611980254,
 "sec": 184,
 "published": "2012-01-04",
 "cat": "聖誕歌",
@@ -50,7 +50,7 @@
 "id": "gset79KMmt0",
 "title": "Sia - Snowman [Official Video]",
 "channel": "Sia",
-"views": 499441093,
+"views": 499572144,
 "sec": 173,
 "published": "2021-01-01",
 "cat": "聖誕歌",
@@ -61,7 +61,7 @@
 "id": "nlR0MkrRklg",
 "title": "Ariana Grande - Santa Tell Me (Official Video)",
 "channel": "Ariana Grande",
-"views": 354428208,
+"views": 354441014,
 "sec": 340,
 "published": "2015-01-03",
 "cat": "聖誕歌",
@@ -72,9 +72,9 @@
 "id": "fGFNmEOntFA",
 "title": "Justin Bieber, Mariah Carey - All I Want For Christmas Is You (SuperFestive!) (Shazam Version)",
 "channel": "Justin Bieber",
-"views": 239124483,
+"views": 239174689,
 "sec": 254,
-"published": "2012-01-02",
+"published": "2012-01-04",
 "cat": "聖誕歌",
 "seen": "2026-12-08",
 "tw": false
@@ -171,9 +171,9 @@
 "id": "9vu4AN2bc-M",
 "title": "Fifth Harmony - All I Want for Christmas Is You (Official Video)",
 "channel": "Fifth Harmony",
-"views": 101152004,
+"views": 101191391,
 "sec": 230,
-"published": "2014-12-30",
+"published": "2015-01-03",
 "cat": "聖誕歌",
 "seen": "2026-12-10",
 "tw": false
@@ -289,25 +289,25 @@
 "tw": false
 },
 {
-"id": "SnA52s7qceM",
-"title": "Michael Bublé - Santa Claus Is Coming To Town (Official Music Video)",
-"channel": "Michael Bublé",
-"views": 47654695,
-"sec": 106,
-"published": "2012-01-03",
-"cat": "聖誕歌",
-"seen": "2026-12-06",
-"tw": false
-},
-{
 "id": "94Ye-3C1FC8",
 "title": "Paul McCartney - Wonderful Christmastime",
 "channel": "PAUL McCARTNEY",
-"views": 47234326,
+"views": 47825348,
 "sec": 227,
-"published": "2019-12-28",
+"published": "2020-01-02",
 "cat": "聖誕歌",
 "seen": "2026-12-12",
+"tw": false
+},
+{
+"id": "SnA52s7qceM",
+"title": "Michael Bublé - Santa Claus Is Coming To Town (Official Music Video)",
+"channel": "Michael Bublé",
+"views": 47701740,
+"sec": 106,
+"published": "2012-01-04",
+"cat": "聖誕歌",
+"seen": "2026-12-06",
 "tw": false
 },
 {
@@ -347,7 +347,7 @@
 "id": "wKhRnZZ0cJI",
 "title": "Nat King Cole - The Christmas Song (Merry Christmas To You)",
 "channel": "Nat King Cole",
-"views": 37091158,
+"views": 37095015,
 "sec": 211,
 "published": "2021-01-01",
 "cat": "聖誕歌",
@@ -435,7 +435,7 @@
 "id": "TUVKd2PsDs0",
 "title": "Last Christmas - Music Travel Love & Friends",
 "channel": "Music Travel Love",
-"views": 28800371,
+"views": 28818041,
 "sec": 226,
 "published": "2024-12-31",
 "cat": "聖誕歌",
@@ -556,9 +556,9 @@
 "id": "iTgcp1oDk2M",
 "title": "Red Velvet X aespa 'Beautiful Christmas' MV",
 "channel": "SMTOWN",
-"views": 18006266,
+"views": 18015123,
 "sec": 219,
-"published": "2022-12-31",
+"published": "2023-01-01",
 "cat": "聖誕歌",
 "seen": "2026-12-04",
 "tw": false
@@ -575,6 +575,17 @@
 "tw": false
 },
 {
+"id": "DJ4v8fUcTvA",
+"title": "LISA - Christmas Came Early (Visualizer)",
+"channel": "LLOUD Official",
+"views": 16997229,
+"sec": 176,
+"published": "2026-12-10",
+"cat": "聖誕歌",
+"seen": "2026-12-04",
+"tw": false
+},
+{
 "id": "cAvMGWLZCHA",
 "title": "MINA MELODY PROJECT \"Snowman (Sia)\" Cover by MINA",
 "channel": "TWICE",
@@ -583,17 +594,6 @@
 "published": "2022-12-19",
 "cat": "聖誕歌",
 "seen": "2026-12-15",
-"tw": false
-},
-{
-"id": "DJ4v8fUcTvA",
-"title": "LISA - Christmas Came Early (Visualizer)",
-"channel": "LLOUD Official",
-"views": 16971457,
-"sec": 176,
-"published": "2026-12-10",
-"cat": "聖誕歌",
-"seen": "2026-12-04",
 "tw": false
 },
 {
@@ -699,7 +699,7 @@
 "id": "IvAbKoKYTfE",
 "title": "“Last Christmas” - Wham!/Taylor Swift (Rock Cover by First To Eleven)",
 "channel": "First To Eleven",
-"views": 12218010,
+"views": 12218589,
 "sec": 278,
 "published": "2018-01-02",
 "cat": "聖誕歌",
@@ -787,7 +787,7 @@
 "id": "IXuhdnB2dAY",
 "title": "周杰倫 JAY CHOU (feat. 楊瑞代) 【聖誕星 Christmas Star】Official MV",
 "channel": "周杰倫 Jay Chou",
-"views": 9107858,
+"views": 9108569,
 "sec": 183,
 "published": "2024-01-01",
 "cat": "聖誕歌",
@@ -853,7 +853,7 @@
 "id": "gvd_rqU3lm8",
 "title": "\"Feliz Navidad\" - First To Eleven (Christmas Rock Cover)",
 "channel": "First To Eleven",
-"views": 6658637,
+"views": 6658902,
 "sec": 218,
 "published": "2019-01-02",
 "cat": "聖誕歌",
@@ -864,9 +864,9 @@
 "id": "-Z6AnCRjWX0",
 "title": "Cher - DJ Play a Christmas Song (Official Lyric Video)",
 "channel": "Cher",
-"views": 6326115,
+"views": 6532702,
 "sec": 210,
-"published": "2023-12-23",
+"published": "2024-01-01",
 "cat": "聖誕歌",
 "seen": "2026-12-22",
 "tw": false
@@ -941,7 +941,7 @@
 "id": "mJHOE2CtUrw",
 "title": "ROSÉ covers Last Christmas by Wham! in the Radio 1 Live Lounge",
 "channel": "BBC Radio 1",
-"views": 5173327,
+"views": 5175042,
 "sec": 273,
 "published": "2024-12-31",
 "cat": "聖誕歌",
@@ -974,7 +974,7 @@
 "id": "mjBNVwrVTX0",
 "title": "Olivia Dean - The Christmas Song (Live At Westminster Abbey)",
 "channel": "Olivia Dean",
-"views": 4964842,
+"views": 4967031,
 "sec": 204,
 "published": "2025-12-31",
 "cat": "聖誕歌",
@@ -1018,9 +1018,9 @@
 "id": "_AcgdiEuOZ4",
 "title": "Wham! - Last Christmas (ROCK COVER by Sershen&Zaritskaya)",
 "channel": "NOAPOLOGY",
-"views": 4334402,
+"views": 4338540,
 "sec": 334,
-"published": "2021-12-31",
+"published": "2022-01-01",
 "cat": "聖誕歌",
 "seen": "2026-12-05",
 "tw": false
@@ -1106,7 +1106,7 @@
 "id": "uaj1eNRzZgA",
 "title": "Teddy Swims - The Christmas Song (Cover)",
 "channel": "Teddy Swims",
-"views": 3773361,
+"views": 3773545,
 "sec": 285,
 "published": "2020-01-02",
 "cat": "聖誕歌",
@@ -1235,6 +1235,17 @@
 "tw": false
 },
 {
+"id": "Gy9ttAwDonc",
+"title": "Christina Aguilera - The Christmas Song (Chestnuts Roasting Over An Open Fire) (Official Video)",
+"channel": "Christina Aguilera",
+"views": 3178436,
+"sec": 278,
+"published": "2010-01-04",
+"cat": "聖誕歌",
+"seen": "2026-12-31",
+"tw": false
+},
+{
 "id": "NZyQPImqiC4",
 "title": "Mariah Carey - All I Want For Christmas Is You - Connie Talbot (Cover)",
 "channel": "ConnieTalbotOfficial",
@@ -1282,7 +1293,7 @@
 "id": "nsfz0p5jC5E",
 "title": "Christmas Medley (White Christmas, Let It Snow, All I Want for Christmas Is You & More) - Mild Nawin",
 "channel": "Mild Nawin",
-"views": 2786476,
+"views": 2786773,
 "sec": 352,
 "published": "2022-01-01",
 "cat": "聖誕歌",
@@ -1312,21 +1323,10 @@
 "tw": false
 },
 {
-"id": "FWRinyh3THM",
-"title": "Little Drummer Boy – Boney M. | Classic Country 90s Christmas Cover 🎄",
-"channel": "Country Kelana",
-"views": 2659286,
-"sec": 260,
-"published": "2026-12-01",
-"cat": "聖誕歌",
-"seen": "2026-12-27",
-"tw": false
-},
-{
 "id": "9DlD7-TykIU",
 "title": "3 Hours of Christmas Music | Traditional Instrumental Christmas Songs Playlist | Piano & Orchestra",
 "channel": "Soothing Relaxation",
-"views": 59198327,
+"views": 59199947,
 "sec": 11473,
 "published": "2016-01-03",
 "cat": "音樂合輯",
@@ -1348,7 +1348,7 @@
 "id": "ncjuqj0WN6s",
 "title": "Instrumental Christmas Music • Piano Covers of Traditional Christmas Songs",
 "channel": "Soothing Relaxation",
-"views": 37051162,
+"views": 37052090,
 "sec": 10934,
 "published": "2017-01-02",
 "cat": "音樂合輯",
@@ -1359,7 +1359,7 @@
 "id": "dfTCObc5BuE",
 "title": "Top 100 Christmas Songs of All Time 🎄 3 Hour Christmas Music Playlist",
 "channel": "Timeless Music",
-"views": 34787807,
+"views": 34788858,
 "sec": 9281,
 "published": "2021-01-01",
 "cat": "音樂合輯",
@@ -1381,7 +1381,7 @@
 "id": "ajPqWxOIjaI",
 "title": "Top 50 Christmas Songs of All Time 🎅🏼 Best Christmas Music Playlist",
 "channel": "Timeless Music",
-"views": 27214490,
+"views": 27242560,
 "sec": 7703,
 "published": "2024-12-31",
 "cat": "音樂合輯",
@@ -1425,9 +1425,9 @@
 "id": "_cpLosdCv1Y",
 "title": "Best Christmas Hits 2027 🎅 Top Christmas Songs ✨ Best Holiday Songs",
 "channel": "Top Christmas Hits",
-"views": 17894516,
+"views": 17928083,
 "sec": 6748,
-"published": "2026-12-01",
+"published": "2026-11-01",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1458,7 +1458,7 @@
 "id": "krhB_YlX90w",
 "title": "Christmas Relaxing Piano Collection (Piano Covered by kno)",
 "channel": "kno Disney Piano Channel",
-"views": 12414533,
+"views": 12414600,
 "sec": 4848,
 "published": "2018-01-02",
 "cat": "音樂合輯",
@@ -1502,7 +1502,7 @@
 "id": "UJqzs7-0RXA",
 "title": "Relaxing Christmas Soft Piano Music | Calm, Relax, Sleep, Study, Healing Music",
 "channel": "Angel Music – LADOREMI",
-"views": 11671148,
+"views": 11671867,
 "sec": 10853,
 "published": "2020-01-02",
 "cat": "音樂合輯",
@@ -1535,9 +1535,9 @@
 "id": "lJlEQim-yMo",
 "title": "Relaxing Christmas Jazz Music 10 Hours",
 "channel": "Relax Cafe Music",
-"views": 9036751,
+"views": 9038369,
 "sec": 36000,
-"published": "2020-12-31",
+"published": "2021-01-01",
 "cat": "音樂合輯",
 "seen": "2026-12-17",
 "tw": false
@@ -1546,7 +1546,7 @@
 "id": "lx79NjzOdz8",
 "title": "懷舊經典聖誕歌曲，充滿 1940 年代至 1950 年代的氛圍🎄溫暖的節日音樂 | 聖誕快樂",
 "channel": "Vintage Holiday",
-"views": 8921678,
+"views": 8936308,
 "sec": 5315,
 "published": "2026-11-01",
 "cat": "音樂合輯",
@@ -1579,7 +1579,7 @@
 "id": "UMd7fcJd7Dc",
 "title": "🎄 Top 100 Christmas Songs of All Time 2027 🎅 Best Pop Christmas Hits & Holiday Music Playlist",
 "channel": "Christmas Cozy Haven",
-"views": 8354266,
+"views": 8355936,
 "sec": 6731,
 "published": "2026-12-01",
 "cat": "音樂合輯",
@@ -1623,7 +1623,7 @@
 "id": "pJf8f2uQY1s",
 "title": "Peaceful Christmas piano music for comfortable night",
 "channel": "Piano Latte",
-"views": 7874118,
+"views": 7876852,
 "sec": 7693,
 "published": "2022-01-01",
 "cat": "音樂合輯",
@@ -1634,7 +1634,7 @@
 "id": "2BegA7SRYIQ",
 "title": "Playlist | Christmas jazz that is exciting just to hear🎅 | Christmas Jazz Playlist",
 "channel": "JazzNe",
-"views": 7617996,
+"views": 7619270,
 "sec": 37669,
 "published": "2024-01-01",
 "cat": "音樂合輯",
@@ -1667,7 +1667,7 @@
 "id": "v1VWi8B9jP8",
 "title": "Top Christmas Songs of 2025 🎅🏼  Best Christmas Music Playlist",
 "channel": "Smooth sounds",
-"views": 7298085,
+"views": 7298899,
 "sec": 8485,
 "published": "2024-12-31",
 "cat": "音樂合輯",
@@ -1708,23 +1708,23 @@
 "tw": false
 },
 {
-"id": "y8JsePh2kjs",
-"title": "Christmas Mood❣️with Jazz | Jazz to listen to in winter🎄🤍",
-"channel": "JazzNe",
-"views": 6251121,
-"sec": 8616,
-"published": "2024-12-31",
+"id": "7phe-Qeq9Uk",
+"title": "❤️ Beautiful Christmas Music Playlist 2026 ✨ Traditional Christmas Carols & Songs With Lyrics",
+"channel": "Christmas Heartstrings",
+"views": 6253346,
+"sec": 5699,
+"published": "2026-11-01",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
 },
 {
-"id": "7phe-Qeq9Uk",
-"title": "❤️ Beautiful Christmas Music Playlist 2026 ✨ Traditional Christmas Carols & Songs With Lyrics",
-"channel": "Christmas Heartstrings",
-"views": 6238345,
-"sec": 5699,
-"published": "2026-11-01",
+"id": "y8JsePh2kjs",
+"title": "Christmas Mood❣️with Jazz | Jazz to listen to in winter🎄🤍",
+"channel": "JazzNe",
+"views": 6251999,
+"sec": 8616,
+"published": "2024-12-31",
 "cat": "音樂合輯",
 "seen": "2026-12-04",
 "tw": false
@@ -1733,7 +1733,7 @@
 "id": "eJVCxBV_DTo",
 "title": "Best Christmas Songs of All Time 🎄",
 "channel": "Graceful Music",
-"views": 6041623,
+"views": 6053739,
 "sec": 3089,
 "published": "2026-12-03",
 "cat": "音樂合輯",
@@ -1744,7 +1744,7 @@
 "id": "iuwmrSlCvIY",
 "title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
 "channel": "Christmas Glow Ambience",
-"views": 5980013,
+"views": 5983531,
 "sec": 13796,
 "published": "2026-12-01",
 "cat": "音樂合輯",
@@ -1755,7 +1755,7 @@
 "id": "kQ0LWl1o3oo",
 "title": "Christmas in the Village | Vintage Christmas Jazz & Cozy Snowy Town Ambience",
 "channel": "Bramble & Melody",
-"views": 5914268,
+"views": 5917472,
 "sec": 9119,
 "published": "2026-12-01",
 "cat": "音樂合輯",
@@ -1777,7 +1777,7 @@
 "id": "NJI21Rwx64Y",
 "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
 "channel": "Christmas Songs and Carols - Love to Sing",
-"views": 5733413,
+"views": 5764024,
 "sec": 8599,
 "published": "2026-12-23",
 "cat": "音樂合輯",
@@ -1810,7 +1810,7 @@
 "id": "KzmtBgqap0s",
 "title": "Relaxing Christmas Music & Fireplace | Piano Music, Christmas Carol, Relaxing Music, Sleep Music",
 "channel": "Ocb Relax",
-"views": 5045672,
+"views": 5046925,
 "sec": 36853,
 "published": "2022-01-01",
 "cat": "音樂合輯",
@@ -1829,10 +1829,21 @@
 "tw": false
 },
 {
+"id": "8m2vN_bnMKg",
+"title": "Top Christmas Songs Playlist 🎅🏼 Top Christmas Music Playlist 🎄 Merry Christmas 2025🌟 Xmas Songs",
+"channel": "Timeless Music",
+"views": 4954735,
+"sec": 38125,
+"published": "2022-01-01",
+"cat": "音樂合輯",
+"seen": "2026-12-31",
+"tw": false
+},
+{
 "id": "3XGTb6OxZb4",
 "title": "Christmas Night Piano Music Collection for Deep Sleep and Soothing(No Mid-roll Ads)",
 "channel": "kno Music",
-"views": 4895911,
+"views": 4896950,
 "sec": 16096,
 "published": "2023-01-01",
 "cat": "音樂合輯",
@@ -1887,7 +1898,7 @@
 "id": "pOIGQ2Zu7a4",
 "title": "𝑃𝐿𝐴𝑌𝐿𝐼𝑆𝑇 | The Moment You Hear This Jazz, Christmas in New York Begins | Christmas Jazz",
 "channel": "Mellow Postcard Music",
-"views": 4356905,
+"views": 4359046,
 "sec": 9316,
 "published": "2026-11-01",
 "cat": "音樂合輯",
@@ -1953,7 +1964,7 @@
 "id": "MKHtXovAejs",
 "title": "Christmas Jazz Music 2027 with Warm Crackling Fireplace to Relax 🔥 Cozy Winter Coffee Shop Ambience",
 "channel": "Coffee Jazz Melody和Peaceful Jazz Rhythms",
-"views": 3906146,
+"views": 3906276,
 "sec": 33366,
 "published": "2024-01-01",
 "cat": "音樂合輯",
@@ -1964,7 +1975,7 @@
 "id": "BgRCCoRifpc",
 "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
 "channel": "Christmas Winter Melodies和Classic Disco Radio",
-"views": 3842494,
+"views": 3846977,
 "sec": 8736,
 "published": "2026-12-21",
 "cat": "音樂合輯",
@@ -1975,7 +1986,7 @@
 "id": "0hJ-n7Q_7zI",
 "title": "Relaxing Instrumental Christmas Coffee Jazz 🎄 Smooth Holiday Music for a Festive Winter Morning",
 "channel": "Coffee Harmony和Relaxing Melody Haven",
-"views": 3823979,
+"views": 3825313,
 "sec": 11137,
 "published": "2024-12-31",
 "cat": "音樂合輯",
@@ -1997,7 +2008,7 @@
 "id": "y6GrI3cgkgY",
 "title": "2027年史上最佳聖誕歌🎄 最佳流行聖誕金曲🎅🏼 最佳聖誕音樂",
 "channel": "Christmas Mood",
-"views": 3468988,
+"views": 3470388,
 "sec": 3921,
 "published": "2026-12-01",
 "cat": "音樂合輯",
@@ -2030,7 +2041,7 @@
 "id": "KBKAbghgtfA",
 "title": "美麗的聖誕節音樂2024：有史以來放鬆的聖誕節歌曲，聖誕節音樂＃21",
 "channel": "Healing Relaxation",
-"views": 3308067,
+"views": 3308081,
 "sec": 42898,
 "published": "2024-01-01",
 "cat": "音樂合輯",
@@ -2063,9 +2074,9 @@
 "id": "A7vapL80Vnw",
 "title": "Traditional Christmas Music - Christmas Songs, Piano Music, Piano Christmas Music, Relaxing Music",
 "channel": "Ocb Relax",
-"views": 3092234,
+"views": 3095689,
 "sec": 43170,
-"published": "2020-12-31",
+"published": "2021-01-01",
 "cat": "音樂合輯",
 "seen": "2026-12-05",
 "tw": false
@@ -2162,11 +2173,22 @@
 "id": "Ob1jJfb5RDA",
 "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027",
 "channel": "Christmas Cozy Haven",
-"views": 2554389,
+"views": 2559302,
 "sec": 10883,
 "published": "2026-12-17",
 "cat": "音樂合輯",
 "seen": "2026-12-21",
+"tw": false
+},
+{
+"id": "sYpGJoqr3T8",
+"title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
+"channel": "Christmas Songs and Carols - Love to Sing",
+"views": 2550655,
+"sec": 10926,
+"published": "2026-12-25",
+"cat": "音樂合輯",
+"seen": "2026-12-26",
 "tw": false
 },
 {
@@ -2178,17 +2200,6 @@
 "published": "2026-11-30",
 "cat": "音樂合輯",
 "seen": "2026-12-07",
-"tw": false
-},
-{
-"id": "sYpGJoqr3T8",
-"title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
-"channel": "Christmas Songs and Carols - Love to Sing",
-"views": 2521099,
-"sec": 10926,
-"published": "2026-12-25",
-"cat": "音樂合輯",
-"seen": "2026-12-26",
 "tw": false
 },
 {
@@ -2360,7 +2371,7 @@
 "id": "GrkCfQ66Lv4",
 "title": "Christmas Piano Music 10 Hours",
 "channel": "Relax Cafe Music",
-"views": 1772373,
+"views": 1772413,
 "sec": 36000,
 "published": "2021-01-01",
 "cat": "音樂合輯",
@@ -2404,7 +2415,7 @@
 "id": "OP3c_CDUHc4",
 "title": "Snowy Christmas Jazz | 31 Classic Christmas Carols in Cozy Swing & Waltz | Holiday Jazz Music",
 "channel": "LINDEN | Everyday Classical",
-"views": 1638994,
+"views": 1641378,
 "sec": 6254,
 "published": "2026-12-01",
 "cat": "音樂合輯",
@@ -2632,23 +2643,12 @@
 "tw": false
 },
 {
-"id": "HCsQqKOH3jw",
-"title": "🎄 Warm Christmas Lodge (NO MID-ROLL ADS) Cozy Jazz & Fireplace Swing & Holiday Ambience",
-"channel": "Chill Jazz Station",
-"views": 1420054,
-"sec": 18329,
-"published": "2026-01-12",
-"cat": "音樂合輯",
-"seen": "2026-12-08",
-"tw": false
-},
-{
 "id": "0YBL5hiddLk",
 "title": "大陸春節慘淡是真的嗎？  大陸人告訴我…  陸配帶你逛東北孃家年貨大街！    台灣老公震撼：「也太XXX了吧！」         【CC繁中】SN:2025019",
 "channel": "HereComesUU來了",
-"views": 287003,
+"views": 287046,
 "sec": 1554,
-"published": "2025-12-30",
+"published": "2025-12-31",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2668,7 +2668,7 @@
 "id": "8IvUSGKzTBs",
 "title": "2025 年貨大街正式開跑！前一天偷跑人爆多！帶大家逛爆迪化街，買好買滿、挖掘數十家必逛好店。這裡老店林立，歷史總和超過千歲，台北最強老街當之無愧！",
 "channel": "CHILL先生一家人",
-"views": 241282,
+"views": 241289,
 "sec": 1436,
 "published": "2025-12-31",
 "cat": "新春過年",
@@ -2701,9 +2701,9 @@
 "id": "wfFmf0xSmf8",
 "title": "2026台北年貨大街開幕首日現況 - 大稻埕迪化街｜4K HDR｜Taipei Lunar New Year Festival - Dihua Street and Dadaocheng",
 "channel": "Taiwan Walker",
-"views": 133569,
+"views": 133577,
 "sec": 3727,
-"published": "2026-03-06",
+"published": "2026-02-04",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2712,7 +2712,7 @@
 "id": "9wtpbb4gGFk",
 "title": "Taipei／2026台北年貨大街，迪化街開幕日擠爆人潮！今年不一樣？Dihua Street - Lunar New Year Festival／大稻埕春節辦年貨／台灣新年快樂 Taiwan台灣旅行",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 125648,
+"views": 125656,
 "sec": 4495,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2720,12 +2720,23 @@
 "tw": true
 },
 {
+"id": "2jkFO9aC87E",
+"title": "2026新年嘉義走春❗最夯開運玩法❗台灣燈會周邊景點～竟然這麼精采❗｜嘉義市❌嘉義縣｜TAIWAN｜",
+"channel": "JC's_Life這是生活",
+"views": 95896,
+"sec": 1681,
+"published": "2026-03-06",
+"cat": "新春過年",
+"seen": "2026-12-31",
+"tw": true
+},
+{
 "id": "pVWxaf_uZxU",
 "title": "Taipei／2025台北年貨大街首日！迪化街與商圈騎樓，封街後擠爆人潮！Dihua Street - Lunar New Year Festival／台灣新年快樂 Taiwan 台灣旅行老街景 4K",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 86491,
+"views": 86497,
 "sec": 3209,
-"published": "2025-12-30",
+"published": "2025-12-31",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2734,7 +2745,7 @@
 "id": "Cn548Cp6XWE",
 "title": "【台灣旅行】迪化街年貨大街，買到失心瘋，做了盤子也不知道！我們買了甚麼呢？",
 "channel": "士多貓TV",
-"views": 75948,
+"views": 75950,
 "sec": 1023,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2745,9 +2756,9 @@
 "id": "GsOeOujFwOY",
 "title": "2026馬年走春🐎南部旅遊不踩雷！許效舜超買單「枋寮金沙魩仔魚」老闆拿古董裝！「蒲燒鰻魚」讓小舜連扒好幾碗飯？【#效廉出發吧】｜📍嘉義．台南．高雄．屏東｜許效舜 威廉",
 "channel": "效年出發吧!",
-"views": 72490,
+"views": 72510,
 "sec": 15027,
-"published": "2026-03-05",
+"published": "2026-03-06",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2756,9 +2767,9 @@
 "id": "O7S97YHdEQA",
 "title": "Taichung／2026台中天津路年貨大街超級夜市開幕了！首日！Tianjin Road Lunar New Year Market 辦年貨，逛夜市／馬年春節，台灣美食 Taiwanese Food",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 71834,
+"views": 71836,
 "sec": 2313,
-"published": "2026-03-05",
+"published": "2026-03-06",
 "cat": "新春過年",
 "seen": "2026-12-30",
 "tw": true
@@ -2778,7 +2789,7 @@
 "id": "jHstNw1c9oM",
 "title": "帶你逛2026台北年貨大街！從街頭吃到街尾、人潮爆滿超好逛！巨大白爛貓空降大稻埕＃迪化街年貨大街＃大稻埕",
 "channel": "Jing TV",
-"views": 41764,
+"views": 41775,
 "sec": 405,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2833,7 +2844,7 @@
 "id": "kURexBBACFo",
 "title": "2027台灣燈會在苗栗！ 形象影片暨特色燈區搶先看",
 "channel": "台視新聞 TTV NEWS",
-"views": 20781,
+"views": 20793,
 "sec": 98,
 "published": "2026-12-10",
 "cat": "新春過年",
@@ -2855,7 +2866,7 @@
 "id": "0W0DUeEQmpU",
 "title": "【2027年菜精選】紅麴滷豬腳/古早味八寶丸/紅糖年糕/辦桌菜佛跳牆/蔥㸆鯽魚/螃蟹麻油雞/醬爆青蟹年糕【進擊的台灣】          @FoodinTaiwan",
 "channel": "進擊的台灣",
-"views": 19124,
+"views": 19127,
 "sec": 5318,
 "published": "2026-11-01",
 "cat": "新春過年",
@@ -2863,12 +2874,23 @@
 "tw": true
 },
 {
+"id": "EeT7gqLBqfY",
+"title": "【LIVE】0203蔣萬安2026台北年貨大街-迪化走街",
+"channel": "udn video",
+"views": 15205,
+"sec": 4513,
+"published": "2026-03-06",
+"cat": "新春過年",
+"seen": "2026-12-31",
+"tw": true
+},
+{
 "id": "IcOwYtlp9cY",
 "title": "2026台北年貨大街：迪化街~ 草莓大福一級戰區8家完整逛，辦年貨別忘了吃美食！Taipei Dihua Street - 8 Strawberry Daifuku Shops｜台灣 Taiwan4K",
 "channel": "台灣小散步 Taiwan吃GoGo",
-"views": 14181,
+"views": 14187,
 "sec": 665,
-"published": "2026-02-03",
+"published": "2026-02-04",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2877,7 +2899,7 @@
 "id": "vaeX8HIHGw0",
 "title": "台北年貨大街一日遊😄過年前一週人潮大爆滿 實況現場😍巷弄小吃￼驚喜連連￼😋￼￼ Dihua Street",
 "channel": "Taipei Walker",
-"views": 11747,
+"views": 11750,
 "sec": 760,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2899,9 +2921,9 @@
 "id": "PVEgXE0253E",
 "title": "入夜的台北年貨大街最後週末人潮大爆滿｜大稻埕迪化街商圈｜4K HDR｜Exploring Taipei Lunar New Year Festival – Dihua Street",
 "channel": "Taiwan Walker",
-"views": 9641,
+"views": 9642,
 "sec": 3327,
-"published": "2026-03-05",
+"published": "2026-03-06",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -2921,7 +2943,7 @@
 "id": "pvxNPAZbhG8",
 "title": "2027台灣燈會主燈「昂首飛揚」 打造23公尺光影地標",
 "channel": "台視新聞 TTV NEWS",
-"views": 8665,
+"views": 8667,
 "sec": 110,
 "published": "2026-12-17",
 "cat": "新春過年",
@@ -2929,10 +2951,21 @@
 "tw": true
 },
 {
+"id": "HLTUd2f0alY",
+"title": "【2025台北迪化街年貨大街】最有年味的一條街, 台北霞海城隍廟和永樂布業商場一次看!",
+"channel": "Marglue Channel",
+"views": 8438,
+"sec": 1368,
+"published": "2025-12-31",
+"cat": "新春過年",
+"seen": "2026-12-31",
+"tw": true
+},
+{
 "id": "qUuqbSN5dAI",
 "title": "2026 台北年貨大街｜迪化街 Taipei New Year Market Walk Vlog ☔🏮✨ #台北年貨大街 #迪化街 #過年氣氛 #TaipeiWalk",
 "channel": "緯旅行  birdwei walk",
-"views": 8078,
+"views": 8080,
 "sec": 2002,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2951,6 +2984,17 @@
 "tw": true
 },
 {
+"id": "K1BCFlgj-AQ",
+"title": "【2027年菜推薦】招牌醃篤鮮/經典江浙菜東坡肉/紅燒獅子頭/紹興醉豬腳/廣式臘肉/桂花年糕/祖傳紅糟肉【台灣1001個故事】           @台灣1001個故事復刻版",
+"channel": "台灣1001個故事復刻版",
+"views": 5818,
+"sec": 5650,
+"published": "2026-12-30",
+"cat": "新春過年",
+"seen": "2026-12-30",
+"tw": true
+},
+{
 "id": "JvDIrONE86A",
 "title": "Taipei/【4K HDR】2026 台北年貨大街 | 大稻埕迪化街散步：感受最濃鬱的台灣過年氣氛#台北年貨大街 #迪化街#大稻埕#LunarNewYear#DihuaStreet#설날 #대만여행",
 "channel": "Martin Ho",
@@ -2965,7 +3009,7 @@
 "id": "01h82gNESAM",
 "title": "「2026台北年貨大街 首日中午 New Year's Eve Street」 #養身 #家常菜 #ECN健康飲食",
 "channel": "ECN健康飲食",
-"views": 5001,
+"views": 5002,
 "sec": 3483,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -2995,21 +3039,10 @@
 "tw": true
 },
 {
-"id": "K1BCFlgj-AQ",
-"title": "【2027年菜推薦】招牌醃篤鮮/經典江浙菜東坡肉/紅燒獅子頭/紹興醉豬腳/廣式臘肉/桂花年糕/祖傳紅糟肉【台灣1001個故事】           @台灣1001個故事復刻版",
-"channel": "台灣1001個故事復刻版",
-"views": 4625,
-"sec": 5650,
-"published": "2026-12-30",
-"cat": "新春過年",
-"seen": "2026-12-30",
-"tw": true
-},
-{
 "id": "LRaLRVTT2N8",
 "title": "春節去哪玩？台灣10大走春景點完整攻略｜從北到南一次看完#台灣 #走春 #春節旅遊 #台灣景點 #旅遊推薦 #TOP10 #阿里山 #台東 #日月潭 #九份",
 "channel": "FORMOSA PROUD 寶島驕傲",
-"views": 3790,
+"views": 3791,
 "sec": 850,
 "published": "2026-02-04",
 "cat": "新春過年",
@@ -3020,7 +3053,7 @@
 "id": "wp2Z2GIyk64",
 "title": "2027台灣燈會-苗栗，特色燈區搶先看。",
 "channel": "蔡雪莉",
-"views": 3572,
+"views": 3589,
 "sec": 184,
 "published": "2026-12-10",
 "cat": "新春過年",
@@ -3075,7 +3108,7 @@
 "id": "RkS-hO45a5E",
 "title": "2027台灣燈會主燈「昂首飛揚」 安座典禮圓滿成功",
 "channel": "年代新聞CH50",
-"views": 2237,
+"views": 2238,
 "sec": 116,
 "published": "2026-12-24",
 "cat": "新春過年",
@@ -3086,7 +3119,7 @@
 "id": "eQd8yDzWLsk",
 "title": "台北過年必逛！2026迪化街年貨大街攻略｜春聯、紅包、海鮮乾貨全紀錄",
 "channel": "Taiwan News",
-"views": 2227,
+"views": 2231,
 "sec": 217,
 "published": "2026-03-06",
 "cat": "新春過年",
@@ -3119,7 +3152,7 @@
 "id": "asG0VIrlm3U",
 "title": "2027燈會在苗栗  集中高鐵單一燈區│T-NEWS聯播網",
 "channel": "TNEWS聯播網",
-"views": 1891,
+"views": 1893,
 "sec": 145,
 "published": "2026-04-05",
 "cat": "新春過年",
@@ -3262,7 +3295,7 @@
 "id": "MaKaWQWM5sQ",
 "title": "2027台灣燈會形象片《光又來了》",
 "channel": "交通部觀光署",
-"views": 657,
+"views": 662,
 "sec": 31,
 "published": "2026-12-17",
 "cat": "新春過年",
@@ -3284,7 +3317,7 @@
 "id": "11N0dkaHUak",
 "title": "2027台灣燈會形象片《光之仰望》",
 "channel": "交通部觀光署",
-"views": 633,
+"views": 635,
 "sec": 31,
 "published": "2026-12-17",
 "cat": "新春過年",
@@ -3295,7 +3328,7 @@
 "id": "PlAeGt3ezhQ",
 "title": "2027台灣過年怎麼玩｜七天春節連假｜年貨大街、走春、塞車時段、除夕初一吃什麼、三套行程｜Lovely 日韓台!",
 "channel": "Lovely 日韓台!",
-"views": 555,
+"views": 569,
 "sec": 1383,
 "published": "2026-12-29",
 "cat": "新春過年",
@@ -3308,7 +3341,7 @@
 "channel": "中視新聞",
 "views": 534,
 "sec": 149,
-"published": "2026-12-29",
+"published": "2026-12-28",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -3462,7 +3495,7 @@
 "channel": "蔡雪莉",
 "views": 173,
 "sec": 194,
-"published": "2026-12-24",
+"published": "2026-12-23",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -3548,7 +3581,7 @@
 "id": "Hlcrj3tYO38",
 "title": "2027台灣燈會在苗，今（11）日主燈基座動土儀式",
 "channel": "蔡雪莉",
-"views": 101,
+"views": 102,
 "sec": 34,
 "published": "2026-12-17",
 "cat": "新春過年",
@@ -3616,7 +3649,7 @@
 "channel": "AI創作與生活研究所",
 "views": 41,
 "sec": 3601,
-"published": "2026-12-28",
+"published": "2026-12-27",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": true
@@ -3627,9 +3660,20 @@
 "channel": "台灣速報",
 "views": 8,
 "sec": 563,
-"published": "2026-12-30",
+"published": "2026-12-29",
 "cat": "新春過年",
 "seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "oNga2j2jijs",
+"title": "台灣2027苗栗燈會・羊年花燈與湯圓｜原創元宵節陪伴 1小時｜Lantern Festival Ambience",
+"channel": "AI創作與生活研究所",
+"views": 0,
+"sec": 3600,
+"published": "2026-12-31",
+"cat": "新春過年",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -3647,7 +3691,7 @@
 "id": "2_DWk216uL0",
 "title": "2027新年歌【新年好Young】Nick鍾盛忠 Stella鍾曉玉 Benny Angel娃娃 (feat. Joanne WenXuan EeJun Carlson) Official 4K MV",
 "channel": "Nick Chung 钟盛忠和3",
-"views": 3942622,
+"views": 3970092,
 "sec": 281,
 "published": "2026-12-01",
 "cat": "新春過年",
@@ -3669,7 +3713,7 @@
 "id": "sQfqRvGgCzc",
 "title": "💥🧨除夕圍爐免煩惱！吳秉承師傅把星級年菜送到你家餐桌！",
 "channel": "i3Fresh愛上新鮮（愛上新鮮）",
-"views": 2993734,
+"views": 3016632,
 "sec": 57,
 "published": "2026-12-03",
 "cat": "新春過年",
@@ -3680,9 +3724,9 @@
 "id": "2MjdT0jOFjs",
 "title": "【2027羊年新年歌】1119 - 《回家真好》OFFICIAL MUSIC VIDEO",
 "channel": "1119 (TRIPLE1NINE)",
-"views": 2720575,
+"views": 2736617,
 "sec": 212,
-"published": "2026-12-17",
+"published": "2026-12-10",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": false
@@ -3691,7 +3735,7 @@
 "id": "5Wf0w6PmgkA",
 "title": "SteadyGang【木製沙發 ShafaShafa】ft. 徐玉萍 Official MV - 2027賀歲新年歌",
 "channel": "Steady Gang",
-"views": 2495139,
+"views": 2509785,
 "sec": 336,
 "published": "2026-12-01",
 "cat": "新春過年",
@@ -3724,7 +3768,7 @@
 "id": "3SmCIOdQJ1Q",
 "title": "2026年新年歌 💖 Lagu Imlek 2026【最好聽的新年歌曲 2026】🎶 Gong Xi Fa Cai🧨Chinese New Year Song 2026",
 "channel": "李茂山 Music",
-"views": 1765100,
+"views": 1766059,
 "sec": 6440,
 "published": "2025-12-31",
 "cat": "新春過年",
@@ -3864,6 +3908,17 @@
 "tw": false
 },
 {
+"id": "GfkaHZ5wcks",
+"title": "【2027羊年新年歌】1119 - 《平安歲歲》OFFICIAL MUSIC VIDEO",
+"channel": "1119 (TRIPLE1NINE)",
+"views": 512820,
+"sec": 245,
+"published": "2026-12-26",
+"cat": "新春過年",
+"seen": "2026-12-29",
+"tw": false
+},
+{
 "id": "9FAja9nuOPM",
 "title": "2027年菜我準備好了(早鳥哈根達斯已送完，晚鳥追贈Niseko冰淇淋)今年還有素食年菜喔~｜阿慶師",
 "channel": "阿慶師",
@@ -3875,14 +3930,14 @@
 "tw": false
 },
 {
-"id": "GfkaHZ5wcks",
-"title": "【2027羊年新年歌】1119 - 《平安歲歲》OFFICIAL MUSIC VIDEO",
-"channel": "1119 (TRIPLE1NINE)",
-"views": 497710,
-"sec": 245,
-"published": "2026-12-26",
+"id": "e8K6C1izcbg",
+"title": "【2027羊年新年歌】AFFINITY REALTY –《Young Young 得億》OFFICIAL MUSIC VIDEO",
+"channel": "Affinity+",
+"views": 468407,
+"sec": 206,
+"published": "2026-12-22",
 "cat": "新春過年",
-"seen": "2026-12-29",
+"seen": "2026-12-31",
 "tw": false
 },
 {
@@ -3903,61 +3958,6 @@
 "views": 453965,
 "sec": 3810,
 "published": "2026-10-31",
-"cat": "新春過年",
-"seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "LMBmNVLJmps",
-"title": "一桌吳秉承師傅的星級圍爐年菜，竟然不用5千元！😱",
-"channel": "i3Fresh愛上新鮮（愛上新鮮）",
-"views": 433862,
-"sec": 191,
-"published": "2026-12-17",
-"cat": "新春過年",
-"seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "_K_xadOe77M",
-"title": "《叔叔開飯》｜金成 X 楊天命｜2027年丁未羊年：牛、羊、狗、鼠生肖注意 犯太歲戴馬還是豬？｜楊天命 X b.wing 首度聯乘可愛運程A仔",
-"channel": "叔叔的愛",
-"views": 407716,
-"sec": 2686,
-"published": "2026-12-01",
-"cat": "新春過年",
-"seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "n9y_GPRp5RE",
-"title": "麥玲玲 2027年發財生肖TOP 6！第1名同太歲六合，橫財一筆接一筆，銀紙多到使唔曬！ #2027生肖運勢 #羊年財運 #橫財 #風水開運",
-"channel": "玲玲説運勢",
-"views": 364969,
-"sec": 2651,
-"published": "2026-11-30",
-"cat": "新春過年",
-"seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "A4ay044ttzM",
-"title": "2027羊年運程｜李應聰師傅預測2027羊年十二生肖運勢︱丁未年 肖鼠牛虎兔龍蛇馬羊猴雞狗豬｜2027犯太歲、人緣運、財運、事業運、姻緣運生肖詳講【完整版 中文字幕】《#李應聰風水命理》",
-"channel": "壹玄機和2",
-"views": 357846,
-"sec": 1971,
-"published": "2026-09-30",
-"cat": "新春過年",
-"seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "S3kACARKDQ0",
-"title": "八度空間 羊年賀歲單曲《我祝你今年好運來》",
-"channel": "8TV 八度空间和Karihome Malaysia Channel",
-"views": 343965,
-"sec": 191,
-"published": "2026-12-19",
 "cat": "新春過年",
 "seen": "2026-12-29",
 "tw": false
@@ -3999,7 +3999,7 @@
 "id": "4mUptqxrFvI",
 "title": "Virtual reality 360°: Balloon Ride with Santa Claus!",
 "channel": "Black Studios",
-"views": 7098958,
+"views": 7099020,
 "sec": 121,
 "published": "2020-01-02",
 "cat": "360°身歷其境",
@@ -4043,7 +4043,7 @@
 "id": "daaVCYV7t2I",
 "title": "VR Virtual Reality 360°: Sleigh ride with Santa!",
 "channel": "Black Studios",
-"views": 1503078,
+"views": 1503130,
 "sec": 115,
 "published": "2020-01-02",
 "cat": "360°身歷其境",
@@ -4109,7 +4109,7 @@
 "id": "2i-MSmk7kM0",
 "title": "360° Santa's Christmas Journey 🎁",
 "channel": "KokosVR",
-"views": 687641,
+"views": 687686,
 "sec": 178,
 "published": "2021-01-01",
 "cat": "360°身歷其境",
@@ -4208,9 +4208,9 @@
 "id": "nOjBE7A7hCk",
 "title": "Merry Christmas 360° VR Video",
 "channel": "Intervideo Filmproduktion GmbH",
-"views": 277079,
+"views": 277081,
 "sec": 89,
-"published": "2016-01-02",
+"published": "2016-01-03",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -4219,7 +4219,7 @@
 "id": "V1JHr9YbpTo",
 "title": "Northern lights in Iceland. 360 video in 12K.",
 "channel": "AirPano VR",
-"views": 274758,
+"views": 274772,
 "sec": 124,
 "published": "2023-01-01",
 "cat": "360°身歷其境",
@@ -4230,7 +4230,7 @@
 "id": "sto1YBOS2bw",
 "title": "Snowy Fairytale. Lapland, Finland. Aerial 360 video in 12K",
 "channel": "AirPano VR",
-"views": 241568,
+"views": 241571,
 "sec": 120,
 "published": "2021-01-01",
 "cat": "360°身歷其境",
@@ -4285,7 +4285,7 @@
 "id": "PEV-cDoH2CM",
 "title": "Reindeer Sleigh Rides in Santa Claus Village, VR 360 video",
 "channel": "Virtual Reality 360 Video Channel",
-"views": 171528,
+"views": 171529,
 "sec": 152,
 "published": "2018-01-02",
 "cat": "360°身歷其境",
@@ -4307,7 +4307,7 @@
 "id": "4-YUsmnqsFs",
 "title": "Santa Claus in 360° | VR / 4K",
 "channel": "NitroVR360",
-"views": 152050,
+"views": 152168,
 "sec": 80,
 "published": "2024-01-01",
 "cat": "360°身歷其境",
@@ -4329,7 +4329,7 @@
 "id": "VMgYfIwB3mM",
 "title": "360˚ Northern Lights | VR Wonders Of The World (4k)",
 "channel": "Mastering 360",
-"views": 129238,
+"views": 129251,
 "sec": 379,
 "published": "2021-01-01",
 "cat": "360°身歷其境",
@@ -4340,7 +4340,7 @@
 "id": "9z3sNtplQqI",
 "title": "8K 360 VR footage of the Northern Lights and Milky Way over Eureka, AK",
 "channel": "William Briscoe Photography",
-"views": 126069,
+"views": 126070,
 "sec": 77,
 "published": "2018-01-02",
 "cat": "360°身歷其境",
@@ -4384,7 +4384,7 @@
 "id": "pggjeNh4n4g",
 "title": "360 VR Northern Lights at Eureka, Alaska at 22K resolution!",
 "channel": "William Briscoe Photography",
-"views": 105930,
+"views": 105932,
 "sec": 107,
 "published": "2024-01-01",
 "cat": "360°身歷其境",
@@ -4395,7 +4395,7 @@
 "id": "Veos-pM09B8",
 "title": "Visit Santa's Village at the North Pole in Finland | Unframed by Gear 360 | NowThis",
 "channel": "NowThis Impact",
-"views": 105764,
+"views": 105765,
 "sec": 88,
 "published": "2018-01-02",
 "cat": "360°身歷其境",
@@ -4491,6 +4491,17 @@
 "tw": false
 },
 {
+"id": "xdxl2th-jc0",
+"title": "Insane 360 VR Santa Sleigh Ride – Fast Christmas Night POV",
+"channel": "Jumpscares 360",
+"views": 64684,
+"sec": 378,
+"published": "2025-12-31",
+"cat": "360°身歷其境",
+"seen": "2026-12-05",
+"tw": false
+},
+{
 "id": "_bJtrMrq5vY",
 "title": "EPIC NORTHERN LIGHTS FOOTAGE IN 360 FORMAT. MUST WATCH!!!",
 "channel": "William Briscoe Photography",
@@ -4510,17 +4521,6 @@
 "published": "2016-12-29",
 "cat": "360°身歷其境",
 "seen": "2026-12-26",
-"tw": false
-},
-{
-"id": "xdxl2th-jc0",
-"title": "Insane 360 VR Santa Sleigh Ride – Fast Christmas Night POV",
-"channel": "Jumpscares 360",
-"views": 63956,
-"sec": 378,
-"published": "2025-12-26",
-"cat": "360°身歷其境",
-"seen": "2026-12-05",
 "tw": false
 },
 {
@@ -4549,7 +4549,7 @@
 "id": "lXE5shyBBFk",
 "title": "🎅🔥 Christmas Train Ride to the North Pole! 🚂🎢 | 360° VR",
 "channel": "Black Studios",
-"views": 60067,
+"views": 60130,
 "sec": 122,
 "published": "2026-09-02",
 "cat": "360°身歷其境",
@@ -4615,7 +4615,7 @@
 "id": "i45Mm07JwYA",
 "title": "Ice Skating in Orlando!  | SeaWorld Christmas 2026 | 3D 8K VR180 | Winter Wonderland on Ice",
 "channel": "Whirl VR180",
-"views": 38653,
+"views": 39093,
 "sec": 1578,
 "published": "2026-12-01",
 "cat": "360°身歷其境",
@@ -4626,7 +4626,7 @@
 "id": "mnzVc-w3feI",
 "title": "MAGICAL CHRISTMAS ELEVATOR 🎄✨ | A 360° Fantasy Adventure",
 "channel": "Black Studios",
-"views": 37326,
+"views": 37350,
 "sec": 110,
 "published": "2026-10-02",
 "cat": "360°身歷其境",
@@ -4705,7 +4705,7 @@
 "channel": "Lights Over Lapland - Abisko National Park, Sweden",
 "views": 32508,
 "sec": 130,
-"published": "2020-12-31",
+"published": "2021-01-01",
 "cat": "360°身歷其境",
 "seen": "2026-12-18",
 "tw": false
@@ -4813,7 +4813,7 @@
 "id": "L8nQdqcHENE",
 "title": "Inside the World's Oldest Christmas Market in VR180 | Dresden Striezelmarkt Immersive Experience",
 "channel": "Hugh Hou",
-"views": 20020,
+"views": 20172,
 "sec": 929,
 "published": "2026-12-10",
 "cat": "360°身歷其境",
@@ -4901,7 +4901,7 @@
 "id": "WZq7OsQUNj4",
 "title": "Relaxing Santa Sleigh Ride 360 - Christmas Village POV",
 "channel": "360 VR 3D",
-"views": 15933,
+"views": 15946,
 "sec": 342,
 "published": "2025-12-31",
 "cat": "360°身歷其境",
@@ -4945,9 +4945,9 @@
 "id": "6xo25QJ4XYo",
 "title": "Christmas Light Tour in Toronto: 360° VR Video (Full HD)",
 "channel": "Virtual Vacation",
-"views": 12025,
+"views": 12027,
 "sec": 339,
-"published": "2021-12-31",
+"published": "2022-01-01",
 "cat": "360°身歷其境",
 "seen": "2026-12-10",
 "tw": false
@@ -4956,7 +4956,7 @@
 "id": "uNEQ0jjk9PE",
 "title": "Almost Midnight! Climb the Giant Christmas Tree  - VR 360°",
 "channel": "Lime360VR",
-"views": 10458,
+"views": 10677,
 "sec": 156,
 "published": "2026-12-26",
 "cat": "360°身歷其境",
@@ -5044,9 +5044,9 @@
 "id": "_d91w7XKuRY",
 "title": "Northern Lights in 360 VR",
 "channel": "Babak Tafreshi",
-"views": 7386,
+"views": 7390,
 "sec": 242,
-"published": "2022-12-31",
+"published": "2023-01-01",
 "cat": "360°身歷其境",
 "seen": "2026-12-12",
 "tw": false
@@ -5066,9 +5066,9 @@
 "id": "xocvNAcZWPo",
 "title": "Christmas Market Basel [Switzerland] VR 360° Video | (4K)",
 "channel": "Basel Tourismus",
-"views": 7142,
+"views": 7143,
 "sec": 84,
-"published": "2018-01-01",
+"published": "2018-01-02",
 "cat": "360°身歷其境",
 "seen": "2026-12-05",
 "tw": false
@@ -5077,7 +5077,7 @@
 "id": "1xe1AJj8HsY",
 "title": "360 VR Aurora Borealis footage during a G3 Geomagnetic Storm at 21K resolution!",
 "channel": "William Briscoe Photography",
-"views": 7045,
+"views": 7052,
 "sec": 570,
 "published": "2024-01-01",
 "cat": "360°身歷其境",
@@ -5132,7 +5132,7 @@
 "id": "RC7r0g-DQxo",
 "title": "Strasbourg Christmas Market in 360° VR 🎄 Cathedral, Place Kléber & the Grand Sapin | France",
 "channel": "ProwalkTours 360和Prowalk Tours",
-"views": 6184,
+"views": 6191,
 "sec": 2794,
 "published": "2026-12-01",
 "cat": "360°身歷其境",
@@ -5154,7 +5154,7 @@
 "id": "phS9ZSpOUvU",
 "title": "Christmas markets in Germany. VR 8K trailer",
 "channel": "AirPano VR",
-"views": 5361,
+"views": 5403,
 "sec": 179,
 "published": "2026-12-19",
 "cat": "360°身歷其境",
@@ -5176,9 +5176,9 @@
 "id": "GSAA6r5Di7k",
 "title": "Walk Through a Real-Life Christmas Fairytale 🎄 Riquewihr, France | 360° VR",
 "channel": "ProwalkTours 360和Prowalk Tours",
-"views": 5136,
+"views": 5168,
 "sec": 3687,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "360°身歷其境",
 "seen": "2026-12-06",
 "tw": false
@@ -5198,7 +5198,7 @@
 "id": "mDpma1Li0vE",
 "title": "LIVE: Exploring Rovaniemi with 360 degree view!",
 "channel": "All About Lapland",
-"views": 4601,
+"views": 4603,
 "sec": 1362,
 "published": "2021-01-01",
 "cat": "360°身歷其境",
@@ -5264,7 +5264,7 @@
 "id": "lXla_uj2j7g",
 "title": "VR180 3D 8K | VLOG 5 |Polish vs British Christmas Traditions | Our Family Holidays in Immersive 3D",
 "channel": "Veni Vidi VR",
-"views": 3969,
+"views": 3971,
 "sec": 763,
 "published": "2026-02-04",
 "cat": "360°身歷其境",
@@ -5308,7 +5308,7 @@
 "id": "moQLTG3mSx0",
 "title": "🎄2026台中耶誕 夢幻童話｜12/14奇幻登場✨",
 "channel": "臺中市政府新聞局",
-"views": 471225,
+"views": 472122,
 "sec": 30,
 "published": "2026-12-18",
 "cat": "市集美食",
@@ -5341,9 +5341,9 @@
 "id": "yPUQH6jXRIY",
 "title": "新北耶誕城倒數！只花1000元能吃幾間美食？現場物價讓我傻眼！",
 "channel": "玩咖痞痞",
-"views": 135740,
+"views": 137497,
 "sec": 584,
-"published": "2026-12-17",
+"published": "2026-12-18",
 "cat": "市集美食",
 "seen": "2026-12-30",
 "tw": true
@@ -5363,7 +5363,7 @@
 "id": "q_MI1dFjX0w",
 "title": "台北信義區15大百貨共同打造的耶誕城×歐洲冬季嘉年華 ｜4K HDR｜Taipei Christmas Walk 2026 - Xinyi District",
 "channel": "Taiwan Walker",
-"views": 73657,
+"views": 73688,
 "sec": 5074,
 "published": "2026-12-10",
 "cat": "市集美食",
@@ -5374,7 +5374,7 @@
 "id": "BS-oel9q0yA",
 "title": "超夢幻！還有雪花飄落❄️ 高雄「星光之冠」聖誕樹主燈點亮✨｜2026高雄聖誕生活節",
 "channel": "陳其邁",
-"views": 68579,
+"views": 68586,
 "sec": 76,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -5418,7 +5418,7 @@
 "id": "N2AXaK9PiPg",
 "title": "2026台中最強聖誕市集在這裡！草悟道「聖誕村」實拍開箱|🎄 逛爆草悟廣場＆市民廣場聖誕市集｜超好買文創小物、排隊美食小吃，整條街都是聖誕燈海✨聖誕市集直擊|聖誕氛圍真的太浪漫了",
 "channel": "Joan 小日子",
-"views": 59309,
+"views": 59324,
 "sec": 784,
 "published": "2026-12-25",
 "cat": "市集美食",
@@ -5462,7 +5462,7 @@
 "id": "YQZ5bIESNGM",
 "title": "台南最嗨的聖誕節在這！台南人到底有多瘋狂？｜奇美博物館聖誕週末 #台南 #聖誕節",
 "channel": "丞Lala玩很大",
-"views": 52463,
+"views": 52464,
 "sec": 577,
 "published": "2026-12-17",
 "cat": "市集美食",
@@ -5473,7 +5473,7 @@
 "id": "bZlJNhskqEU",
 "title": "Taichung／台中耶誕嘉年華亮燈了！全區燈飾一次看！Christmas Carnival - Dreamy Fairytale／台中車站白兔主燈、綠川柳川水岸燈廊與水舞秀／台灣聖誕節 Taiwan",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 48098,
+"views": 48123,
 "sec": 1451,
 "published": "2026-12-17",
 "cat": "市集美食",
@@ -5550,7 +5550,7 @@
 "id": "PFtH2Sm-IzI",
 "title": "🎄 2026台北聖誕節景點巡禮｜10大聖誕樹與夢幻燈飾一次看！",
 "channel": "Marglue Channel",
-"views": 38705,
+"views": 38720,
 "sec": 1985,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -5572,7 +5572,7 @@
 "id": "mJtRVBBXXYE",
 "title": "台北統一時代水晶耶誕🎄一起點燈看雪❄️｜4K HDR｜Taipei Christmas Lights 2026 - Uni-President Department Store",
 "channel": "Taiwan Walker",
-"views": 31127,
+"views": 31130,
 "sec": 1535,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -5649,7 +5649,7 @@
 "id": "YuSs6fqXYN0",
 "title": "2026台中聖誕景點全攻略｜從漢神洲際到勤美草悟道！超萌迪斯可雪人工廠、250米銀白光之道、PARK2仙人掌燈海",
 "channel": "Marglue Channel",
-"views": 25847,
+"views": 25851,
 "sec": 496,
 "published": "2026-12-17",
 "cat": "市集美食",
@@ -5660,7 +5660,7 @@
 "id": "_7cdfh4mwpQ",
 "title": "一年一度的德國聖誕市集🎅🎄｜在百年老宅裡吃關東煮｜參觀和洋並置建築｜円山駅｜王大閎建築劇場｜威爾森義式咖啡｜大同大學｜圓山站一日遊 圓山站美食 圓山站景點｜木子雨雲MuyuLalaland",
 "channel": "木子雨云MuyuLalaland",
-"views": 25633,
+"views": 25639,
 "sec": 715,
 "published": "2026-12-19",
 "cat": "市集美食",
@@ -5682,7 +5682,7 @@
 "id": "kSY0eAfwovg",
 "title": "Taichung／台中勤美草悟聖誕村，穿越40萬顆銀白燈泡「光之道」 Parklane Christmas／從PARK2 草悟廣場走到勤美誠品綠園道＆金典綠園道、廣三SOGO／台灣聖誕節 Taiwan",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 23425,
+"views": 23429,
 "sec": 2445,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -5737,7 +5737,7 @@
 "id": "Yup01YCFN2c",
 "title": "台北信義商圈耶誕城7看點 Taipei Xinyi - 2026 Christmas 7 Highlights｜台北101｜香堤廣場｜新光A8&A4｜BELLAVITA｜忠信廣場｜微風信義｜統一時代",
 "channel": "台灣小散步 Taiwan吃GoGo",
-"views": 20250,
+"views": 20252,
 "sec": 1313,
 "published": "2026-12-03",
 "cat": "市集美食",
@@ -5803,7 +5803,7 @@
 "id": "BNSkaqFkEbI",
 "title": "🎄2026高雄聖誕生活節開箱！聖誕市集、夢幻燈飾、尋找BTS 紫色夢幻，夜晚美到不想回家！",
 "channel": "peter&文文 生活智慧玩",
-"views": 16913,
+"views": 16923,
 "sec": 487,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -5825,7 +5825,7 @@
 "id": "LxbDCmtIlto",
 "title": "平安夜吃台北洲際自助餐！兩人實付 4,522 元｜現烤帝王蟹、聖誕甜點｜逸匯 Yi Social",
 "channel": "蛋黃太太",
-"views": 15457,
+"views": 15932,
 "sec": 427,
 "published": "2026-12-25",
 "cat": "市集美食",
@@ -5836,9 +5836,9 @@
 "id": "N9wLS2MXvdQ",
 "title": "2026台中耶誕嘉年華｜奇幻城堡水舞秀・4大必拍耶誕樹・綠川柳川雙水岸燈海｜台中火車站・新光三越・大遠百｜台中一日遊｜理事旅造所",
 "channel": "理事旅造所",
-"views": 15007,
+"views": 15011,
 "sec": 635,
-"published": "2026-12-21",
+"published": "2026-12-20",
 "cat": "市集美食",
 "seen": "2026-12-26",
 "tw": true
@@ -5847,7 +5847,7 @@
 "id": "ukZG1AE1PmA",
 "title": "Taichung／台中勤美草悟聖誕村 Parklane Christmas 從PARK2 草悟廣場XMAS Market，到勤美誠品綠園道「光之道」與金典綠園道、廣三SOGO／Taiwan 台灣 台灣",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 14767,
+"views": 14768,
 "sec": 1995,
 "published": "2025-12-31",
 "cat": "市集美食",
@@ -5990,7 +5990,7 @@
 "id": "5KVsqeKCX8I",
 "title": "2026高雄聖誕生活節開逛！中央公園巨型聖誕樹、夢幻光廊、聖誕市集美食一次看｜高雄旅遊｜空姐報報Emily的世界旅遊",
 "channel": "空姐報報Emily",
-"views": 11064,
+"views": 11069,
 "sec": 683,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -6012,7 +6012,7 @@
 "id": "yAqFpPmaADE",
 "title": "2026華泰名品城聖誕節登場！Christmas Wonderland｜20米聖誕樹、飄雪秀、馬戲遊行、冬季遊樂園",
 "channel": "Marglue Channel",
-"views": 10115,
+"views": 10125,
 "sec": 515,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -6056,7 +6056,7 @@
 "id": "IKc63nGvx_0",
 "title": "Taipei／台北信義商圈耶誕城，看人潮現況！從微風信義走到台北101／Christmas Lights in Xinyi District 寶麗廣塲小熊夢幻裁縫工廠→香堤廣場巨大聖誕樹→信義威秀影城",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 8391,
+"views": 8397,
 "sec": 3603,
 "published": "2026-12-01",
 "cat": "市集美食",
@@ -6100,7 +6100,7 @@
 "id": "CZrgZxUXTkc",
 "title": "桃園藝文德國聖誕市集 #聖誕市集 #德國聖誕市集 #桃園藝文 #美食 #德國豬腳",
 "channel": "Bonnie Cats幫你開吃",
-"views": 7576,
+"views": 7577,
 "sec": 800,
 "published": "2026-12-19",
 "cat": "市集美食",
@@ -6199,7 +6199,7 @@
 "id": "hgVPxq72NIU",
 "title": "2026 高雄耶誕夜拍：愛河灣粉紅主燈＋SKM 聖誕燈光秀全紀錄",
 "channel": "peter&文文 生活智慧玩",
-"views": 6551,
+"views": 6563,
 "sec": 694,
 "published": "2026-12-25",
 "cat": "市集美食",
@@ -6226,6 +6226,17 @@
 "published": "2026-12-14",
 "cat": "市集美食",
 "seen": "2026-12-14",
+"tw": true
+},
+{
+"id": "qm0O8SZ-SuE",
+"title": "只是去過個聖誕節🎄沒想到卻淚灑高雄...！？",
+"channel": "羊羊",
+"views": 6027,
+"sec": 1132,
+"published": "2026-12-26",
+"cat": "市集美食",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -6273,6 +6284,17 @@
 "tw": true
 },
 {
+"id": "GK6CH523GG0",
+"title": "❣️台北信義區耶誕10大必拍景點✨從捷運市府站散步到台北101｜最美耶誕樹及燈飾一次收藏🎄10 Christmas Sights in Taipei’s Xinyi District",
+"channel": "Music Travel 音樂旅行",
+"views": 5158,
+"sec": 2323,
+"published": "2026-12-24",
+"cat": "市集美食",
+"seen": "2026-12-25",
+"tw": true
+},
+{
 "id": "Z2ec41qM7OU",
 "title": "台中耶誕嘉年華試點燈 奇幻城堡水舞亮相｜TVBS新聞 @TVBSNEWS01",
 "channel": "TVBS NEWS",
@@ -6281,6 +6303,17 @@
 "published": "2026-12-17",
 "cat": "市集美食",
 "seen": "2026-12-13",
+"tw": true
+},
+{
+"id": "gEH89d6ooLc",
+"title": "一個人的台北｜聖誕散步🎄Bellavita 裁縫熊、喜歡的新開咖啡廳、小時候的威力在哪裡？印尼的叩叩娜鐵｜Taipei Vlog",
+"channel": "Mimi.moment ",
+"views": 4967,
+"sec": 526,
+"published": "2026-12-17",
+"cat": "市集美食",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -6309,7 +6342,7 @@
 "id": "79UoHRABXVI",
 "title": "帶你逛史上最大高雄聖誕生活節｜32組卡司接力演出｜超過百家美食攤販逛不完啊！",
 "channel": "Amber 『A&Y多肉生活』",
-"views": 4751,
+"views": 4756,
 "sec": 537,
 "published": "2026-12-23",
 "cat": "市集美食",
@@ -6336,17 +6369,6 @@
 "published": "2026-11-28",
 "cat": "市集美食",
 "seen": "2026-12-12",
-"tw": true
-},
-{
-"id": "GK6CH523GG0",
-"title": "❣️台北信義區耶誕10大必拍景點✨從捷運市府站散步到台北101｜最美耶誕樹及燈飾一次收藏🎄10 Christmas Sights in Taipei’s Xinyi District",
-"channel": "Music Travel 音樂旅行",
-"views": 4353,
-"sec": 2323,
-"published": "2026-12-24",
-"cat": "市集美食",
-"seen": "2026-12-25",
 "tw": true
 },
 {
@@ -6531,9 +6553,20 @@
 "channel": "民視新聞網 Formosa TV News network",
 "views": 2654,
 "sec": 109,
-"published": "2025-12-29",
+"published": "2025-12-31",
 "cat": "市集美食",
 "seen": "2026-12-04",
+"tw": true
+},
+{
+"id": "pDD4dNic0nY",
+"title": "一人3608元值得嗎？2026聖誕約會餐廳天花板！「饗 A Joy」台北101 86樓高空景色實測✨龍蝦幹貝、A5和牛吃到飽，到底是真奢華還是智商稅？#饗AJoy #台北101 #約會餐廳 #聖誕節",
+"channel": "披著白袍のGrace小魔女",
+"views": 2652,
+"sec": 628,
+"published": "2026-12-01",
+"cat": "市集美食",
+"seen": "2026-12-30",
 "tw": true
 },
 {
@@ -6567,39 +6600,6 @@
 "published": "2026-12-27",
 "cat": "市集美食",
 "seen": "2026-12-27",
-"tw": true
-},
-{
-"id": "pDD4dNic0nY",
-"title": "一人3608元值得嗎？2026聖誕約會餐廳天花板！「饗 A Joy」台北101 86樓高空景色實測✨龍蝦幹貝、A5和牛吃到飽，到底是真奢華還是智商稅？#饗AJoy #台北101 #約會餐廳 #聖誕節",
-"channel": "披著白袍のGrace小魔女",
-"views": 2622,
-"sec": 628,
-"published": "2026-11-30",
-"cat": "市集美食",
-"seen": "2026-12-30",
-"tw": true
-},
-{
-"id": "tfyULasjtsw",
-"title": "2026台北免費聖誕打卡景點再加一|台北車站大廳打造聖誕森林",
-"channel": "Wei Wei",
-"views": 2618,
-"sec": 15,
-"published": "2026-11-22",
-"cat": "市集美食",
-"seen": "2026-12-18",
-"tw": true
-},
-{
-"id": "0GnW1gv_ylU",
-"title": "【2026台北聖誕節VLOG】從信義區逛到台北車站！巨型聖誕樹、夢幻小熊工坊、歐洲聖誕市集",
-"channel": "Yuka旅日記",
-"views": 2607,
-"sec": 1792,
-"published": "2026-12-10",
-"cat": "市集美食",
-"seen": "2026-12-04",
 "tw": true
 },
 {
@@ -6892,7 +6892,7 @@
 "id": "brGokbJJWrQ",
 "title": "CHRISTMAS DAY 2026 w/ 16 KiDS!! 🎄🎁",
 "channel": "Not Enough Nelsons",
-"views": 1293609,
+"views": 1315392,
 "sec": 4220,
 "published": "2026-12-27",
 "cat": "過節好玩",
@@ -6925,7 +6925,7 @@
 "id": "WRIFeV6NoN8",
 "title": "【小吳】拒絕踩雷⚡️🤣『2026”千元聖誕交換禮物\"🎄✨』是驚喜還是驚嚇？交換禮物懶人包都在這！！",
 "channel": "見習網美小吳",
-"views": 1208262,
+"views": 1209808,
 "sec": 1285,
 "published": "2026-12-17",
 "cat": "過節好玩",
@@ -6947,9 +6947,9 @@
 "id": "LvLyKcAJuzc",
 "title": "Christmas Mini Cakes Gift Box Tutorial🎄SIMPLE Cake Decorations recipe",
 "channel": "CakeAcake",
-"views": 1028799,
+"views": 1039991,
 "sec": 728,
-"published": "2025-12-25",
+"published": "2025-12-31",
 "cat": "過節好玩",
 "seen": "2026-12-04",
 "tw": false
@@ -7024,7 +7024,7 @@
 "id": "bFoDbyTtCPc",
 "title": "CHRISTMAS MORNING OPENING PRESENTS 2026",
 "channel": "The Mir Fam",
-"views": 807935,
+"views": 838323,
 "sec": 1735,
 "published": "2026-12-26",
 "cat": "過節好玩",
@@ -7046,7 +7046,7 @@
 "id": "epj8yirDkMY",
 "title": "【胡椒】到底誰會準備這個...？聖誕交換禮物｜天堂 vs 地獄",
 "channel": "胡椒",
-"views": 787977,
+"views": 790177,
 "sec": 1271,
 "published": "2026-12-24",
 "cat": "過節好玩",
@@ -7178,7 +7178,7 @@
 "id": "YQT_c1xang8",
 "title": "腳底幫聖誕特企全員到齊！評審選出的冠軍獲得所有高階禮物！？兄弟翻臉囉",
 "channel": "又離題了",
-"views": 595955,
+"views": 598103,
 "sec": 2792,
 "published": "2026-12-24",
 "cat": "過節好玩",
@@ -7211,7 +7211,7 @@
 "id": "QHHWLPCmMGk",
 "title": "【團綜】2026交換聖誕禮物🎁最伏VS最正！童童認人富是親戚？阿J收禮物收到要求婚！｜Pomato 小薯茄",
 "channel": "Pomato 小薯茄",
-"views": 564666,
+"views": 566767,
 "sec": 2601,
 "published": "2026-12-24",
 "cat": "過節好玩",
@@ -7277,9 +7277,9 @@
 "id": "uR9bNM4MErY",
 "title": "這是場不公平的交換禮物！40元到4000元都有 你能戰勝命運嗎？【跟你有過節 聖誕節 2026】史上最大攤 #聖誕節 #交換禮物 #禮物 #聖誕老公公",
 "channel": "Bryce的史上最大攤和4",
-"views": 491694,
+"views": 494948,
 "sec": 2206,
-"published": "2026-12-25",
+"published": "2026-12-24",
 "cat": "過節好玩",
 "seen": "2026-12-25",
 "tw": false
@@ -7486,7 +7486,7 @@
 "id": "lG0Y10rRVOk",
 "title": "[JFFLIVE精華] J台聖誕交換禮物｜最沼要整雷鬼頭一星期？｜比叔送大型垃圾｜沼sir送0用禮物？ @JFFLiveChannel@JFFTHK",
 "channel": "隆巴仔",
-"views": 377229,
+"views": 378672,
 "sec": 1513,
 "published": "2026-12-25",
 "cat": "過節好玩",
@@ -7546,6 +7546,17 @@
 "published": "2026-12-13",
 "cat": "過節好玩",
 "seen": "2026-12-14",
+"tw": false
+},
+{
+"id": "ynB_UjXV8fw",
+"title": "【凹嗚狼人殺】聖誕限定角色『聖誕老人』請睜眼！宏荳CP被拱現場Kiss閃瞎眾人｜娛樂百分百2026.12.24完整版｜黃偉晉、賴晏駒、荳荳、紀卜心、雨婷、艾莉兒、孫沁嶽、黃宏軒、冠宇、YC、小翔、枕頭",
+"channel": "八大電視娛樂百分百",
+"views": 347797,
+"sec": 5536,
+"published": "2026-12-25",
+"cat": "過節好玩",
+"seen": "2026-12-31",
 "tw": false
 },
 {
@@ -7626,6 +7637,17 @@
 "tw": false
 },
 {
+"id": "4ZhalApM-BM",
+"title": "【網路獨享版】聖誕交換禮物，主持群差點原地絕交？！| 天才抽抽抽之有『禮』說不清",
+"channel": "華視綜藝頻道",
+"views": 309235,
+"sec": 627,
+"published": "2026-12-24",
+"cat": "過節好玩",
+"seen": "2026-12-25",
+"tw": false
+},
+{
 "id": "MNDxLFFvQl4",
 "title": "4 Mini Christmas Tree Appetizers 🎄 #christmas",
 "channel": "Easy with Rosina",
@@ -7634,17 +7656,6 @@
 "published": "2026-12-14",
 "cat": "過節好玩",
 "seen": "2026-12-22",
-"tw": false
-},
-{
-"id": "4ZhalApM-BM",
-"title": "【網路獨享版】聖誕交換禮物，主持群差點原地絕交？！| 天才抽抽抽之有『禮』說不清",
-"channel": "華視綜藝頻道",
-"views": 307496,
-"sec": 627,
-"published": "2026-12-24",
-"cat": "過節好玩",
-"seen": "2026-12-25",
 "tw": false
 },
 {
@@ -7747,6 +7758,17 @@
 "tw": false
 },
 {
+"id": "Idb3ooTeeuQ",
+"title": "【Ru儒哥】超荒謬交換禮物 Rain竟然拿出這東西... 超爆笑最混亂的一集【聖誕特別篇】",
+"channel": "Ru儒哥 GAME",
+"views": 282054,
+"sec": 791,
+"published": "2026-12-29",
+"cat": "過節好玩",
+"seen": "2026-12-31",
+"tw": false
+},
+{
 "id": "xqf65sd3kb4",
 "title": "Macaulay Culkin’s Christmas Dinner",
 "channel": "UNFAZED WARRIORS",
@@ -7755,17 +7777,6 @@
 "published": "2026-12-26",
 "cat": "過節好玩",
 "seen": "2026-12-29",
-"tw": false
-},
-{
-"id": "Idb3ooTeeuQ",
-"title": "【Ru儒哥】超荒謬交換禮物 Rain竟然拿出這東西... 超爆笑最混亂的一集【聖誕特別篇】",
-"channel": "Ru儒哥 GAME",
-"views": 278747,
-"sec": 791,
-"published": "2026-12-29",
-"cat": "過節好玩",
-"seen": "2026-12-31",
 "tw": false
 },
 {
@@ -7780,6 +7791,17 @@
 "tw": false
 },
 {
+"id": "XaMTuZitLEk",
+"title": "聖誕節交換禮物🎁1000元上下可以買什麼？CP值最高的送禮🔥好禮物VS換禮物！有人要被整了？｜一隻阿圓",
+"channel": "一隻阿圓 I am CIRCLE",
+"views": 272123,
+"sec": 1974,
+"published": "2026-12-17",
+"cat": "過節好玩",
+"seen": "2026-12-14",
+"tw": false
+},
+{
 "id": "BkD0vVTaQKY",
 "title": "CHRISTMAS ROAST WITH BAKED APPLES 🍎 | FESTIVE DINNER RECIPE",
 "channel": "JULIA VELCHEVA-LUTAK",
@@ -7788,17 +7810,6 @@
 "published": "2026-12-07",
 "cat": "過節好玩",
 "seen": "2026-12-07",
-"tw": false
-},
-{
-"id": "XaMTuZitLEk",
-"title": "聖誕節交換禮物🎁1000元上下可以買什麼？CP值最高的送禮🔥好禮物VS換禮物！有人要被整了？｜一隻阿圓",
-"channel": "一隻阿圓 I am CIRCLE",
-"views": 271999,
-"sec": 1974,
-"published": "2026-12-17",
-"cat": "過節好玩",
-"seen": "2026-12-14",
 "tw": false
 },
 {
@@ -7912,23 +7923,12 @@
 "tw": false
 },
 {
-"id": "UPzTFwt_84w",
-"title": "He CRIED from happiness!! Surprising our 3 sons CHRISTMAS VLOG",
-"channel": "Sarahs Day",
-"views": 230092,
-"sec": 890,
-"published": "2026-02-17",
-"cat": "過節好玩",
-"seen": "2026-12-05",
-"tw": false
-},
-{
 "id": "bG_i4en6pBU",
 "title": "[ LIVE直播 ] 台北信義區跨年實況｜台北101跨年煙火｜2026 Taiwan NYE Countdown Stream｜Taipei 101 Fireworks",
 "channel": "Taiwan Walker",
-"views": 553590,
+"views": 553701,
 "sec": 11325,
-"published": "2026-02-03",
+"published": "2026-02-04",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -7948,7 +7948,7 @@
 "id": "3ytTB_wFY54",
 "title": "2027台中最強跨年夜！相約水湳中央公園 超強卡司陪你迎新年",
 "channel": "臺中市政府新聞局",
-"views": 271899,
+"views": 272209,
 "sec": 31,
 "published": "2026-12-18",
 "cat": "跨年煙火",
@@ -7959,7 +7959,7 @@
 "id": "fRyadUPETes",
 "title": "2025台灣台北101跨年煙火秀 Taiwan Taipei101 Fireworks！直影片高畫質／新年快樂！Happy New Year／信義區 Taiwan Travel & Walk 台灣旅行",
 "channel": "Taiwan Wanderer 台灣亂流散步",
-"views": 244875,
+"views": 245062,
 "sec": 412,
 "published": "2025-12-31",
 "cat": "跨年煙火",
@@ -7981,7 +7981,7 @@
 "id": "TXGUasHSoYY",
 "title": "2026-2027 台北101雙跨年系列活動 完整版",
 "channel": "台北101官方頻道 TAIPEI 101 Official YouTube Channel",
-"views": 156710,
+"views": 157328,
 "sec": 143,
 "published": "2026-12-18",
 "cat": "跨年煙火",
@@ -8003,7 +8003,7 @@
 "id": "84qBdiDEnnM",
 "title": "【完整公開】台北101煙火光雕絢爛360秒 迎接2025",
 "channel": "USTV 非凡電視",
-"views": 143947,
+"views": 143959,
 "sec": 730,
 "published": "2025-12-31",
 "cat": "跨年煙火",
@@ -8025,7 +8025,7 @@
 "id": "ELy5Jb0wzLU",
 "title": "高雄跨年晚會 ✦ 2027雄嗨趴 (交通篇)",
 "channel": "高雄市政府 Kaohsiung City Government",
-"views": 126484,
+"views": 126624,
 "sec": 32,
 "published": "2026-12-17",
 "cat": "跨年煙火",
@@ -8058,7 +8058,7 @@
 "id": "o2JblT92QWc",
 "title": "高雄跨年晚會 ✦ 2027雄嗨趴 (卡司篇)",
 "channel": "高雄市政府 Kaohsiung City Government",
-"views": 93442,
+"views": 93665,
 "sec": 71,
 "published": "2026-12-17",
 "cat": "跨年煙火",
@@ -8069,9 +8069,9 @@
 "id": "jBQ59ZYcL0Q",
 "title": "直播／台北101跨年煙火綻放6分鐘！首用低煙煙火　迎2026新年快樂｜NOWNEWS",
 "channel": "NOWNEWS",
-"views": 79914,
+"views": 79964,
 "sec": 1030,
-"published": "2026-02-03",
+"published": "2026-02-04",
 "cat": "跨年煙火",
 "seen": "2026-12-30",
 "tw": true
@@ -8124,7 +8124,7 @@
 "id": "hrcn18BvKVo",
 "title": "台中跨年晚會禁止提前佔位 市府安排接駁車、捷運疏導人潮｜20261230 公視午間新聞",
 "channel": "公視新聞網",
-"views": 34402,
+"views": 34910,
 "sec": 142,
 "published": "2026-12-30",
 "cat": "跨年煙火",
@@ -8187,6 +8187,17 @@
 "tw": true
 },
 {
+"id": "g9LkdGkNjkQ",
+"title": "高雄跨年名單對比！2006阿妹、五月天、蔡依林全到，2027換成誰？",
+"channel": "臻愛講白話",
+"views": 19501,
+"sec": 55,
+"published": "2026-12-30",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
+"tw": true
+},
+{
 "id": "m8Dx29ksoCY",
 "title": "第一年只有35秒！台北101跨年煙火 憑什麼被CNN選進全球10大？",
 "channel": "TaiWonder",
@@ -8212,22 +8223,11 @@
 "id": "1RpRP0jtJr0",
 "title": "2027台中最強跨年夜水湳登場 20組卡司嗨唱",
 "channel": "台視新聞 TTV NEWS",
-"views": 16912,
+"views": 17130,
 "sec": 103,
 "published": "2026-12-17",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "g9LkdGkNjkQ",
-"title": "高雄跨年名單對比！2006阿妹、五月天、蔡依林全到，2027換成誰？",
-"channel": "臻愛講白話",
-"views": 16367,
-"sec": 55,
-"published": "2026-12-30",
-"cat": "跨年煙火",
-"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8248,6 +8248,17 @@
 "views": 13606,
 "sec": 31,
 "published": "2026-12-23",
+"cat": "跨年煙火",
+"seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "LSOakwXW8zU",
+"title": "✦✹ SPARK 101✦✹ 2027 台北101 跨年煙火大秀模擬動畫精華版！搶先看！",
+"channel": "台北101官方頻道 TAIPEI 101 Official YouTube Channel",
+"views": 12963,
+"sec": 53,
+"published": "2026-12-10",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -8275,17 +8286,6 @@
 "tw": true
 },
 {
-"id": "LSOakwXW8zU",
-"title": "✦✹ SPARK 101✦✹ 2027 台北101 跨年煙火大秀模擬動畫精華版！搶先看！",
-"channel": "台北101官方頻道 TAIPEI 101 Official YouTube Channel",
-"views": 12333,
-"sec": 53,
-"published": "2026-12-10",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
 "id": "-mlDNy3sSrw",
 "title": "台北最HIGH新年城-2027跨年晚會 藝人卡司",
 "channel": "中視新聞",
@@ -8303,6 +8303,17 @@
 "views": 9769,
 "sec": 134,
 "published": "2026-02-04",
+"cat": "跨年煙火",
+"seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "Oore03ZidA4",
+"title": "【直播精華】2027雄嗨趴高雄跨年登場！FLOW×TRASH跨國合體、亞灣璀璨花火嗨翻港都｜#賺錢鏡來講 #鏡新聞 20261229",
+"channel": "鏡新聞",
+"views": 8982,
+"sec": 155,
+"published": "2026-12-29",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -8330,21 +8341,10 @@
 "tw": true
 },
 {
-"id": "Oore03ZidA4",
-"title": "【直播精華】2027雄嗨趴高雄跨年登場！FLOW×TRASH跨國合體、亞灣璀璨花火嗨翻港都｜#賺錢鏡來講 #鏡新聞 20261229",
-"channel": "鏡新聞",
-"views": 8533,
-"sec": 155,
-"published": "2026-12-29",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
 "id": "PV9B__VcqGc",
 "title": "夢時代跨年現場搶先看！活動場地、舞台與煙火施放位置 27秒煙火試放搶先看 愛．Sharing奇幻布拉格",
 "channel": "凌空視界-台灣美景",
-"views": 7845,
+"views": 8368,
 "sec": 601,
 "published": "2026-12-30",
 "cat": "跨年煙火",
@@ -8443,11 +8443,22 @@
 "id": "g_rWwSp9WJA",
 "title": "高雄跨年煙火測試施放 27秒璀璨花火 民眾卡位搶先看－民視新聞",
 "channel": "民視新聞網 Formosa TV News network",
-"views": 5677,
+"views": 5902,
 "sec": 96,
 "published": "2026-12-29",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "JSwuXF3Su-I",
+"title": "台北101跨年360秒煙火秀 金曲歌后A-Lin獻唱",
+"channel": "台視新聞 TTV NEWS",
+"views": 5274,
+"sec": 134,
+"published": "2026-12-31",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8492,6 +8503,17 @@
 "published": "2026-12-28",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "mHG3T0kXn8s",
+"title": "2027雄嗨趴高雄跨年晚會　大咖藝人開始彩排",
+"channel": "年代新聞CH50",
+"views": 4328,
+"sec": 102,
+"published": "2026-12-30",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8550,6 +8572,17 @@
 "tw": true
 },
 {
+"id": "jcraimQMYro",
+"title": "迎接2027! 台中跨年現場 民眾就地睡覺卡位 台中跨年卡司強! 民眾凌晨搭帳篷搶最佳位置｜三立新聞LIVE",
+"channel": "三立新聞LIVE",
+"views": 3415,
+"sec": 104,
+"published": "2026-12-31",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
+"tw": true
+},
+{
 "id": "za9jQ_1YdDM",
 "title": "「台北最HIGH新年城-2027跨年晚會」交通管制宣導影片",
 "channel": "臺北市政府Taipei City Government",
@@ -8580,6 +8613,17 @@
 "published": "2026-02-04",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "_ThGX8_nV28",
+"title": "2027雄嗨趴高雄跨年晚會　大咖藝人開始彩排",
+"channel": "壹電視NEXT TV",
+"views": 3243,
+"sec": 102,
+"published": "2026-12-30",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8649,25 +8693,14 @@
 "tw": true
 },
 {
-"id": "_ThGX8_nV28",
-"title": "2027雄嗨趴高雄跨年晚會　大咖藝人開始彩排",
-"channel": "壹電視NEXT TV",
-"views": 2799,
-"sec": 102,
-"published": "2026-12-30",
+"id": "CE1qMwEJW9w",
+"title": "2027高雄夢時代跨年煙火試放🎆 搶先看|💜💛 紫金煙火藏BTS＆BIGBANG彩蛋|跨年不想會場人擠人,水面倒影絕佳位置,趕緊收藏起來#高雄跨年 #夢時代 #跨年煙火 #shorts #bts",
+"channel": "Eason&Doris食光旅行",
+"views": 2786,
+"sec": 32,
+"published": "2026-12-29",
 "cat": "跨年煙火",
-"seen": "2026-12-31",
-"tw": true
-},
-{
-"id": "mHG3T0kXn8s",
-"title": "2027雄嗨趴高雄跨年晚會　大咖藝人開始彩排",
-"channel": "年代新聞CH50",
-"views": 2735,
-"sec": 102,
-"published": "2026-12-30",
-"cat": "跨年煙火",
-"seen": "2026-12-31",
+"seen": "2026-12-29",
 "tw": true
 },
 {
@@ -8748,11 +8781,22 @@
 "tw": true
 },
 {
-"id": "CE1qMwEJW9w",
-"title": "2027高雄夢時代跨年煙火試放🎆 搶先看|💜💛 紫金煙火藏BTS＆BIGBANG彩蛋|跨年不想會場人擠人,水面倒影絕佳位置,趕緊收藏起來#高雄跨年 #夢時代 #跨年煙火 #shorts #bts",
-"channel": "Eason&Doris食光旅行",
-"views": 2262,
-"sec": 32,
+"id": "Nm-rjRYU5lU",
+"title": "迎接2027! 台中跨年現場 民眾就地睡覺卡位 台中跨年卡司強! 民眾凌晨搭帳篷搶最佳位置｜三立新聞網 SETN.com",
+"channel": "三立新聞網SETN",
+"views": 2207,
+"sec": 104,
+"published": "2026-12-31",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
+"tw": true
+},
+{
+"id": "qB0InB7nq7I",
+"title": "［高空煙火］2027高雄亞灣跨年花火 \" 試打 \"  #夢時代",
+"channel": "鄉民看熱鬧",
+"views": 2014,
+"sec": 31,
 "published": "2026-12-29",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
@@ -8767,6 +8811,17 @@
 "published": "2026-12-28",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "an3NPGB3o1k",
+"title": "2027首波冷氣團報到！跨年夜「低溫下探11度」北東降雨增 王淑麗曝101煙火最佳觀賞地圖【東森氣象讚】",
+"channel": "東森新聞 EBC LIVE",
+"views": 1944,
+"sec": 844,
+"published": "2026-12-31",
+"cat": "跨年煙火",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8814,14 +8869,14 @@
 "tw": true
 },
 {
-"id": "qB0InB7nq7I",
-"title": "［高空煙火］2027高雄亞灣跨年花火 \" 試打 \"  #夢時代",
-"channel": "鄉民看熱鬧",
-"views": 1692,
-"sec": 31,
-"published": "2026-12-29",
+"id": "NvO7DCXrUME",
+"title": "台中跨年夜20組超強卡司 粉絲前一晚來卡位",
+"channel": "台視新聞 TTV NEWS",
+"views": 1677,
+"sec": 85,
+"published": "2026-12-31",
 "cat": "跨年煙火",
-"seen": "2026-12-29",
+"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -8847,6 +8902,17 @@
 "tw": true
 },
 {
+"id": "FjJjcwQNQuo",
+"title": "📍2027 跨年晚會卡司出來了！台中周湯豪壓軸、台北 A-Lin＋5566，5 個縣市全部免費進場",
+"channel": "顏偉哲 UNCLE草屯南投房仲",
+"views": 1564,
+"sec": 80,
+"published": "2026-12-17",
+"cat": "跨年煙火",
+"seen": "2026-12-29",
+"tw": true
+},
+{
 "id": "j0KIjsYvndQ",
 "title": "2027 跨年去哪玩？台灣 11 場跨年晚會｜卡司、地點、煙火 2 分鐘看懂",
 "channel": "哇哈哈音樂",
@@ -8864,17 +8930,6 @@
 "views": 1549,
 "sec": 955,
 "published": "2026-12-19",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "FjJjcwQNQuo",
-"title": "📍2027 跨年晚會卡司出來了！台中周湯豪壓軸、台北 A-Lin＋5566，5 個縣市全部免費進場",
-"channel": "顏偉哲 UNCLE草屯南投房仲",
-"views": 1533,
-"sec": 80,
-"published": "2026-12-17",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -8971,20 +9026,9 @@
 "id": "GV_5pwhrO5c",
 "title": "20260101台北101跨年煙火秀 | Taipei 101 New Year's Eve Fireworks Show, January 1, 2026",
 "channel": "經典影像工作室~火昌國",
-"views": 1204,
+"views": 1228,
 "sec": 386,
 "published": "2026-02-04",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "SvIgGvh8xg0",
-"title": "高雄跨年晚會 ✦ 2027雄嗨趴(客語篇)",
-"channel": "高雄市政府 Kaohsiung City Government",
-"views": 1146,
-"sec": 30,
-"published": "2026-12-20",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -8993,9 +9037,20 @@
 "id": "tHctGd6f1fE",
 "title": "2027台中跨年｜水湳中央公園舞台搭建現場（12/26實拍）",
 "channel": "city man moving",
-"views": 1142,
+"views": 1228,
 "sec": 36,
 "published": "2026-12-29",
+"cat": "跨年煙火",
+"seen": "2026-12-29",
+"tw": true
+},
+{
+"id": "SvIgGvh8xg0",
+"title": "高雄跨年晚會 ✦ 2027雄嗨趴(客語篇)",
+"channel": "高雄市政府 Kaohsiung City Government",
+"views": 1151,
+"sec": 30,
+"published": "2026-12-19",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
 "tw": true
@@ -9089,14 +9144,25 @@
 "tw": true
 },
 {
-"id": "jcraimQMYro",
-"title": "迎接2027! 台中跨年現場 民眾就地睡覺卡位 台中跨年卡司強! 民眾凌晨搭帳篷搶最佳位置｜三立新聞LIVE",
-"channel": "三立新聞LIVE",
-"views": 923,
-"sec": 104,
+"id": "DGf6bJBDnp4",
+"title": "今晚7點！2027桃園跨年晚會 SMART ON啟航未來",
+"channel": "中視新聞",
+"views": 926,
+"sec": 11,
 "published": "2026-12-31",
 "cat": "跨年煙火",
 "seen": "2026-12-31",
+"tw": true
+},
+{
+"id": "yw1oEI1xTys",
+"title": "2027【閃耀新北 1314跨河煙火】模擬影片",
+"channel": "中視新聞",
+"views": 909,
+"sec": 196,
+"published": "2026-12-10",
+"cat": "跨年煙火",
+"seen": "2026-12-29",
 "tw": true
 },
 {
@@ -9144,17 +9210,6 @@
 "tw": true
 },
 {
-"id": "yw1oEI1xTys",
-"title": "2027【閃耀新北 1314跨河煙火】模擬影片",
-"channel": "中視新聞",
-"views": 818,
-"sec": 196,
-"published": "2026-12-16",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
 "id": "iCygwZR5ZHU",
 "title": "2027跨年不想人擠人？坐在車內看101煙火！10個停車場視野、費用大比較",
 "channel": "走走ZOU ZOU",
@@ -9185,61 +9240,6 @@
 "published": "2026-12-10",
 "cat": "跨年煙火",
 "seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "N3UAKwGuWo8",
-"title": "101跨年光雕搶先看！賈永婕遭抵制喊：滑掉我沒關係但別錯過煙火｜三立新聞LIVE",
-"channel": "三立新聞LIVE",
-"views": 797,
-"sec": 88,
-"published": "2026-12-29",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "9cp9PUyZl_s",
-"title": "迎接2027! 台北101煙火大秀模擬影片曝｜TVBS新聞",
-"channel": "TVBS 優選頻道- T觀點",
-"views": 740,
-"sec": 93,
-"published": "2026-12-10",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "Xo_EAg8vyLI",
-"title": "2027義大煙火、無人機表演搶先看！全台最長999秒跨年煙火加碼7分鐘無人機秀 點亮高雄夜空 周邊道路將實施3階段交通管制｜三立財經iNEWS",
-"channel": "三立財經iNEWS",
-"views": 700,
-"sec": 560,
-"published": "2026-12-28",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "kBVc-GsK15o",
-"title": "2027 高雄跨年煙火模擬 | Mô phỏng pháo hoa Cao Hùng (夢時代 & 義大 | Dream Mall & Nghĩa Đại)",
-"channel": "Minh in Taiwan",
-"views": 654,
-"sec": 133,
-"published": "2026-12-28",
-"cat": "跨年煙火",
-"seen": "2026-12-29",
-"tw": true
-},
-{
-"id": "VRyPXHVM_rg",
-"title": "高雄跨年煙火測試施放 27秒璀璨花火 民眾卡位搶先看－民視台語新聞",
-"channel": "民視新聞網 Formosa TV News network",
-"views": 651,
-"sec": 94,
-"published": "2026-12-29",
-"cat": "跨年煙火",
-"seen": "2026-12-31",
 "tw": true
 },
 {
@@ -9279,7 +9279,7 @@
 "id": "skPWAyZpks0",
 "title": "盧廣仲 2026新北歡樂耶誕城 (太陽與地球/幾分之幾/魚仔/手機錢包鑰匙菸/我愛你/藍寶)",
 "channel": "披星戴月的哈瓜",
-"views": 198910,
+"views": 198962,
 "sec": 1716,
 "published": "2026-12-17",
 "cat": "景點燈飾",
@@ -9334,7 +9334,7 @@
 "id": "8UlLs4htYag",
 "title": "新北耶誕城開城首日POV帶您全區開箱🎄✨｜4K HDR｜2026 Christmasland in New Taipei City｜Taiwan Walking Tour",
 "channel": "Taiwan Walker",
-"views": 86815,
+"views": 86823,
 "sec": 5231,
 "published": "2026-12-01",
 "cat": "景點燈飾",
@@ -9345,7 +9345,7 @@
 "id": "8egx8RaO3AE",
 "title": "凱基金控耶誕點燈登場 24米科技聖誕樹點亮台北",
 "channel": "TVBS NEWS",
-"views": 77304,
+"views": 77307,
 "sec": 119,
 "published": "2026-12-01",
 "cat": "景點燈飾",
@@ -9378,9 +9378,9 @@
 "id": "MH41IT0I3Mo",
 "title": "[FULL LIVE][CC]GENBLUE幻藍小熊 演出完整版｜2026新北歡樂耶誕城萌幻巨星耶誕演唱會｜@20261212 新北市民廣場",
 "channel": "GB GRAVITY🐻💙",
-"views": 54059,
+"views": 54602,
 "sec": 1211,
-"published": "2026-12-16",
+"published": "2026-12-17",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
 "tw": true
@@ -9400,9 +9400,9 @@
 "id": "wSzgcfj_3jo",
 "title": "2026.12 新北歡樂耶誕城 - 玖壹壹",
 "channel": "EZTV",
-"views": 41110,
+"views": 42378,
 "sec": 1704,
-"published": "2026-12-16",
+"published": "2026-12-17",
 "cat": "景點燈飾",
 "seen": "2026-12-15",
 "tw": true
@@ -9433,7 +9433,7 @@
 "id": "5pEOp90ebJY",
 "title": "2026新北歡樂耶誕城萌幻巨星耶誕演唱會 Day1 幻藍小熊、李東軒、FEniX & X-TONE、魏嘉瑩、黃偉晉、ARKiS、婁峻碩SHOU、曾沛慈、盧廣仲 演出片段（2026/12/12）",
 "channel": "超級聽團仔",
-"views": 33328,
+"views": 33353,
 "sec": 14487,
 "published": "2026-12-17",
 "cat": "景點燈飾",
@@ -9444,7 +9444,7 @@
 "id": "V6Yz4YIFiNo",
 "title": "12/24 新北歡樂耶誕城 #板橋 #新北市政府市民廣場 #live",
 "channel": "雙子星大吉",
-"views": 31673,
+"views": 32130,
 "sec": 12112,
 "published": "2026-12-25",
 "cat": "景點燈飾",
@@ -9455,7 +9455,7 @@
 "id": "DcqdOwrfzIs",
 "title": "🎄【LIVE直擊】2026新北耶誕城🎄現場超夢幻光雕秀＆絕美燈海！跟著鏡頭免人擠人直擊浪漫耶誕夜 Kanahei's small animals Christmasland in Taipei",
 "channel": "旅行貓頭鷹 Traveler Owl Walker",
-"views": 29165,
+"views": 29174,
 "sec": 12436,
 "published": "2026-12-26",
 "cat": "景點燈飾",
@@ -9499,7 +9499,7 @@
 "id": "A_6srtXP8qI",
 "title": "2026新北歡樂耶誕城 萌幻巨星耶誕演唱會｜Day 2 小男孩樂團、李傑明、陳華、周予天、陳忻玥、陳勢安、Ozone、品冠、玖壹壹",
 "channel": "脆脆 cris",
-"views": 22856,
+"views": 22886,
 "sec": 14539,
 "published": "2026-12-17",
 "cat": "景點燈飾",
@@ -9738,6 +9738,17 @@
 "tw": true
 },
 {
+"id": "aoYT5g6Im5A",
+"title": "2026新北耶誕城演唱會 玖壹壹 Nine One One Christmasland in New Taipei City | 亙Channel 4K",
+"channel": "陳信亘",
+"views": 10114,
+"sec": 1777,
+"published": "2026-12-17",
+"cat": "景點燈飾",
+"seen": "2026-12-22",
+"tw": true
+},
+{
 "id": "wQ251fdRLbw",
 "title": "最新》新北歡樂耶誕城「玖壹壹」將開唱 粉絲早卡位@newsebc",
 "channel": "東森新聞 CH51",
@@ -9746,17 +9757,6 @@
 "published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
-"tw": true
-},
-{
-"id": "aoYT5g6Im5A",
-"title": "2026新北耶誕城演唱會 玖壹壹 Nine One One Christmasland in New Taipei City | 亙Channel 4K",
-"channel": "陳信亘",
-"views": 9855,
-"sec": 1777,
-"published": "2026-12-16",
-"cat": "景點燈飾",
-"seen": "2026-12-22",
 "tw": true
 },
 {
@@ -9818,7 +9818,7 @@
 "id": "EmlUzwvS884",
 "title": "TAIPEI, TAIWAN 🇹🇼 Christmas Walking Tour 2026 🎄 Taipei 101 & Xinyi District [4K]",
 "channel": "DesiLensWala",
-"views": 8306,
+"views": 8391,
 "sec": 988,
 "published": "2026-12-25",
 "cat": "景點燈飾",
@@ -9829,7 +9829,7 @@
 "id": "GdEYNjW_WB8",
 "title": "2026/12/13 新北歡樂耶誕城-陳華【我的貓會後空翻、哪有下次、陪你到這、想和你看五月的晚霞：夏日續章】",
 "channel": "猛哲",
-"views": 8013,
+"views": 8072,
 "sec": 1310,
 "published": "2026-12-17",
 "cat": "景點燈飾",
@@ -9862,9 +9862,9 @@
 "id": "HWRsfpiIGio",
 "title": "【🎄2026新北歡樂耶誕城】#萌幻巨星耶誕演唱會卡司重磅公佈啦🎤💫",
 "channel": "新北旅客 New Taipei Tour",
-"views": 7525,
+"views": 7542,
 "sec": 21,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "景點燈飾",
 "seen": "2026-12-08",
 "tw": true
@@ -9914,6 +9914,17 @@
 "tw": true
 },
 {
+"id": "0LtYvtO8-L4",
+"title": "台北冷門聖誕景點懶人包｜坐捷運就能到｜免費滑冰場｜博物館｜購物中心｜想避開人潮就來這裡",
+"channel": "Allen單艾倫",
+"views": 6213,
+"sec": 569,
+"published": "2026-12-18",
+"cat": "景點燈飾",
+"seen": "2026-12-22",
+"tw": true
+},
+{
 "id": "nTAUD_aDwlI",
 "title": "【新北耶誕城】盧廣仲壓軸登場！全場大合唱《我愛你》嗨翻現場 網喊：這才是實力派！｜三立娛樂星聞",
 "channel": "娛樂星聞",
@@ -9947,21 +9958,21 @@
 "tw": true
 },
 {
-"id": "0LtYvtO8-L4",
-"title": "台北車站也有聖誕冷門景點？｜坐捷運就能到｜免費滑冰場｜博物館｜購物中心",
-"channel": "Allen單艾倫",
-"views": 5504,
-"sec": 569,
-"published": "2026-12-18",
+"id": "NMvLQ7ptPZQ",
+"title": "2026新竹FUN聖誕🎄🎅  新竹火車站、東門城與護城河聖誕燈飾 Hsinchu Christmas Lights at the Train Station, East Gate & Moat",
+"channel": "Hsu Family 波蘭台灣家庭生活",
+"views": 5563,
+"sec": 402,
+"published": "2026-12-19",
 "cat": "景點燈飾",
-"seen": "2026-12-22",
+"seen": "2026-12-30",
 "tw": true
 },
 {
 "id": "1OsTztnAR0g",
-"title": "我不是迷路🥺我是麋鹿蒂🦌！跟我跑遍台灣過聖誕節🎄❤️ #台灣",
+"title": "2026台灣聖誕節去哪玩？🎄台中✨高雄❤️新北耶誕城💖台南點燈之旅🤩 #台灣",
 "channel": "美國出生的台灣女兒 Melody",
-"views": 5493,
+"views": 5512,
 "sec": 1233,
 "published": "2026-12-24",
 "cat": "景點燈飾",
@@ -9977,17 +9988,6 @@
 "published": "2026-12-14",
 "cat": "景點燈飾",
 "seen": "2026-12-14",
-"tw": true
-},
-{
-"id": "NMvLQ7ptPZQ",
-"title": "2026新竹FUN聖誕🎄🎅  新竹火車站、東門城與護城河聖誕燈飾 Hsinchu Christmas Lights at the Train Station, East Gate & Moat",
-"channel": "Hsu Family 波蘭台灣家庭生活",
-"views": 5403,
-"sec": 402,
-"published": "2026-12-18",
-"cat": "景點燈飾",
-"seen": "2026-12-30",
 "tw": true
 },
 {
@@ -10024,6 +10024,17 @@
 "tw": true
 },
 {
+"id": "0JGya4wbByk",
+"title": "2026新北歡樂耶誕城萌幻巨星耶誕演唱會 Day2 小男孩樂團、李傑明、陳華、周予天、陳忻玥、陳勢安、Ozone、品冠 演出片段（2026/12/13）",
+"channel": "超級聽團仔",
+"views": 4878,
+"sec": 12052,
+"published": "2026-12-17",
+"cat": "景點燈飾",
+"seen": "2026-12-15",
+"tw": true
+},
+{
 "id": "dDoC0Gj3Te0",
 "title": "2026.12 新北歡樂耶誕城 - GENBLUE 幻藍小熊",
 "channel": "EZTV",
@@ -10032,17 +10043,6 @@
 "published": "2026-12-14",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
-"tw": true
-},
-{
-"id": "0JGya4wbByk",
-"title": "2026新北歡樂耶誕城萌幻巨星耶誕演唱會 Day2 小男孩樂團、李傑明、陳華、周予天、陳忻玥、陳勢安、Ozone、品冠 演出片段（2026/12/13）",
-"channel": "超級聽團仔",
-"views": 4876,
-"sec": 12052,
-"published": "2026-12-17",
-"cat": "景點燈飾",
-"seen": "2026-12-15",
 "tw": true
 },
 {
@@ -10071,7 +10071,7 @@
 "id": "xvG88LsXfFw",
 "title": "2026台中草悟道聖誕村攻略！直擊40萬顆燈海「銀白光之島」：沒逛完這6站創作者主題、8米主樹聲光秀真的白來了！",
 "channel": "台灣漫遊記xiao wan travel",
-"views": 4544,
+"views": 4545,
 "sec": 1541,
 "published": "2026-12-01",
 "cat": "景點燈飾",
@@ -10192,9 +10192,9 @@
 "id": "TroEkfvxVdA",
 "title": "2026新北歡樂耶誕城 萌幻巨星耶誕演唱會｜Day 1 GENBLUE幻藍小熊、李東軒、文慧如、FEniX、X-TONE、魏嘉瑩、黃偉晉、ARKis、婁峻碩SHOU、曾沛慈、盧廣仲",
 "channel": "脆脆 cris",
-"views": 3420,
+"views": 3438,
 "sec": 13700,
-"published": "2026-12-16",
+"published": "2026-12-17",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
 "tw": true
@@ -10233,6 +10233,17 @@
 "tw": true
 },
 {
+"id": "O73dj8fXaW8",
+"title": "🎄2026屏東聖誕節全攻略！屏東公園12組燈飾實拍＋❄️整點夢幻泡泡秀・免費拍貼機一次看",
+"channel": "peter&文文 生活智慧玩",
+"views": 2915,
+"sec": 914,
+"published": "2026-12-17",
+"cat": "景點燈飾",
+"seen": "2026-12-20",
+"tw": true
+},
+{
 "id": "tbZH9y6Savc",
 "title": "2026.12 新北歡樂耶誕城 - ARKis",
 "channel": "EZTV",
@@ -10241,17 +10252,6 @@
 "published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-13",
-"tw": true
-},
-{
-"id": "O73dj8fXaW8",
-"title": "🎄2026屏東聖誕節全攻略！屏東公園12組燈飾實拍＋❄️整點夢幻泡泡秀・免費拍貼機一次看",
-"channel": "peter&文文 生活智慧玩",
-"views": 2863,
-"sec": 914,
-"published": "2026-12-16",
-"cat": "景點燈飾",
-"seen": "2026-12-20",
 "tw": true
 },
 {
@@ -10368,7 +10368,7 @@
 "id": "lgT6WfPNOSs",
 "title": "2026屏東聖誕節｜免費看漫天飄雪！假日限定泡泡秀、夢幻燈海、一次看【芊芊一家】",
 "channel": "芊芊一家",
-"views": 1935,
+"views": 1943,
 "sec": 485,
 "published": "2026-12-10",
 "cat": "景點燈飾",
@@ -10387,6 +10387,17 @@
 "tw": true
 },
 {
+"id": "LLqEVOyb6qE",
+"title": "【2026台北聖誕節】信義區3大必看燈飾一次拍完！新光三越飄雪秀、台北101史努比、統一時代布拉格樹 4K",
+"channel": "peter&文文 生活智慧玩",
+"views": 1864,
+"sec": 652,
+"published": "2026-12-19",
+"cat": "景點燈飾",
+"seen": "2026-12-20",
+"tw": true
+},
+{
 "id": "AIeA6RP3fp0",
 "title": "2026新北歡樂耶誕城 耶誕演唱會-ARKis 留檔",
 "channel": "Colly",
@@ -10395,17 +10406,6 @@
 "published": "2026-12-13",
 "cat": "景點燈飾",
 "seen": "2026-12-16",
-"tw": true
-},
-{
-"id": "LLqEVOyb6qE",
-"title": "【2026台北聖誕節】信義區3大必看燈飾一次拍完！新光三越飄雪秀、台北101史努比、統一時代布拉格樹 4K",
-"channel": "peter&文文 生活智慧玩",
-"views": 1847,
-"sec": 652,
-"published": "2026-12-19",
-"cat": "景點燈飾",
-"seen": "2026-12-20",
 "tw": true
 },
 {
@@ -10434,9 +10434,9 @@
 "id": "6Y_i9x2AlCc",
 "title": "2026屏東聖誕節 12組璀璨燈飾打造南國耶誕村",
 "channel": "屏東新聞PT News",
-"views": 1656,
+"views": 1662,
 "sec": 191,
-"published": "2026-11-30",
+"published": "2026-12-01",
 "cat": "景點燈飾",
 "seen": "2026-12-22",
 "tw": true
@@ -10565,6 +10565,286 @@
 ],
 "events": [
 {
+"title": "台南跨年2027／頌樂、玖壹壹今晚開唱！卡司順序、直播、交通一覽 | 生活消費 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aVVhyUjRVbWIxQlFLd1p0ODFWS1FzQU1QMV91UkptbmZ4X2RoQTZ6a0hCeVZ2YTRaQldBOUlnbGhKcW8xZFVLbG92Y0w?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:30+08:00",
+"city": "台南"
+},
+{
+"title": "高雄跨年2027／夢時代、義大煙火！卡司出場順序、直播、交管整理 | 美食旅遊 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ybzc2N2FDNGV2YkpRYng5bkIwcEV6ODk0ODZ4dUU1d0RILVRyUUlWZjRScHZHNG4wb2Rpc3FxYUplWDNsT3FqZnRQdGk?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:30+08:00",
+"city": "高雄"
+},
+{
+"title": "彰化跨年2027／兩場演唱會直播！彰化市＋田中卡司、節目表、交管",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02NFdLY1NKeUpzYy1ZRzdhTjJvYzRCVVpsdjVKSWdwWFRCaXhPU2hVcjJyakp1TzQ3UV9USWZhNHVreERRc1RWWGNPb2Q?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:27+08:00",
+"city": "彰化"
+},
+{
+"title": "台中跨年2027／麗寶樂園煙火300秒！演唱會直播、卡司順序、交通 | 生活消費 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjZFIyRWVYaEdrcHBaX3hOMEdKZzJVNE5LWkVhbUktT2dGb3ZYRkJ3eURUSGU2WVFfaG0xQTRWYUZWcFpTQTN5bHQ0OGk?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:26+08:00",
+"city": "台中"
+},
+{
+"title": "全台2027跨年直播一次看！北中南YouTube連結、電視頻道、晚會時間、 演唱會卡司整理",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwTDNLZU5lLTl0Mkg3cERSQkxZYlRPLXM4Y0JKbUhCcmk2WVRtM1hmSldHaFlfRUlGdTB2LTNObi1lektJRTBfRHFNdFJsYmFO?oc=5",
+"source": "風傳媒",
+"kind": "跨年",
+"time": "2026-12-31T17:20+08:00",
+"city": ""
+},
+{
+"title": "台北跨年2027／101煙火360秒！卡司順序、直播、交通管制一次看 | 生活消費 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53Y2RyRFpUUkJ0MDJndXk2cHlVbURHWWdvRER5Z2tudElLNjduOW1rOHdRSWktSE9Sa0p3ZDJ0TS1YQV9zcFFYWVMxeVY?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:20+08:00",
+"city": "台北"
+},
+{
+"title": "永靖鄉116年元旦升旗典禮暨路跑 迎接新年",
+"link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNaFBWcDZEcGY3SmF1aUdRSlBNVEloc1gxM3lMb3FUZk5nQmtuNVZLOGc0MkZDellMSGdWVThucE51cVdMTWt4T1pzLVpCOTJQRnliUjFjc25oQU5zRnV4WU9HRldWQ1owX21ZZnRMUEh1V3JwcHZNUTRxZTUtdnhuT1hhNFJkSnl0QlVIQVJhU3BvRjAxQnRVQVlYeFpOYm4zcWswRGM5bUQ4YzBDVjRMN1F4R19nTUJXRmhfRVhEREdZS29DQ0ZPUUdOQ2hKd1VjOHAwRFlTdERlLVdCN1U5SFlVb0kyM1dRdHRuVl8tT3d4cGRLUFo2S014TzltWUZGVUJZMXEzeHc0VWNxenMwb3o3dU5ZQ0twbkhOclY4SkxGZDdS?oc=5",
+"source": "Yahoo新聞",
+"kind": "跨年",
+"time": "2026-12-31T17:05+08:00",
+"city": ""
+},
+{
+"title": "2027新北跨年／淡水煙火20:27施放！免費直播、卡司、交管一次看 | 生活消費 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1Ea2VSVk91UGtvdWxCU0FOSnYwcS0zMU15YlpzYjlwdGlkVmJPOEVsN2lQYnBIQXZZaWFqNERBU2VQVUJuVUcyMWg1dk8?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T16:51+08:00",
+"city": "新北"
+},
+{
+"title": "「彰化加速幸福領航」元旦升旗 百項摸彩好禮等你拿",
+"link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObGFPbS1tV19ici1FVFdLYUc4ei1xSzZUS3ZVcWxXOE4wUy12bUdyMWZPQU5UZWM2VF9YQ19DR29kWGpuQTl1X1VKTHI1TVNBdFo0X2dENDJRR2JRQUJPbDJIMWxGcjNlWFFuU1BFSVVmdG54c09HZWs4QzZuZ09SZUZCc0lMRUNFRGN4T1A5SjFPa3VyemlmQVRGeTBnMk5uUWxMaWdMYVBTNksxMWlUYWdVcUZ5bHZvVFJ1X011YW1Dd2FFUHVEWEJQanhDcl9Gd1VTOUVjRU5XYkltVGJkb0JiOExWVGNlUjA1dU5UM081b19xUVNsLUhOd3lCcXc0QlNMLUMyRVVoQjNPbHN3MWRMX3RQd0NWd0pRUGtsaTl3bFdOSWpfNE9PQ2RDWlRYaTFxZkxGS0lvWE1uR1dEVFpqYl8ySXZGY1kxRjl0alJnZw?oc=5",
+"source": "Yahoo新聞",
+"kind": "跨年",
+"time": "2026-12-31T16:43+08:00",
+"city": "彰化"
+},
+{
+"title": "屏東市元旦升旗暨健走送浴巾組 限量12000份",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoeHVoUV9uTFJfTk90azd5RWp1eGJpNVhQRGVOWUE3Nmw4TTFNRkdfVlJOdmN1OElWa1ZYNnhCaFJJMlQzTG9OZUtqdXNndG1uODA0Tkc2ZFZoUXFNdk9LMFpFUWfSAWpBVV95cUxPd1hfQnFjMkVOVFFWZTRlTExwNC16NVFvNm5fTFBacGRyNmZyZ2tVNnlBazJZT1M2WHVRaUNoSDYta3ViVmplMGJ3eDlGNFNhZnRhRkRfTk5nM0hVaDV5ckVfeHBTZHkzaVd3?oc=5",
+"source": "自由時報",
+"kind": "跨年",
+"time": "2026-12-31T16:41+08:00",
+"city": "屏東"
+},
+{
+"title": "全台2027跨年直播一次看！直播平台有哪些？北中南東20場、44 個直播頁整理",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ReUIyVjJpWFdiclg1VW40VkFtRERseE1jNDhnTkZnbko4akZycW4tZ3ZoSkxWODR2WXZkSEtjUFBnXzhYTm9tWGRqVHdGMjFT?oc=5",
+"source": "風傳媒",
+"kind": "跨年",
+"time": "2026-12-31T16:31+08:00",
+"city": ""
+},
+{
+"title": "跨年2027／兒童新樂園今晚7點最早放煙火！一晚2場、看完續攤101 | 生活消費 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5peHdoaE5oTllZTHFnRG5CdUM0bnl4QVB2NlRqa3BES0ZTZ19sTEZ1V2Y1cnVBY0V3bVdfRDZWdXRzS3JCZkZISy0zVnQ?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T16:29+08:00",
+"city": ""
+},
+{
+"title": "台北迪化街、臺南年貨大街推「袋袋箱傳」！每日規劃提供5000個與2000個二手袋邀企業1月18日前上網登錄募袋",
+"link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQdXlySTR2azJhVGRBdjNfVUFfVGR2RGZoUmd0TUtvNW1oSFR5aHgyU3hUbkNXX1NpbVJDRGhrTUhkZWpGdTRVNTFERll4bUxjODJaM1ZWTW1neGRFLUlzdFNsU2o5eGJoaDRfd2JVX05kYW91b3pjWDlkZ1VCamJ1UkR5NHljaDVuN2c5dmV5RmJmQ1F2MWpOeWlSWlhHNHBOZ0VHdnh1LThxemx0NXJTZmp3S3o0SzQ3bEtFbEhjM3JYX0pxUWsta185anFQY0Ntbm8zLWNIQlNVdU9QNjdBaWkzMGhrMmp2MFJ3VU04ZVJYVnotaGFidHpnVHc1UDVzcFp0bWQtRU45RzVmelBxZEZyVWxrNWV6cmFVOHZjNlNyZENDSDd6R3c0dTN4NmM1NGNqdnZ0T2hNb3VHd296dko5dzRSdFJzRlJWS211di1oQmNXR2hvc3BiNWRIazZxa093dg?oc=5",
+"source": "LIFE 生活網",
+"kind": "春節",
+"time": "2026-12-31T16:27+08:00",
+"city": "台北"
+},
+{
+"title": "台東跨年2027卡司有誰？「花蓮、台東、外島」跨年地點、節目表：圭賢、溫流都來了",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQk9vYkJMTGliQS1qdkd2RmR2cll4ZjBMVXdNWXI3S0xvRS1TMDFGLUtRcF9YYVd4TEY1OUs3SHdicWxoOXRJM2E0LThGeXo5OGJ2VlpXa3lFb1l6ZTJzTUxZZGdMZGFSb1QyNXEtbFc4aXI5MEhQY1VzSC1faFpHY3NVYlJtcUV5dTBqaFlfTktTNFlGS3dSMUk1TnMyNllpQmpWWExxYXlkTGhUWms1eXdfZFNHTlZVTTlv?oc=5",
+"source": "Harper's BAZAAR",
+"kind": "跨年",
+"time": "2026-12-31T16:10+08:00",
+"city": "台東"
+},
+{
+"title": "中壢區元旦升旗華勛公園登場 警公布周邊停車攻略、加強交通疏導維安",
+"link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNVTJCQTVjLVpCM1BjeFFnaEdSQ20yTFItWWZJQlE5WFFRMnBXdWlKcmFUc0F1NFpIQnlqekVIOVpSZWFjMVhWYTBFeU1pcFA4VWxLNzVJTU1ieVR6dWNWWnNWYnRxNGU5RjhMQVFvdjl5cXZ4VkYwazNUSEJ4TnI4NDRHZFQtNENSX0N0RTdHYV8xTVNwWHBOU0s3RjZsdkt6dzdXRGE2dzV3T0dlNkZINWVlcUI3WktzR1BrSWdNMVhOSXotRFZnaVAxNUIxcjkzWDZEQ2RHZ3JIeUk3c0JNZFc2R3gzMzUxdEJLWVh1Qm5TbG1FU3ZBVDZJb3ZPc2dUZkRpY1FTbHlaX0FiTFpNMmQ4MnBmck83Sk9TX1RiaE12amRwRnFGQno4SDBHcDR0YVZWckpIMmQtcU9YVzBGQlFMVjhybGVHWTdsalJfMTU1dm5iZXhWM1dnWGpCcFFSQVoxNnllbmFCRTFiTmVIOU5ZOWZKZnhoOUExNTdNMThOTng1SS1POHNjNld6LVNsUGljZGp6OEpQR3R3MGFKZ0NDYk95WTY0VzNYU1FyeU9lbGxMTkJ2MXZ5akM5QWt5bEhlTVRB?oc=5",
+"source": "台灣好新聞",
+"kind": "跨年",
+"time": "2026-12-31T16:04+08:00",
+"city": ""
+},
+{
+"title": "「袋袋箱傳」前進迪化街、臺南年貨大街 邀企業募好袋",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9adVQzdERRVlp4cVI4TFp0R3ZKa3ZTei1FRE5QanE3SkhYRGtjUTFReldsQmgxdEM1QW53dVNHMkpMWXNDMU1yYWJDd2duV2M2MThIeHVXMHRsRE8takloVmVBX1g?oc=5",
+"source": "環境部新聞專區",
+"kind": "春節",
+"time": "2026-12-31T15:56+08:00",
+"city": "台南"
+},
+{
+"title": "2027台中跨年全攻略！台中4大跨年晚會全攻略 卡司時間、免費接駁、煙火秒數一次看",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03Vkk1RFIwNG5LOEhvUHBwSnhsam5WNlY5RFAzSFh2Uk5sa044emFLRWdHOHBKeXJ6eHBxQlNveFl3Y2JtN191Ykg3T0hKSDk2UmNxRTB3RXJEalp20gFiQVVfeXFMTmRfRW4zUEF0eWtZSmVEMzA2Q0VfSVFWTnhCRHZIVUluMUlNUzEzM0ZUekFlQlFDY1pmd0E3ZmxJVXF1ekl0MXJ0UHVTVTZNSGp2Mnh2MkZ0cDdJbGJxVzBTTmc?oc=5",
+"source": "自由娛樂",
+"kind": "跨年",
+"time": "2026-12-31T15:48+08:00",
+"city": "台中"
+},
+{
+"title": "南部跨年活動有什麼？「台南、高雄」跨年2027懶人包：卡司、煙火、演出順序一次看",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdG05WlI5QVpkNklnc3lhb21nRVBadFl3RkI0cE9PRXk1X0s0Vk9sZHdsT3FONnNDTVp6WkYwRVRVcVVlalk5czI5NVlvWE9LaWFZNnlHaGpNaUVSWk1ZS3hWakNDZkdsd0F4Y3ZLck1kdlZwTnB6Q3BBd3NIbC1qa3BldEZlaWhQQlptLTI2dkh4Q0wyX1U2QzhVN0Z3SGZGcGJmbGd4T244eXhKaUZvRnJBRzZINW5heUdxTA?oc=5",
+"source": "Harper's BAZAAR",
+"kind": "跨年",
+"time": "2026-12-31T15:46+08:00",
+"city": "台南"
+},
+{
+"title": "台中跨年活動有什麼？跨年2027中部懶人包：卡司順序、直播平台、麗寶煙火一次看",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNelAzTnJucUswMkRRU1NvRVp2SXlFaTVTVFZxWDhKS0FRN3R5Q25pNDJBeUlrcDlBQWwtb0c0aGkzc05QVHBscTEyMVFhNmlxZkF5TWhpQ05WTkYzYzlJRmRmQmxmcHVDMk9lQ3QwRkk2WW9KWWJYek1Oa21mZEk4VkZJcEQ2Z0dCNmR5Qy1sazlmVk9IazZBNXJzN3lTLUZVOHljdW1zRQ?oc=5",
+"source": "Harper's BAZAAR",
+"kind": "跨年",
+"time": "2026-12-31T15:26+08:00",
+"city": "台中"
+},
+{
+"title": "2027跨年宅家轉台攻略！卡司陣容、演出順序、直播平台一次看",
+"link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPVHlxN0pEMEtvb21ITnZ0X0Z0ZEdiVER5U3RQMkZXQTF0TnpMMkNySTF6bndiLVRHTGZFS0RJdDhla2VkYjFiYktzbWpVd3k3MzVsdUZ0UjJ2WDQtYTNYSXRia2FzbFBONmtNZDI0ZVBJQXdoa3puZFJJS1FsYUVKaVYyRHVGU3JObEsxR3VsZVNieTdxZ2NQeDd3V3BRQW1Pbk5KRGZjM2NZOUVuMmxWX1I0MVd6RFpZYmtMNjdobnFBemptcXhxWEY1cUszSmdGTVVUemhQeXZLQzl5TTFLSTlMazdFc0lWMVpqY05CU0o4dU54bWJvbGxzZ3hrSGFCQ2NZeFNNWEZNdHlGVE82dEdXUkNGeXdoRnlJNWZhcC11MXItMVdRSkZjSEotTEd6UVdDWmVIQ1dzdHhJMW0wT0Q1ZzVYbmUtR05wWlhEYnJ0b29UekVZaENaOTF6MFQ4STZRaG1Eb2YxN1RFZHhHeWJWUnpGOEs5S0pvT3ZRZEZGbnAxcXVJTHd2bXF4M0ZP?oc=5",
+"source": "Yahoo新聞",
+"kind": "跨年",
+"time": "2026-12-31T15:23+08:00",
+"city": ""
+},
+{
+"title": "10地跨年煙火最佳觀賞位一次看　台北101恐飄雨",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CRzhvbjRQRTBaMDd3SkpsNUFoSXFuWnFQcjFQZVBKakVueFoybFM1bU52SDRIemtybUV5YVJGM3ZYV1FubVhVT2pEYUh6NDhIZE5OTFluV0RscWtSS1HSAUtBVV95cUxQM0RWMjMxb1ZsZ2tTUjg4RE5Ea2ZacC1vbkVRVW1xb1YtcHNMVjJNeWpINmFqTTlPNHRUWUNocjMwbWsxQmFWQVFJM3M?oc=5",
+"source": "ETtoday新聞雲",
+"kind": "跨年",
+"time": "2026-12-31T15:21+08:00",
+"city": "台北"
+},
+{
+"title": "2027新北跨年》淡水煙火今晚8:27登場！直播、卡司、交通管制－活動旅遊全攻略｜商周",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02RjB0dnRCc3BYTTZRc0hwakVvMU1RSTZKZFlqd3c2QWZKd0hlYkloWHNJTnhJV0NuTjd5N2VqMjI5Vm50V1JXYmRoVjR4S181RlVsOF9ZODc1czk0SHI3ZllB?oc=5",
+"source": "商業周刊",
+"kind": "跨年",
+"time": "2026-12-31T15:15+08:00",
+"city": "新北"
+},
+{
+"title": "2027台北跨年晚會禁帶12類物品！啵啵球、行李箱不能帶，安檢進場一次看",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyVlBOLVVub01la2tqdHo2cDE1Y0xtUC1yWkwyNk5FZkhZb3Q3NG9PMDlYZ25tZ3pBUzVJajAyTzViRFpidWE0aC1XTTBVQQ?oc=5",
+"source": "TVBS新聞",
+"kind": "跨年",
+"time": "2026-12-31T15:03+08:00",
+"city": "台北"
+},
+{
+"title": "116年新北市元旦升旗活動",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uUUhqYjROLTBFbTREaEhMMmZabElPSVo1LVJURDVtWWdNTzJZSlVGUFM4azFFT1dzSWVzTS1MdXl3eXo2dU9nMGxHNjVMQ2tyRWR3NXp5R0tmbWU5cXNadA?oc=5",
+"source": "新北市觀光旅遊網",
+"kind": "跨年",
+"time": "2026-12-31T15:02+08:00",
+"city": "新北"
+},
+{
+"title": "台北跨年2027卡司有誰？直播線上看、演出順序懶人包：﻿A-Lin、盧廣仲精彩演出別錯過",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEZINEs1MkJwdXgwcDBnZlU2dWMxeC1QaHk5LW5QaVlXUVVxSlZ4LVVCXzdzQ2dpeUF4OXVhTGF5RkNFdHBseGhjaElabWZyRVFWdGlJRlJtNkYtYUdhOUctTkNWT0J0c2xkTXg3ckdUVGVaRHdaclZVMGJOenM2N0VqWVYyRzZWNmt1MXdCZVhKSi1CdzdqWGpfYm8tQ1ZkclJLLQ?oc=5",
+"source": "Harper's BAZAAR",
+"kind": "跨年",
+"time": "2026-12-31T15:00+08:00",
+"city": "台北"
+},
+{
+"title": "跨年煙火不只101有！網推雙北「這2地點」CP值超高：不用撐到12點",
+"link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQS0hfU2xjMWVjREdzc0xPSEhkaUVVZ2ZCQjVqdEw1aTNTQkh3TDdLb0JJaGhyN01MRjlZU250SVVhTTVSZHVHTVNsQWJEenpNS3NUTTZZcEVyTTRpcFcwS0VkLXRVYzZkM3hrVFg1WllvUEFhUUJrQkdVMFZFZ01aYzhGTTAwTU5ZUUwyeEQ2djY3LUFULUFhS1pISVFOcERoQzhjbHhubFhrZHVuU1JqU2FodGM2QURwVllGRVgzanBiWnotd2RFNzc2NS04UC1Ra3VxZ1hqLU9mbDVucUNoMTc5UHR3V3BWWjl5WlF5ajhURGRNRnVDS21YcC11aUl1R3FlengwNmw2MVcxYURSX3VWV2RGckVlRVFXR1FScE52bEt4OFotX1NqMXhrUWktT01sSDhuRHRTNlBHT3NNUVNmTUF3ZU4xVkNCVG0zQnIySHNNMDBOYWVaUm13U0tSMkVRNU5SbUNhYms?oc=5",
+"source": "Yahoo新聞",
+"kind": "跨年",
+"time": "2026-12-31T15:00+08:00",
+"city": ""
+},
+{
+"title": "【2027 全台元旦升旗典禮、紀念品懶人包】總統府送御守與春聯！高雄贈羊年版一卡通",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YN1BOb05yUlBRdVdWdUx1TDl0ZHQ4QWo2d2NRMEs1bm5GQ19Kc1VhbEN1QkFNMHNFSTdmVHkza28xbjJ5WkVOVHRGYU9FYzB5dDhyMEszbmF5SlY5emc?oc=5",
+"source": "上報Up Media",
+"kind": "跨年",
+"time": "2026-12-31T15:00+08:00",
+"city": "高雄"
+},
+{
+"title": "2027跨年懶人包》全台跨年演唱會卡司、演出順序、煙火時間、直播與交管",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzOTdtTHFzZE8zeTRid2lMWGZLYUx4YXBaMW5hekNVU2FTRnZ3amowdHBhck0ybzlTVDA3T3RCUjlheElQRU0wMFJEdE1JQQ?oc=5",
+"source": "TVBS新聞",
+"kind": "跨年",
+"time": "2026-12-31T14:53+08:00",
+"city": ""
+},
+{
+"title": "台中元旦升旗送雙萌小物 何欣純自費加碼3千條「跑跑純方巾」",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IQnRMMTlCaWNwN3cwaDBzbC1NeU9NZmRvLTBQT1dFU0VKenRHRzgxOHVOLXhLNzJZM2NjcmRDQ3p3ZUxrNEFxMDhHTDRnZFJiT3V4TC1DQzlNWGFYbHptelpZTVBlUWFnbGExTl9GbFdRcmdCbENKN1FYYWVsdw?oc=5",
+"source": "壹蘋新聞網",
+"kind": "跨年",
+"time": "2026-12-31T14:46+08:00",
+"city": "台中"
+},
+{
+"title": "花蓮元旦升旗健走抽iPhone 18 Pro 再推3000張市集加倍券",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xMGlVN2VRRzZ4QkQzZ0Z1bmRHcmUtWTEtM3Ezbms2emtSR01KNC1YTzJIUXlWYzFZLVhFajJCV2xZWUw4VmQxU3BWeUVtUVRibmt0em5pUE9uMUlCTDVoaVMyQkl6dw?oc=5",
+"source": "鏡週刊Mirror Media",
+"kind": "跨年",
+"time": "2026-12-31T14:42+08:00",
+"city": "花蓮"
+},
+{
+"title": "2027春節優惠懶人包！年菜外帶、圍爐餐廳、伴手禮推薦一次看｜熱門話題",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gc2Jmam9INk9kNElGX3E3NGRJLVVfUWpwb09FSFNGNzA3aTQ4bWRlaGg3aU5kUTlrUUp2LXMydkxZR0FnNm5tX3QwUmJNT2N6SUxB?oc=5",
+"source": "網路溫度計 DailyView",
+"kind": "春節",
+"time": "2026-12-31T14:30+08:00",
+"city": ""
+},
+{
+"title": "101煙火觀賞地點推薦》不用擠市府廣場、跨年晚會！14處私房景點、 最佳方位一次看",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ISFkyY1ZfSlFsMTEtMU0yQ0U3dVQtU2ZtMmh4eG9aNWFvNVlzQ29jSnd3MV8yXzZGbnI5blNEY1MzYWU5TkZSWVNGblh2M0Z4?oc=5",
+"source": "風傳媒",
+"kind": "跨年",
+"time": "2026-12-31T14:23+08:00",
+"city": ""
+},
+{
+"title": "桃園13區元旦升旗亮點一次看！iPhone 17、iPad好禮等你帶走",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EVjRqelpNd0VVSjVLUFhlVmRVejNyNG1FeFNaRkVfLW1lWnBhODlUa0RpU29CRUMtM2tWcEM4WFhGWlhzbFVmVDU4Ulc?oc=5",
+"source": "桃園電子報",
+"kind": "跨年",
+"time": "2026-12-31T14:23+08:00",
+"city": "桃園"
+},
+{
+"title": "2027全台跨年卡司懶人包》17場晚會時間地點、煙火施放、 直播平台一次看",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rMTVfWmpHQW1fWUU3N2JQWTdldG1tZ3duYlBLNHIxNDRrNk12QVhJQmNIaW9LZDN1Y2JRbF81b3ZpWGl5YUNCRnVGU0VDWTVB?oc=5",
+"source": "風傳媒",
+"kind": "跨年",
+"time": "2026-12-31T14:17+08:00",
+"city": ""
+},
+{
+"title": "2027元旦去哪玩？全台10大元旦活動推薦，升旗典禮、迎曙光、登山健走及免費好禮迎新年",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JTHNiZVRIRElFbEtTNkZSREJ2S2RCNnNZLTNxdDZ5Tm5rMzM2ZTRjWFpENVFBeEFBdFFMOC1MRGxxa0ZvMkt6bzlFeXM3Snl3SUpEQ3NZOUhZUGlYUDRFTDJuQQ?oc=5",
+"source": "Marie Claire 美麗佳人",
+"kind": "跨年",
+"time": "2026-12-31T14:10+08:00",
+"city": ""
+},
+{
 "title": "大湖鄉元旦升旗健行 走完全程送草莓抱枕、早餐500",
 "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jd2llRGRZLTlLbzl1MzctcTlqZEV2Z2FRVjR5aUxzeDVDVkFqMGgtdk96RHR4Tm02OWpxbUNjLXU3Q0RzMTNNUU1fREJEQWxjV0FXaF9HazNURUlBZC0wOWo3a05Makt5Q2YxalhB?oc=5",
 "source": "視傳媒",
@@ -10589,12 +10869,36 @@
 "city": ""
 },
 {
+"title": "2027元旦升旗懶人包！六都、新竹免費好禮一次看｜熱門話題",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sM1FGeTJBOG1yTHl0S1pNd0R2ZV9HRTZsQTZBOUpxTENKQmdrUEJQT3pfcFB0YUN2QjM4elRMNzVFNkw4NGxCZklndWtQNkQ0TjZF?oc=5",
+"source": "網路溫度計 DailyView",
+"kind": "跨年",
+"time": "2026-12-31T14:00+08:00",
+"city": "新竹"
+},
+{
 "title": "2027台北101跨年煙火今晚登場！零點放6分鐘，賞煙火地點、交管與直播一次看",
 "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Pa0lGUy0wZC0tT25FNjhFRjFhck1Rek9KeGVLYThjNDBVTzJRQ2hMTm1NX2ZNRjhISDhUUnVoUlZDYTJaVmF6X1g3bEhoT3BvYmR4Y2hEZ09IcmMyWmlaZWx0VVB3cWthXzhxQVF6U0tJSGhGVkNyRHpGbGk?oc=5",
 "source": "ELLE",
 "kind": "跨年",
 "time": "2026-12-31T13:54+08:00",
 "city": "台北"
+},
+{
+"title": "元旦升旗注意 總統府周邊今晚9點起交管",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qbXpTRXE3NDJQajROMVpXUGhrWGxQa3g3U3RTcTNFRWlpNmI0Y0J0aWlUTG5WUWk4T0FHSFprWi00bjNTWlhORlE5ZDFtNlAwa0ZIaGNsdTE3QzVDa2c?oc=5",
+"source": "鏡週刊Mirror Media",
+"kind": "跨年",
+"time": "2026-12-31T13:47+08:00",
+"city": ""
+},
+{
+"title": "新竹跨年2027／王齊麟、南珉貞卡司順序、直播轉播、煙火交通管制 | 美食旅遊 | 生活",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wX1NBMU5GNjNWMmZwSjdLblJFcC1rR2VUMVk5cnpEOGtFYl8zc1luS04xZkNvdl9GbmhhT0NpRWlPWjBMNUdTUlZKLXk?oc=5",
+"source": "NOWnews今日新聞",
+"kind": "跨年",
+"time": "2026-12-31T13:27+08:00",
+"city": "新竹"
 },
 {
 "title": "台中元旦升旗送5,000份柴語錄便當盒！前3,000人加送何欣純限定方巾 清晨6點發券",
@@ -10653,6 +10957,14 @@
 "city": "台北"
 },
 {
+"title": "「腳架大軍」卡位淡水跨年煙火！網疑占位牟利 高灘處出手了",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GT2gzYnNHZTVMYldaY3BXVGp5dVN0TzFHbU1JZVB1NlEtb09LSGhNSVhMMnFxWGRjeW44Q3R5M1l3YnJYaU5TZHprcGhLLTJ1QmYxZzlVQ0FuNlhob2lEVkpWWDhLQzJFY21Uak5B?oc=5",
+"source": "中時新聞網",
+"kind": "跨年",
+"time": "2026-12-31T12:34+08:00",
+"city": ""
+},
+{
 "title": "2026永和區博愛街聖誕節燈飾裝飾暨點燈活動：耶誕光聚 永和博愛藝術街",
 "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IME15ZEZYOC01ZUtIM1NieHVMVHZHR3FGelk1bDdFYWJ6S1A5N3NMTmlXTjJqT0loV1VDaWZjbWctZnJ2TGJoZzdnZnVpcUZKNDJud3pkZm9RWXlvZ1RESQ?oc=5",
 "source": "新北市觀光旅遊網",
@@ -10667,6 +10979,14 @@
 "kind": "跨年",
 "time": "2026-12-31T12:21+08:00",
 "city": "台北"
+},
+{
+"title": "韓國９大跨年活動、日出景點一次收！近３萬發煙火、3000架無人機迎接2027",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kbGlWSFpjaTRDdHBIUERpTjRDbzlKU1ZpdXRBdVFaX2pDanEyRFhtOHo0Y0pfbVhTQzJPWWV0SUNET215MzRaWExFb1VfdzdKS3Z2RQ?oc=5",
+"source": "食尚玩家",
+"kind": "跨年",
+"time": "2026-12-31T12:16+08:00",
+"city": ""
 },
 {
 "title": "2027元旦追曙光 全台熱門景點日出時間、活動一次看",
@@ -10701,6 +11021,14 @@
 "city": "台北"
 },
 {
+"title": "義大世界跨年999秒煙火今夜登場 7分鐘無人機點亮夜空",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FY2hxX0NFMEVTS1FGdkVCLXZCYzR6Yk16RFFrLXFNNW1ydHNVSXVNVTV6RVNMZ0c0TWN1TGtRS2Q2YVFkRmp4dGtlZUd4a1lZZE5N?oc=5",
+"source": "台灣好報",
+"kind": "跨年",
+"time": "2026-12-31T11:59+08:00",
+"city": ""
+},
+{
 "title": "2027台南跨年演唱會卡司、演出順序一次看！玖壹壹、頌樂登台，400秒高空煙火與直播平台整理",
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemFvMFVjV2JDTGo3NUlDbUdnYndlMng2MTFGQWdFUnlIaDZhQ3JUeUYtLTdiWmpZVDNvZ0oyQkE2NGxYb0RGTHdSeDJXem5nRUp0TzdoNFNmWWdsaE5mM2NKQ01UTmo4U3RUaG00ekhWMFdIN2dqMUE2TGJvcDhlRmctQTRibFNtTE1qWEt4dkNfTXM?oc=5",
 "source": "ELLE",
@@ -10731,6 +11059,14 @@
 "kind": "跨年",
 "time": "2026-12-31T11:40+08:00",
 "city": "高雄"
+},
+{
+"title": "迎接 2027 元旦曙光 中南部觀日景點見光率最高 全台追日懶人包與交管提醒一次看",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yLURKaURnV0tpT0pNTVpVZ29YTVZkTUVIMU1ZTkVWWlZrY0hpeldDbVFFeXFmSjNWV1dSeDRGNVk1aXMzYm9LRDl2NGp0LVNHWklOZ28xV2p6WDQ?oc=5",
+"source": "SPN新聞網",
+"kind": "跨年",
+"time": "2026-12-31T11:40+08:00",
+"city": ""
 },
 {
 "title": "【懶人包】台北跨年夜卡司、演出順序、煙火、交通管制一次看 捷運連續42小時不收班",
@@ -10917,6 +11253,14 @@
 "city": "苗栗"
 },
 {
+"title": "2027 淡水跨年煙火直播線上看！12/31 20:27 施放，新北 1314 煙火收看連結與節目時間",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ReUg3cTNfT2dvQVFPOW5zSHZWeU92X3ZOYUd6RE5PTjNNZ25xQUFwWFRoSFZ4WmltZ2pxZ1pIaGlFaXhTVmtNaWxldUg?oc=5",
+"source": "蘋果仁",
+"kind": "跨年",
+"time": "2026-12-31T09:56+08:00",
+"city": "新北"
+},
+{
 "title": "總統府元旦舉行升旗典禮並開放民眾參觀|樂享臺灣",
 "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YYndOQ3FzTmNBZW9JZWpfRzFUZG5sQkFBczFXOTVUVVRPRnFLeVhWVGMtQmNEbkMwMTRZVmZqN1pSM2t4V2tQYjlBdw?oc=5",
 "source": "僑新聞",
@@ -10931,6 +11275,14 @@
 "kind": "跨年",
 "time": "2026-12-31T09:36+08:00",
 "city": ""
+},
+{
+"title": "2027高雄跨年》FLOW、TRASH合體開唱！演唱會卡司、煙火、直播、交通一次看－活動旅遊全攻略｜商周",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnVkE2dWtmbk5YMWN6NHRGOHJheUpUQVRrRmZ6RWNiVG5iQnhINksyUWNscnpCRWxZZjlKbVljdWdJNzFrNkR6SlgtWEZnQ2g0RzRMZS1maHF2bEZNWS1vdjJn?oc=5",
+"source": "商業周刊",
+"kind": "跨年",
+"time": "2026-12-31T09:13+08:00",
+"city": "高雄"
 },
 {
 "title": "高雄跨年卡司懶人包／彭佳慧、畢書盡開唱 義大999秒煙火線上看 | 綜藝 | 娛樂",
@@ -11181,6 +11533,22 @@
 "city": ""
 },
 {
+"title": "鹽埔跨年晚會12/31登場！沈文程、葉璦菱等卡司接力開唱煙火、市集、摸彩嗨迎2027 | 徐炳文 | 地方新聞",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSVJHUkhvZUN6d2tJQm1FaC1ZTFNxZ3N2YzB4RVpUTnZUVUxhcksyZHdyQUpoTEdlS0pSN2ZSeDJyX0ZQTjZMVUl1LXlWQQ?oc=5",
+"source": "風傳媒",
+"kind": "跨年",
+"time": "2026-12-30T22:03+08:00",
+"city": ""
+},
+{
+"title": "2027高師大校友會新春揮毫活動 1月9日登場 孔廟揮毫承百福・高師琢玉迎新春",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oUnNhbmkzOU5DSXR1bGxyb05vdXVLQzFiRXJ0bTh1ajVLUHJyMlEtSkpDSWxyc3BoeklhNGw1Q3JtS283RU9ZS05lVEtsaWZ0d1E?oc=5",
+"source": "蕃新聞",
+"kind": "春節",
+"time": "2026-12-30T22:02+08:00",
+"city": ""
+},
+{
 "title": "跨年處處煙火巨響嚇壞毛小孩 歐洲機場開放狗狗「避難」",
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VWDYxRDA0aDJGOGd3MmEwVnRRR3BIVUlxbUJ3c2xjZTRKSTVYV1gtQU8xbTIySzE4cllmeU1nSlVwR184YmVEU1NLNmpzdHc?oc=5",
 "source": "公視新聞",
@@ -11227,6 +11595,14 @@
 "kind": "跨年",
 "time": "2026-12-30T21:01+08:00",
 "city": "台中"
+},
+{
+"title": "元旦升旗總彩排 國防產業職人領唱國歌|藝文臺灣",
+"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44TmhxRHA5Wk5pNElJYjAyTS1KNVNtbG9rZV9DcTNYUzBtd1BuZmJtbHF0WWpvWG4zcWQ5MTJjXy1QM1huVnVTdlQyQQ?oc=5",
+"source": "僑新聞",
+"kind": "跨年",
+"time": "2026-12-30T21:00+08:00",
+"city": ""
 },
 {
 "title": "基隆跨年 看煙火逛市集闖關",
@@ -11698,6 +12074,14 @@
 "source": "TVBS新聞",
 "kind": "跨年",
 "time": "2026-12-30T15:47+08:00",
+"city": ""
+},
+{
+"title": "跨年上貓空看101煙火 明晚6時起交管、貓纜延駛至凌晨2時",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSUWJZMl9NRWVsTG1DRGlkaHlHVTBlZVFpOGx6eFpMY0VRb3FvUllwTlhVdmEySkRhTEN0Q3FuZFpGMWZZV0g2WGdsQm12el9B0gFWQVVfeXFMT0NVeFVLWWhLd2R4dW1TSk4xTW1XWlFaUERIeEJaVUE3Sms2c3FYZkVYSkI4OXdQVlZ1RHF4ZE5OVFZESGRZcDdqbllLLVdXUWtrS2hpTWc?oc=5",
+"source": "UDN",
+"kind": "跨年",
+"time": "2026-12-30T15:43+08:00",
 "city": ""
 },
 {
@@ -12293,6 +12677,14 @@
 "city": ""
 },
 {
+"title": "桃園兩場跨年 A16藝人嗨唱、龍潭放煙火",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCekVzQm9hN2hLcGVvaXlqNnM5eENfSEs4b3VNamZBbmRfY0NqNUFacExxdHU5ZW9NQ2xxY1oxc3E3TGpubm84c2ZSaEF3MWxxRnoyNUhFdFJuWjjSAWBBVV95cUxQal9YSTY5ZWdGMGZEQU1ZTUtoQUpkWGNyeWpaQ201STFCZERlWjlodk5EWUdZdmlHLVlBeWVrRGhrcXF1S2hQcGV0UlNHWERld2JaWkt1WXhfZC1uLXFpSHE?oc=5",
+"source": "自由時報",
+"kind": "跨年",
+"time": "2026-12-30T05:30+08:00",
+"city": "桃園"
+},
+{
 "title": "礁溪老爺180秒煙火跨年 宜蘭綠舞友善高年級生",
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Y2hvYnFXSEpCZGo3OTlZQmRabUVYTzU0b2NzNnNTUEVuVl9YaU5Dc0NVaDViZXZyekp3YkMzUl95aVFJUlpESm5vU0JOWWZ6R044ckFwVnAyZw?oc=5",
 "source": "卡優新聞網",
@@ -12323,6 +12715,14 @@
 "kind": "聖誕",
 "time": "2026-12-30T03:08+08:00",
 "city": ""
+},
+{
+"title": "桃園年菜外帶推薦2027中壢、八德年菜餐廳，冷凍年菜宅配懶人包",
+"link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SMFRIMGhWMG5ZbjRJV3M0N3dCQVZjeTlTN2I3VTVPbkdjVTQwNndrUXhvVVZ3aGRhcjFQcHpndjlqZw?oc=5",
+"source": "鉅亨號",
+"kind": "春節",
+"time": "2026-12-30T02:57+08:00",
+"city": "桃園"
 },
 {
 "title": "【府前元旦升旗總彩排】演出團體不畏風雨 力求完美",
@@ -12434,6 +12834,14 @@
 "source": "蕃新聞",
 "kind": "跨年",
 "time": "2026-12-29T22:19+08:00",
+"city": ""
+},
+{
+"title": "2027 真空封口機推薦｜年菜分裝先分乾濕、再看袋子，5 款怎麼選",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aWnhmd212U09MLXJ6b2ptakY5SEdlTHZpY183Y2l6d1B1UDVxcmJHZmxWMExLZVh0VUUyaXhvcVhTMl9aS2VHMEl2V1R0Y2ZsajhtenlMOFBOYmFOX0HSAWNBVV95cUxOVF91a25nNVZIUndmMkNnVjFpc2p6a0JaaEQ3NEgtWkVTYXN1SXQ2aGs3eHAyWEU0STlmX2VLWUpMRWp4bzJ6elFNQm81eFZ2SzJlWWNfakZ6WF9kYjZFWUowWFU?oc=5",
+"source": "vocus.cc",
+"kind": "春節",
+"time": "2026-12-29T21:59+08:00",
 "city": ""
 },
 {
@@ -12555,414 +12963,6 @@
 "kind": "跨年",
 "time": "2026-12-29T19:23+08:00",
 "city": ""
-},
-{
-"title": "冬山元旦升旗健行迎新年～送2000份好禮、平安粥暖胃",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMV1dmV2VGZnlmTWE0QXcxd21YdzlldllBT2J4cmpPckRnUEYzZ242aFZwZm41bHo0M3N6enpMME44UUJaMzNaNjdiU29IbmNfMGo3TA?oc=5",
-"source": "葛瑪蘭新聞網",
-"kind": "跨年",
-"time": "2026-12-29T19:20+08:00",
-"city": ""
-},
-{
-"title": "2027台灣燈會在苗栗 白天走訪11處休閒農業區體驗農村風情",
-"link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQQVluN3phYVFiSHBuTFZWZlJ2TGowSmc3dlBGYWw0R1J0a1ViMzZ1Ry1IRk1LNXp5S3pCSjl5a2ZiRFhLVUh2dDg2RGJSSl9wVVd3SWs0VEx1djNQUHhDS0c1S04xYXJxZWRjVnltOFhrdWgtd3lsNnlIeDRBdmVYMFJWdnNSaDRULU1CdzZuVHdnQ0lJZ2g4cHRZb1N2ajVVSFJ3aENOckNEdmJ2XzlwUUFJQTJPenVmaUxmVHFvVUE5b0NVWXhqU0h6SU5UMWNvN1d2NUw1MUNDbnhOSW9Cel8xbEJTZFRhY0FaYWI1LXhtZEY4am5ZenN6OFlrdzlIYVNQZTZNaWZRc3N1MUoyaFdacVFYN2dRZ1QwelhWWHZsZkVOU3dSTXZMSi1mUHNvSU9mbzE3Sjk2V0xiVEIyc1ZqTHpFTHNtSXVHM2FXUXcwX1ZuUncwa2NwWVAzdG9hZWhBMm8xNTFaZFpkTm5WLQ?oc=5",
-"source": "Yahoo新聞",
-"kind": "春節",
-"time": "2026-12-29T19:19+08:00",
-"city": "苗栗"
-},
-{
-"title": "跨年煙火秀又來了！龍潭大池4分25秒高空彈煙火迎2027",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51cFViYktoUWlUVFV0NElUdW5XQl9IcUVNeG5jN3B3VTNjdnJEZzRFSUVucFJyYnVDNGxlTFhLWTRPaF83aGo1a3dJOTV4Q1FYRC1mazZQLV9OeWs1WlVuc2xFYXPSAWpBVV95cUxPeHNuRGhxaXhGNFk5UFAxWjlaOWlTbnp6dEFfU1ZZeUgxSWJ6cUJuYTNXdU42NFd3cnR2LWtZc2dZaVlaSUdaMVYtOXA1bVM3Q09BeWFvVXBDN2RmdVdCZlBxZGRzdFU3eDhB?oc=5",
-"source": "自由時報",
-"kind": "跨年",
-"time": "2026-12-29T19:12+08:00",
-"city": ""
-},
-{
-"title": "13分14秒煙火倒數！淡水跨年恐塞爆 警籲搭捷運、「這些路段」將管制",
-"link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNSWNVWkptNG9aVW9hbWRVb3ZnWVQzcmJHMTBwWXZlZklyMDZRSllRaVZ0VlhBUzhLd3dBdDdCNjdTdDhMcDlKRmdCYThKS01WSEZOLXloZG9aVmFIVEpCTEt0ZFUtaFoxLVc3QVp2Q3dqU1VtampJXzlKSTU1MmtudVNyMUJNbXdTNFBURGZySXZBaHhHSm0wM254ZDl5N1hyS18zekpzcmVzWDhqX0FyNk90RDFzeGtrVmllS0M5Q2lCbDVkbWZselA3WlQyaXhUdFRaYmR6YU5DdlR1NXpkYllJcEFYeHpvY0hvWjR4bWY1N3FJRkhvVHhmVk90RFVEbjNRel9za3Q5dHlhMnJMQkJVOFZpODlibzRIVHk0VF9QcFVpMzZzZ2NjWUItemQ1Wk1ZS3RsU0tsajNib2QwYnRTcXQ3SDZuMXB3MzJsTHZHSlY4MVhNNkp2OG50UVlscW9EcXJ2SWVWRW5kQkN0eWtrNlhIeXJSLXNVOGdRanJfS0s5NzNjS1JR?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T19:04+08:00",
-"city": ""
-},
-{
-"title": "彰化縣元旦升旗典禮暨公益園遊會 邀民攜手迎接116年的到來",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96VWNPLTdkU0xhQTVKTW1oSG12aGVmdVVBaWh0Z04zOUJVdUlQcnk2RWo4djNhT2Z0Nl82bXp5emVEOGlIelJINC1vdkNBeUZoa1BIbg?oc=5",
-"source": "新頭條",
-"kind": "跨年",
-"time": "2026-12-29T18:43+08:00",
-"city": "彰化"
-},
-{
-"title": "基市府2027年元旦在基隆轉運站大頂棚辦升旗典禮 國旗圍巾送完為止",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LVlAxQk9mRmRJUFdsM3NPbVNDcUVNNHpDY0dCTzlCLVdvRGo5WXhsbWRrREZiOFRTSzVSRmdiQlRmeExraTNrX1J6Q2FVbFNVTHRzUmh0bV85UdIBX0FVX3lxTE5hSmFnc1BDVmpnRWdKcGRnU2VELWhkSE5PdnUwV0YxdVltSHB4M0dkSnJDVGZxdlUzdjN0WWxtYzB6amJEdlNsYUdQZnI4TkJKQU13ZHhNazBqT1JJOWRR?oc=5",
-"source": "經濟日報",
-"kind": "跨年",
-"time": "2026-12-29T18:41+08:00",
-"city": "基隆"
-},
-{
-"title": "鄭朝方邀鄉親2027元旦升旗齊聚縣府 2,027份限量氣味洗沐娃包組亮相",
-"link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQd1o5RnU1OEkzZ1lGak0yeVVEZ1ZXeVZnQV9id1lOa2xNcG0xRGNiYVo0cXpUd1dScDIyWW1UOU1ablJWRDhNWWtXUC10YmZFZFM0Z2RqMXZqR0ZlOHg2NnhQay1nV09XeEkydmc1cF9ZNnNVV05mMWU5WEdBVjlvNjZFM0RJcXNfYXNHeFhpcTNpbTVQTW8zNHNXR3NZSXBsTlctOHl5NmFfTFpEMmoydFJqVFVjYThTNVhlNVNMcjJRQWl0V0lCbENJNExjbWtHZFhIWm1GcDh5Y0FYVV9HdVI3c0ZCUHh4U0VocU5pa1VTMXNIamFwVjRGVXRmb0Y4MUVmcDB5SGpLTWQwbUF1QTlUM2o0ZXRqV3ZtZU5IRTVwMDllUnRaUUU3MmVzRUdwb1Z4YkVrZXhvRlZaalBGdVRZTzN6VzlZZU9Pa3FtUmphdnlOS0pXSE5WVHFBMHdDd2htQmZRc21URWVqUTZIZ1hxLXFlR1p3dDhUTlZhNEdzN2lIYV9BSWc1MTlsdHBZRm91RVVFUlk?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T18:39+08:00",
-"city": ""
-},
-{
-"title": "元旦升旗將首度由「國防產業職人」領唱國歌 發放3500份免費「國防飄帶」",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aZGVtNk1WcXNVaE50bmh6NkZZUGVoOUVjbE1ESFNiVFlHSUhLV0Z4ZlpnM3V0a2ZLdzJNSW8yaEFxNmZ5RldVT1BsZlVuUjloanJ6OEJydk52cDFDcWxkd3VQYnpEaDlwWEHSAW9BVV95cUxQWkN3M2dmX1p5UDY0WHptSVNVWGYyVG80VVJSejM2NlFEdkczRFFOR3c5VUh1ajdBWjFNczY4UXJ2UjNOSmtEcmlvX1FtemtQV2hoeDU3Z1hlV0pNU0QzR2N3V1VpVE1xV213MGkxbjQ?oc=5",
-"source": "自由時報",
-"kind": "跨年",
-"time": "2026-12-29T18:34+08:00",
-"city": ""
-},
-{
-"title": "全台2027跨年晚會「最完整卡司」全公開　韓流天團與金曲歌后陪跨年",
-"link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBhOGV6ZVYwNkF0RERSXzgxSXVZd25BWmlOcUhxdS11ZFgwdzFTc05QZ1ZCVGVsQl9oNldvV1JxeDd6LVYxdGVJa0530gFfQVVfeXFMT3dNNU9NQjc1dXpPSDFKTDVRYWJ4bHhHUzNRNkRtdHRTNEhrd3FSSmtRdUpRNUxMNUk4WkhPTElGWWo2RUZnY0RmV2ZGRVJPb2tHSzJvVkpSNEtSQUNRdkU?oc=5",
-"source": "娛樂星聞",
-"kind": "跨年",
-"time": "2026-12-29T18:14+08:00",
-"city": ""
-},
-{
-"title": "蘇澳、冬山鄉鎮分別辦元旦升旗典禮暨健行 備有紀念品 | 中華日報",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrazBYdTJfUU9KU1VMNTM2UlFwSlZTbXJ3U3U3R2NVckxfSms2UmRhUmRnQkVCVVBjaWw5NnZ0bEJkd0NDUDR4M0g2WEZNSFU5QnB5V01n?oc=5",
-"source": "LINE TODAY",
-"kind": "跨年",
-"time": "2026-12-29T18:14+08:00",
-"city": ""
-},
-{
-"title": "「基隆有愛．啟航未來」 基隆元旦升旗迎接新年第一道曙光",
-"link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5GUEVLRk1RdzBGN2JfSXdOMW4xMEpMYXRKenVUSVZlNlNPa2VnLTI3aGJUVmZWMDlDU2xqME5zX2stUQ?oc=5",
-"source": "墨新聞-MORE News",
-"kind": "跨年",
-"time": "2026-12-29T18:13+08:00",
-"city": "基隆"
-},
-{
-"title": "2027台北跨年煙火懶人包》施放時間/觀賞地點/演唱會卡司/直播平台/3大舞台節目表一次看！ 捷運與接駁完整攻略",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xQ2FYM1FkR3Y2VzJQeUlVMmhWdmtCU0kwUzVoTTVjbEcyMVVqalEzZ1d0ZkhtNElzVGoyNUpIYVlnN1cwWEdmcUdVWDNQanJG?oc=5",
-"source": "風傳媒",
-"kind": "跨年",
-"time": "2026-12-29T18:05+08:00",
-"city": "台北"
-},
-{
-"title": "鄭朝方邀竹縣鄉親迎2027元旦升旗 共迎新年第一道曙光",
-"link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQTFFhVkxvUWp4TV9xUzhLbVQxeDVSTzZmRnN6YmJBVVJfbmtrZWpmVm5NQTNFczJiYWFHOFRSakJwS1hVLWJoMTBOclMyZ29STnBrRGkxMi0zSTk5bjI2amVuRTU0UmdYSFJ4WEdiQk5KNWFFVVJEcG5lLVNZS0p3RTlwVTZZb2FJcTRyRks2R1JpSTd3ZElBMjJtTWRybndyYUlMNXlEVzg4b1c4c1YzSERnNXBQMDBuZEc5Q0JUZGIwNlA1OG1TX3ZQOWlELUJDemNvODVOX3V1SlA3c0MwWk1wN0FQU0JTdjVHbTVYbmZOSHN3QkswUHBwQ0V1VmlGT3h5UGVSSFBfajJuNUJJS2RYalhQa09ubTVQcXJFVlpHTWdORnZXUjJ4c05mb1otZm9hc20zLWljWTk4ZzFCemJZdl93RHYxNjhVLU4zY3ppUEgyRm11bUpmd2kyZkE?oc=5",
-"source": "台灣好新聞",
-"kind": "跨年",
-"time": "2026-12-29T18:05+08:00",
-"city": ""
-},
-{
-"title": "台中116年1月1日元旦升旗典禮 金牌健將領唱國歌送限量紀念小物",
-"link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPMU5zNzk4S3AxWDFPYUhWb0d3UFo3NzFaZXkwblE1ejRuZkozdGlKeUVkQjBLR0dpanZFRi1qZkQ4YXI2TzRKNnRneHZBWXFHQ1ZqTERvRlYtaFhZS2RRWlF4Mjd1WVItVnZFVmNxb2tOMnRaX3hXZklocG5wbk5oV3M2VElTeUZRd3RkU05EcGQzcTF2aWQ3LUZETDBaNlBDX3l0d1hNMjFJYUJZUlBIOWk2cGhIS3ZDVWdySjExX0NpWjlGSFYtcmg3T0tnRHRyZ0RIV1Q5aWo4VTFCNUpUOF80SENaM0c3ZEFmaXBrcnc3b0JkT1FDLXJHc2UtN3VYSGNPV1NoMzNTNjQxQnNndmdDb2RzN1NWM09MdVhPOXBFQUVBcEsxTFpPUmVibU5tb19jU2JJelB2ak1aTVZHbzRXaGZ3MGRnQU9xZG85UWx0RFFZT2ViLU1zdVpERGE0Sm9IMHhSSU9JdkxsVkRr?oc=5",
-"source": "LIFE 生活網",
-"kind": "跨年",
-"time": "2026-12-29T18:04+08:00",
-"city": "台中"
-},
-{
-"title": "116年元旦升旗預演驚爆國歌竟亂唱一通- 政治",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lY0lwZTdYOUhwUTBESG1NWWFoZFUtcTB1NFVqbkRZQW9WeDExbXpaZkprZlZpMXRvYzNKQTZRS1Q2UlBOR3AwMjF3eVdyNXJUSXNlb2lKR3A4YTBfR0QyNTlFMWp4X2kta0s5dnNn?oc=5",
-"source": "中時新聞網",
-"kind": "跨年",
-"time": "2026-12-29T17:57+08:00",
-"city": ""
-},
-{
-"title": "2027高雄跨年煙火「紫金輝映」致敬BTS、BIGBANG！施放時間、觀賞地點、卡司懶人包",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10RjkxQ2Z5ZUVqRS1XQ25ZVkU3MENvNXI3YTlGR1dpRTVUMjR3c1E0NkVESjF5WFZNRWRNYmVTRHNnVFBqS0k5dWFrMVJrYjFOZUF4SHFwNGl5SGR0OVp5c1kxZkJPRmdHcWVSQXozRzZ3Tjc4RWZz?oc=5",
-"source": "ELLE",
-"kind": "跨年",
-"time": "2026-12-29T17:55+08:00",
-"city": "高雄"
-},
-{
-"title": "跨年煙火",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmZDczMzh2cGxpak1zUmFHUERtYm1fN3RzUDZGdm5aWlYwNmVmUk9sTjlIRU1Gb2JMSUc4SW5lUVhSdVByWlpLNHB0djJ4amlGZ3NtUEJHY1BxYXNodzZOUUlWOVJFN2E3ZzAyTFZsRHczTmVPSnJiek1n?oc=5",
-"source": "金門GO資訊網",
-"kind": "跨年",
-"time": "2026-12-29T17:53+08:00",
-"city": ""
-},
-{
-"title": "迎接2027跨年活動登場 遠傳提前完成網路佈署",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tZ3p4Z3BrcERXb3pyeE5jTFlGMDZoSnVIZU52YlRoLVVUdXVCam9kZUZUNlFzSTVsMHg3WDd5cmJoSmdHMktJM0tOU2lIWE5aTmc?oc=5",
-"source": "蕃新聞",
-"kind": "跨年",
-"time": "2026-12-29T17:52+08:00",
-"city": ""
-},
-{
-"title": "元旦升旗 基隆有愛啟航未來為主題",
-"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BaUZ5b0p1NTZfYWVOcFd6ZHpNajFvV012OUdDY3ZvR3FvcU1sN0JXbFVBRWZpNDdnREVVTWhBU2d0b1c4bk5TQ2pINXBUSGw0OXcyQw?oc=5",
-"source": "臺灣導報",
-"kind": "跨年",
-"time": "2026-12-29T17:51+08:00",
-"city": "基隆"
-},
-{
-"title": "爆紅香氛變元旦禮！鄭朝方首迎升旗 2027份竹縣限量禮6:20開搶",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40RjRBYXdFODBBUWtrUmhNcW54WmxEczR4NzNkVlVFVU9wcnNMamZQdHpFWWJHTFh3NnRWMFVfM2lfQzhRVGFoa2NxajF4WF84?oc=5",
-"source": "客新聞 HakkaNews",
-"kind": "跨年",
-"time": "2026-12-29T17:47+08:00",
-"city": ""
-},
-{
-"title": "蘇澳、冬山鄉鎮分別辦元旦升旗典禮暨健行 備有紀念品",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4d1pZMkZJWFhEYy0xQkNJbzB2N0pTQkptbWtsX0RZN2F1VTNCVUNVTklIZUNDRGVheDFFckh2WEE0MDNhWEUtQVBFUFB0NmRvWHc?oc=5",
-"source": "中華新聞雲／中華日報",
-"kind": "跨年",
-"time": "2026-12-29T17:46+08:00",
-"city": ""
-},
-{
-"title": "彰化元旦升旗健行迎新年～ 逾百項摸彩好禮等民眾帶回家！",
-"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83SExzOHRnUVhPQW5HUXB4VzhiOXAzOWlvT2lKTW40NEkxOTdIQkMySU1US3YyZlRvREd3QzRGWElja0x4NGE2a0lHTDQ?oc=5",
-"source": "亞太新聞網",
-"kind": "跨年",
-"time": "2026-12-29T17:38+08:00",
-"city": "彰化"
-},
-{
-"title": "樂園跨年午後入園399元　3000發煙火連放5分鐘、林凡壓軸",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zMWdrdWtLNzlmb21BTDNYTWNCNzlvMzU4ZVBkVXR2a0JIRlVaelNPWnlxckRfV1U2UTk2ZWhsSm51alNaMWFWQzFHVVJlRmhtSmQwNkVYSkF4UdIBT0FVX3lxTE9FSnZvbUNhLVJDSjAzbGk3eDVaVzcxUkQ2T25QQ2FSOE9QeGVIRVFVc2lzRjExRjhCNFpVNGUyeGtUU1lUaUw4OWo0OW9WRWM?oc=5",
-"source": "ETtoday旅遊雲",
-"kind": "跨年",
-"time": "2026-12-29T17:35+08:00",
-"city": ""
-},
-{
-"title": "金湖元旦升旗健走1月1日登場 民眾清晨6時30分集合出發",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmtVdlJVT256bk9FQWI3dnVjU2JhN3dGTW9jRURrNGxIdzlBU1Q5YzhKMG5ucVZiZkRDSld1MHp0RGJfN3FlWUFaaGJieUFmM2tYUjJJd3RBZUhWRkU0ekNPdjBzS0V6UXp6NkJ2UEE2MzdaVEpxT253SEY2OU11dmJqWTRJVzg?oc=5",
-"source": "金門GO資訊網",
-"kind": "跨年",
-"time": "2026-12-29T17:32+08:00",
-"city": ""
-},
-{
-"title": "2027清境銀河跨年祭盛大登場 星空、煙火、音樂一次滿足",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hUzBNdFZjUnNaR0pEUGVVQ19zOVpQMzV2VHVpOTZNeXEzN0RMbTJzNmZqZ2hmdHZPQTJ5SERXYnpwWDZHT2s3bW1kYlVzWm5vb0tRd1FVTzQ1WmlnYzQzMGJ3WlhqeTVUQjZYMnhTdHdRaHVsdDNwTlltN2Q?oc=5",
-"source": "UDN",
-"kind": "跨年",
-"time": "2026-12-29T17:30+08:00",
-"city": ""
-},
-{
-"title": "台中元旦升旗由葉宏蔚等6位金牌健將領唱 5,000份便當盒與3,000條方巾限量送",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lN1I0RmZMUXJFdzc2OFRfOFRidmRyeGJjNWVpODNmYkpDT1FEX0RaOVNxeFI5bVVjakdyeEJfTWRXZWxoRks5b1lDYS05ZFlwV2c?oc=5",
-"source": "蕃新聞",
-"kind": "跨年",
-"time": "2026-12-29T17:16+08:00",
-"city": "台中"
-},
-{
-"title": "西螺跨年卡司公布！MOMO家族、郭書瑤接力登台　300秒煙火迎2027",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vRXpBZWQ1blhDVkhqQmpsek1ORm95M0F4aDJucXpTRFFlVFY2Z1cxa0FXY3Y0VlJ3bTA4Vzlrb1ZjanNkZGd5QWY3OHhFdDB4VVZkMzBURHQ4WUZLeXfSAUtBVV95cUxQWm1sV1pfMmZZZ2tMbDhSWHdVYmlaelJqUFhsWVVMY1czWk9VM3pkQk56QjFQQ00xeHZQZ2xmdFdURjkyT1hJb243d0U?oc=5",
-"source": "ETtoday新聞雲",
-"kind": "跨年",
-"time": "2026-12-29T17:16+08:00",
-"city": ""
-},
-{
-"title": "2027台中跨年交通攻略！免費接駁、停車及交通管制資訊一次掌握",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lMmNFWHktTUsxZjRrOXcyMHhzdUEtQTJvOWJGaUtubW45cjVYc2xnWGJKRGZtc3h1c1hWQWZHVTlVQmI0THM2bHo0Q1prWjdnZVE?oc=5",
-"source": "臺中市政府全球資訊網",
-"kind": "跨年",
-"time": "2026-12-29T17:14+08:00",
-"city": "台中"
-},
-{
-"title": "2027嘉義跨年演唱會》9m88、羅時豐等17組卡司！直播轉播與交通管制",
-"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xS1diMEdTZy1YOGx2ZW9SellXZ282WnlSSHdqc1EzYXVQN0ZPMmtweWUwU2Y5OGJpNnZYQ3VfVjdKTmc0SkVNRHhrQW5NeW0xckVfbUswSzJDQQ?oc=5",
-"source": "TVBS新聞",
-"kind": "跨年",
-"time": "2026-12-29T17:13+08:00",
-"city": "嘉義"
-},
-{
-"title": "日本年關物價飆升！ 年貨、返鄉交通費漲聲響起－民視新聞- 民視新聞網",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ieVQxT1ZQU3lCVVlEXzRXNmNidTZuRGxsYVBkdUhSLWpYR0ViUEV4ZGxGSTZ4SlZjWGNDZTRMVVE3Vjcycm5DQVJteklwcTl6QmlNWF81eU9ZRkxCcThremZWN1ZWZU0?oc=5",
-"source": "民視新聞網",
-"kind": "春節",
-"time": "2026-12-29T17:10+08:00",
-"city": ""
-},
-{
-"title": "竹縣元旦升旗 限量2027份洗沐露等送民眾",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WVS1QQ1hmZEJfM2hzaVAzUGlmUWNUUXk2cWFCTnNKUFFqcHl2dWFnajVoejVFaFA5cUVtQzEtRUZNd0lZcjRXWnEzTDd3eUVa?oc=5",
-"source": "客新聞 HakkaNews",
-"kind": "跨年",
-"time": "2026-12-29T17:05+08:00",
-"city": ""
-},
-{
-"title": "何欣純上任後首場元旦升旗 6位金牌健將領唱、人氣吉祥物陪市民迎新年",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84aDVNNFBvWmJWdG9FNjFKTkN6Y0hDbDFkTENkUEhmM2JOeGwwUzNGN193MGpmZ1Fsa1JNYUg0QUpJRE5JTXFYOHZKeXBlMV9mZ0ZnZWpURVZqaG1QQk1rdE91Q1E4VUE?oc=5",
-"source": "新華報導",
-"kind": "跨年",
-"time": "2026-12-29T16:59+08:00",
-"city": ""
-},
-{
-"title": "🎉 誠摯邀請｜2027基隆市元旦升旗典禮 🎉",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NcWF6WjMwRlhOaGpPa3VLeUtuRllVNWU1Z3FzLW1QcDZlaVRPVEJOWGxkN1FZRTNwVzVvM1dqMk1yN0RiNzJYbGVqRnk4aVBlVmJtMngzd3owZWluWUFsOXNYVjNDeE1NeHc?oc=5",
-"source": "基隆市衛生局",
-"kind": "跨年",
-"time": "2026-12-29T16:57+08:00",
-"city": "基隆"
-},
-{
-"title": "調香師縣長出手了！鄭朝方元旦升旗典禮將發送「新竹縣的香氣」 號碼牌領取方式公布",
-"link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNblAzeFoxT0docVVQVF85NEczdTZ5c3VVOG0xa2lYRWtRSVI0MjFtUkdRVWM0bGdaSFBTYWZ2MlI5MHBsYjdadktlaktieTVxR2pGS3c1YlE3dXpOb2oya3JFS2FSd0dWQnlxS1h1YTdRaTJMQU45VTRYdzF0Nl9NSlpuVk9iQ3JyUERLcWVXRTU1QkxUc1RRMXZ3WEZoLVlGbkh0Ums5OE0zLWZJaEpOMnE5RC1RLS1pUm5Fbms2WTVCM0t2LUc5WElVOVlCRGhFeWVsYnRQRWdrX2syUDBBbkhkbXI1VTBTOHM4ODBWQldqamttblFXNGJYZEU5aDNMUlpTMHNVNzZZaDUzU0JUZmlhdmxZU2x2VlhvQkhMVm01bFRMTHdLQ0JiaWNRME5KZVNwSkRqeG1HRmVHWGpVN2hiVDVxUFVMMi14QXc3QnpqcUZ2MVZDZlhMWVhGZmpvZDBxNGJ3UWhOTDVPTThhQWdVSkhHU3NfVTFodGZqb3hRNFlvX0kxel9ZeDBnT0dxSE1aXzQzc2ZLX0ZjYWVpVmEtU3JkMWp2bXBoLXo0aTZjVDFSTUNmTi1pWmczZFpXRERPUEJyYl9RcjBoMmV0RFZNakc2ZXd2SGlZU2lBYV84bGFGZ09PWTZKSUpuZDNIeGZnb0pTYS1HazQ?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:53+08:00",
-"city": "新竹"
-},
-{
-"title": "南投市元旦升旗結合藝文市集發園遊券 邀你共迎2027",
-"link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPZlNnc3A3UFVqUDNkWUtPNmtkOUxHZEQyTEJRbkh5RWdlUTJNdTlnWUtDRlphRXk3QXJ3Tk8yT2ZzT24yU2s4eHNQbnh2WmhIZnRtTlZhS0Z3VllMNGRuSEd3TWVvWF9fQm9jRFpGeTlaSnQ3SU9mNFNJVFlUajVQeEFWMFJkTEV0WnhiRHh1Q2c1UkdXLThkQTFSN2NFc19hb1JiZFJoNTlvdTRfaXBQTGU4Z2RXX1FTOXFUS2RvSlZyTFhqaTd1Tk5Ccmg3QjBuRWotejVzZ3pqTld4VktqSnpKbEhCLU5yV0syYWUtRHJWa0dUc25ZMEYxVy1oTWJDdXhrSld1MTRYOHJtRmkxTTN6SVVFcXpjS1NzRmVRaXRGSWJXdWh4SFBhV29WVHU5TTE1ZWcxaHpOM0o4bGtvME9SeHlpUHAtSDN3TXZ0dkp2MVE0aEE?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:52+08:00",
-"city": "南投"
-},
-{
-"title": "府前元旦升旗總彩排 要讓國人感受「守護和平」之心",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBVlNZR2pEX0Q3ajZRN29iZ1g0LWNGQ2hlbVltUjlLc1Qzc1RNa2h0TEVha3ZOLXFuM19DSi1uVjZZWnNNc2tHdWw1Q0NyN2cyYlZyR294cHI?oc=5",
-"source": "Rti 中央廣播電臺",
-"kind": "跨年",
-"time": "2026-12-29T16:46+08:00",
-"city": ""
-},
-{
-"title": "迎風喜躍、瑞羊迎曦！竹市2027元旦升旗典禮精彩登場",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JbDlOWkd4STAzb1hNS0l1TUpXdWJadEdPTTh6YktiOXQtcVlqMER4T2ZCN2NMQ1lSUnJiZnpZc0xIWkNZU3BKS1E5OG55OC05RkE?oc=5",
-"source": "蕃新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:41+08:00",
-"city": ""
-},
-{
-"title": "鄭朝方上任首場元旦升旗！新竹縣限量送2027份洗沐娃包紀念品",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaENqQk52NzRaVDBHU1d5N0RDVUpSa2d6S2k3cmVHNkEyc21CZGktSjE5eUpyTXpFeER0Wk04TFdyZktqR2JiMG9pV0k0ZHBJNm9IZzFtU0FPSVk?oc=5",
-"source": "Newtalk新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:38+08:00",
-"city": "新竹"
-},
-{
-"title": "台糖長榮酒店2027春節餐飲攻略！年菜外帶、圍爐宴、自助百匯一次看",
-"link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQYjU3Sk5VZTQ4ZVp4bE1RQ1pOa0FhYlc4YmhOZWxJNFhHSVJCaG1rdV9zSW1aMGtvUGsxcEhZZUd3d3NNYi1zek9jMENBeTZJcGJBbzE0SzZEXzVGRmpUZ1Q4LWhUSXNtajhhM0dpdXo3V2t1RVhtRnp0emdsaHBwZnczUnFBdmp5OUFPNVA1VTlaeWV1ZDU4MU43RS1KRUJldTZ5WlNhdEhHV2JpTHFzNXRBa1BjbTdDWFlXU2VYRXR4UjBKTk03djRrUDBNTUUtUWtuQkxfb01fbUNaYTJuYk5aajhTb1pxbTFCcUQ4MGFhblpjYzlrTnlxemIyNjUyVk00UU0wN0dWdUdfYzU4eTM4dGhKYkZHMmxVRFRqTWI5blNvY3A4eUYxa1VBd0dIa3hRbXRleWJZUGxsbzNfYTFaR3YzNkM0d2ptSk9JMjRxN2RDR2Mzc0dGU3FDUEtMSVRYMUNEODJoUUxnV3FtblZRMG8yV3NkczZnaHhXdw?oc=5",
-"source": "行銷人",
-"kind": "春節",
-"time": "2026-12-29T16:35+08:00",
-"city": ""
-},
-{
-"title": "基隆元旦升旗送限量國旗圍巾 轉運站大頂棚迎曙光",
-"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43NjNLczNaQVItckl2c3lhQVFZNE85MUp5b0Nqd0tWQzBsZzhORXJYQ2pqc2Y1R0kwYkRqMDc2ODhsS0ctVzJwY2pUMVJfei1ZaGRvaklJU05WemwxUUZBV1ZKWGh0ZEZO0gFuQVVfeXFMTVpzbjFBWHJmb3QyNlZQVnQ3T1JpTkZ2Q3BZNFU1aVlJSjk2aTNVUmE3S0pHTy1takI2Y01lY1BXSmZYM0RYRkFWaVpzcnBIRzJGTGJoSHktSjczeVRrV2J2ZU85SHp2RkZyX1NuMVE?oc=5",
-"source": "自由時報",
-"kind": "跨年",
-"time": "2026-12-29T16:30+08:00",
-"city": "基隆"
-},
-{
-"title": "臺北跨年晚會首度實施禁菸！道路、人行道皆納管，違者最高罰1萬元",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uTVJzbDZKNE1LMDhmeVFnWWVCTzFPZlVJS0lFSHFNV0NCYkpZMjlNWnZnSjRRY0pnZFBlUUFqbW9KTlktQ3BiZzBUR1BxLWhCejF6UURDdEswTDMyd2fSAWNBVV95cUxQMnQ0WEdBLW5Xamw0Tm5uVnEtN0l1RFpIRFQ5ckdKdTZ2WVBmZDN6bVFCem1ydXV2dWp6OGlrWEl6MmpGQVQxSGp4eVNYRnZHMGtCa0ltVE9wR0h4N09GYzVKYzA?oc=5",
-"source": "vocus.cc",
-"kind": "跨年",
-"time": "2026-12-29T16:29+08:00",
-"city": "台北"
-},
-{
-"title": "亞尼克迎2027推開心果生乳捲！春節盲盒7口味現賺307元",
-"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82UkstX1dCejZtZGJWeVNCeHNrN3BBSFZIczdwZ1g5RUpza2liWjFJT1hTN1pKODlsSHN5VjRUcE5FVDFkSmk0SmNCUnJ6QWh0bEw0SllCaE9Xc0gxMU9wTC1PemVqZmhDR21CTDJmTTI?oc=5",
-"source": "大成報",
-"kind": "春節",
-"time": "2026-12-29T16:25+08:00",
-"city": ""
-},
-{
-"title": "還有機會拿鄭朝方洗沐露 元旦升旗限量送",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sUmZWVUNNOGUzVXM1TU81WVVPWVA3RS0wWUFEYkpIUlpPYUxxUXJDSTNGcm54V2JFUkhfVzZGVlNTSkhoWDFhNElIb3o5U3JLMHdsdEtwMGZZV3NSYXc?oc=5",
-"source": "鏡週刊Mirror Media",
-"kind": "跨年",
-"time": "2026-12-29T16:24+08:00",
-"city": ""
-},
-{
-"title": "鄭朝方邀鄉親迎2027元旦升旗 「美好新竹・星耀未來」限量竹縣氣味隨行洗沐娃包組搶先看",
-"link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Cb0ZmWTFpemVVVjFIV3N2U0l1WXBzd2xnejVDUXlhUUhEVWxja3F0U0phbTdNWE9xc05UM1g1QXozWHV5ZEE?oc=5",
-"source": "台灣新聞雲報",
-"kind": "跨年",
-"time": "2026-12-29T16:23+08:00",
-"city": "新竹"
-},
-{
-"title": "台東跨年晚會31日登場 600秒10902發煙火迎2027",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10ZFVZVEowaGdWaFdrbUFpMVFQazJrbkMtd19WeE5CWEFKU0VHQlJUNjNWZENKZF9oUl9QUTFGdGZXWG5LN21GaE9MNGNxM092OHc?oc=5",
-"source": "中華新聞雲／中華日報",
-"kind": "跨年",
-"time": "2026-12-29T16:19+08:00",
-"city": "台東"
-},
-{
-"title": "「2026屏東聖誕節」奪下倫敦設計獎金獎",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01dzJFc091Z3lGeDlKdEVzMDZjWUg3QlF5RElVV040M202cUZaRG9LbHk2RDljNWFPMXQ1Yy11N3I1OUMzRzJiYk1XdjdwUlpGaEHSAVJBVV95cUxNNXcyRXNPdWd5Rng5SnRFczA2Y1lIN0JReURJVVdONDNtNnFGWkRvS2x5NkQ5YzVhTzF0NWMtdTdyNTlDM0cyYmJNV3Y3cFJaRmhB?oc=5",
-"source": "今傳媒 JNEWS",
-"kind": "聖誕",
-"time": "2026-12-29T16:19+08:00",
-"city": "屏東"
-},
-{
-"title": "兒童新樂園免熬夜跨年煙火連放2場！超人力霸王、啦啦隊全來了，還也Switch可以抽！",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIV0gydnhuU3dEZFl0ZjhCeGd0Q1o0UlVTaXhnOTgxTHYxdEd1YS1VQnZCWk1QNm9Uc0Jqd0hMdlZvVnR2RFlnd3NINHUwaXFmTThab2xB?oc=5",
-"source": "Mombaby 媽媽寶寶懷孕生活網",
-"kind": "跨年",
-"time": "2026-12-29T16:19+08:00",
-"city": ""
-},
-{
-"title": "基隆元旦升旗送限量國旗圍巾轉運站大頂棚迎曙光| 地方",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXYlU3OGtlVVBZUkQtWU55MkFuX0xNaHhvS1BvY0tzMEVhREUzNThZcWM1MUFPTzNzemp2eWhnVmlqemNVWnVNeEVDZW1PUVppdnVuYnA5VnJxV0RmbmE4?oc=5",
-"source": "中央社 CNA",
-"kind": "跨年",
-"time": "2026-12-29T16:19+08:00",
-"city": "基隆"
-},
-{
-"title": "元旦連假濕冷確定！低溫下探11度 跨年夜賞煙火挑「這角度」",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vWXhYLWI3QlQ1b3FaTmZUNTF0bjR6VjVib1ZHQ0p4Z3FjT3R0RzZGR1ZhS29ibWpIZXRVZzFxVlQtQklCbV8xNWxuNUNOZlNO0gFWQVVfeXFMT2E2TDhNVnFNejlwTDdtOHM3RzdXWjFTS2k0MnEyN0JCNzd5S213MWNRWFJMemRMa1dGVm8yX0FBS2Q3TVFYRm5zMFgzY0NMQnV2YnhaVGc?oc=5",
-"source": "UDN",
-"kind": "跨年",
-"time": "2026-12-29T16:15+08:00",
-"city": ""
-},
-{
-"title": "彰縣元旦升旗典禮暨公益園遊會及健行 縣立體育場登場",
-"link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQN3JNVDlUYThCSE9DeUpvSkhoSFFITTl6VWsxTy1mYXZvb2pQZ00yUnNWRnpBd1oyNDFtZlFFM1dsS2J4eTExR2xPR1lCR3B3SlM0Mmk3akU2MTBsRDVlNnl5YklVa1hvVHJvWFgzd1hqUUcwVGZsRUNyU2t4NGp5S0dNMTdFdzRjVS1WUzBnV0JXbExRel9lZS04NjNMbVFuaDJUNFBzUXEzSkFYQjFER01LNzQwRWJPYXNSd2dnblR3YWtsMXo1NFk4WUR1bWx3MlNGVWZvM1Qxc2FWczZIZWxIaFdUc09lM0J2ZlB0ZzJiazU4ajNXck1ZLTZIWTNDcDE5dUpOYU15U214RTJfZC1mZjNoZGxEQzRZdHpVaWIyZW1zRENVNTFiYkdlUXBpLUJFZjlsMDNpYlZBMEJTQ0kxcnBVZklNUnVMRnY4bXQ1dkZnZjJzOWptYTVSdzh6b3paN3Z2a0pPb2dhT0ljM3k3RWI?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:13+08:00",
-"city": ""
-},
-{
-"title": "新竹縣元旦升旗有好康！鄭朝方準備2027份質感好禮 內容物全曝光",
-"link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPOGRWRmpqbll0MzdoSHVVeTMxbUl2aE56V0dnbDdrcHZPcTE5cUpmMDFoR2thUl9xNmQwTVpuREYySjhWSEtSb0VMZGI0VHY2emNlZ1ZIdXZ0cGNIWGJSSzlWZVQ4cEJiTmZFQzJYYmZ1WWRnVWxrblRnLWd2aEV5RXhZT1FJSlppb2ZDMFdKNk1Xb2RsZVBLaGFUYWY2SGJUWUx3Q0I5aXhnNWxFM0J6NFBlRVhtZDRpSFI1YlRGcUhxSmZTOTRNRDRpM2FWLVhNVGJJZHpBclFfaVc2V1phbTdXOEZndXJhM0VsRmlsaFdJaHZpdjl3MC1LTnJhQkNrbXgzdE9laENKVkZGQkZseGxpT0F5dHF3SHFKVGREdHZJXzBpbmZFdExDWkwxbk1aVG8zampHdVRyTHFWT0VNX2piMzdDZHg1NTlZZ2ZHRmNrakJHbV9HaDNHa3I0azdIRmNqbjh1dFI0bDJDS3Iwb09zeGVfRmVYZHJtSWV3aUM2cUNVcWJHd3RfLTVhQnp0ZmFz?oc=5",
-"source": "Yahoo新聞",
-"kind": "跨年",
-"time": "2026-12-29T16:07+08:00",
-"city": "新竹"
 }
 ],
 "live": [
@@ -12970,25 +12970,7 @@
 "id": "LfY3ThzoXlw",
 "title": "Live @ Santa Claus Village",
 "channel": "City of Rovaniemi",
-"watching": 113,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "fYzlgOXdocs",
-"title": "Santa Reads Chat 💬 North Pole LIVE 🎅🏼",
-"channel": "Festive Studio",
-"watching": 70,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "r-IWc8jwsmw",
-"title": "🔴 North Pole Live Cams 24/7 – 22 Cameras Inside Santa's Headquarters 🎄 Elves, Reindeer & Santa",
-"channel": "Nordpol – Santa's Headquarter",
-"watching": 67,
+"watching": 266,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
@@ -12997,7 +12979,16 @@
 "id": "GnOIWxtAhaw",
 "title": "Live @ Santa Claus Village",
 "channel": "Visit Rovaniemi",
-"watching": 57,
+"watching": 114,
+"rank": 0,
+"badge": "🎅 聖誕老人村・北極圈",
+"top": true
+},
+{
+"id": "fYzlgOXdocs",
+"title": "Santa Reads Chat 💬 North Pole LIVE 🎅🏼",
+"channel": "Festive Studio",
+"watching": 100,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
@@ -13006,16 +12997,16 @@
 "id": "iLpjNF-zle0",
 "title": "全球聖誕雪景直播 🎄 芬蘭聖誕老人村、紐約、日本即時影像",
 "channel": "Tripwebcam",
-"watching": 49,
+"watching": 79,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "wpUauQxCJ5s",
-"title": "🔴 Santa Claus Village Rovaniemi 24/7 🎅❄️ Magical Snow Walk in Lapland, Finland 🇫🇮 Christmas Ambience",
-"channel": "Helsinki Walks 🇫🇮",
-"watching": 9,
+"id": "r-IWc8jwsmw",
+"title": "🔴 North Pole Live Cams 24/7 – 22 Cameras Inside Santa's Headquarters 🎄 Elves, Reindeer & Santa",
+"channel": "Nordpol – Santa's Headquarter",
+"watching": 62,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
@@ -13030,55 +13021,19 @@
 "top": true
 },
 {
-"id": "Pt_m5mwaZD8",
-"title": "🔴 Santa LIVE Tracker Workshop 2026 — North Pole Cam 24/7 🎅 #santa #northpole #christmas",
-"channel": "Santa Tracker",
-"watching": 6,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "CVydm9SXQf4",
-"title": "🔴 North Pole Live Cams 24/7 – 50 Cameras at Santa's Village 🎄 Santa, Elves & Christmas Reindeer",
-"channel": "Seasons of Wonder",
-"watching": 3,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "VZruaFdqn_M",
-"title": "KFAX Christmas Cams | London, Lapland & Iceland | Christmas 2026",
-"channel": "kieranmcd1",
-"watching": 2,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
 "id": "Occ1QgDeHoU",
 "title": "🔴 LIVE Santa Claus Village Christmas Parade 2026 🎅 Magical Christmas in Rovaniemi, Lapland Finland",
 "channel": "Cozy Little Christmas",
-"watching": 1,
+"watching": 8,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "AXRqhEteABQ",
-"title": "Reindeer Cam LIVE 🔴 24/7 *AD FREE* @ Salla Wilderness Park in Finnish Lapland",
-"channel": "Nature by Studio Helsinki",
-"watching": 1,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "EmoTKMm5sDI",
-"title": "Live Camera - Elves Village - Levi  Resort - Lapland - Finland",
-"channel": "Hullu Poro & Elves Village",
-"watching": 0,
+"id": "wpUauQxCJ5s",
+"title": "🔴 Santa Claus Village Rovaniemi 24/7 🎅❄️ Magical Snow Walk in Lapland, Finland 🇫🇮 Christmas Ambience",
+"channel": "Helsinki Walks 🇫🇮",
+"watching": 7,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
@@ -13087,34 +13042,34 @@
 "id": "w3Yr8Z2GDHY",
 "title": "Ounasvaara Ski Resort | Rovaniemi Finland",
 "channel": "Ounasvaara Ski Resort",
-"watching": 0,
+"watching": 5,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "WBKxr7GJkqo",
-"title": "🔴 North Pole LIVE 2026 🎅 Santa Cam Christmas Eve | Reindeer, Sleigh & Santa's Journey",
-"channel": "Hausreel",
-"watching": 0,
+"id": "EmoTKMm5sDI",
+"title": "Live Camera - Elves Village - Levi  Resort - Lapland - Finland",
+"channel": "Hullu Poro & Elves Village",
+"watching": 3,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "k1ucj0IS_Mc",
-"title": "North Pole Live 🎅 New Year's Cocoa Toast at Santa's Workshop | Relaxing Family Christmas Music",
-"channel": "G&J Family Fun",
-"watching": 0,
+"id": "CVydm9SXQf4",
+"title": "🔴 North Pole Live Cams 24/7 – 50 Cameras at Santa's Village 🎄 Santa, Elves & Christmas Reindeer",
+"channel": "Seasons of Wonder",
+"watching": 2,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "JUYNb8ns2MQ",
-"title": "North Pole Live 2026 🎅 Santa's Workshop Live Cam 24/7 | Santa Caught on Security Camera",
-"channel": "SantaSecurityCam",
-"watching": 0,
+"id": "VZruaFdqn_M",
+"title": "KFAX Christmas Cams | London, Lapland & Iceland | Christmas 2026",
+"channel": "kieranmcd1",
+"watching": 1,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
@@ -13129,145 +13084,118 @@
 "top": true
 },
 {
-"id": "dbC9diSht-U",
-"title": "🔴 North Pole Live Cams 24/7  🎄 Magical Rides, Santa Claus & Festive Adventures🎅Christmas Countdown",
-"channel": "Heavenly Glow",
+"id": "k1ucj0IS_Mc",
+"title": "Santa's Workshop Live 🎅 North Pole Elves Reorder Toy Supplies | Cozy Christmas Ambience 24/7",
+"channel": "G&J Family Fun",
 "watching": 0,
 "rank": 0,
 "badge": "🎅 聖誕老人村・北極圈",
 "top": true
 },
 {
-"id": "pFID54Rn3QA",
-"title": "North Pole News Live 🌍 Christmas Countdown 🎅 Christmas Music 24/7",
-"channel": "Holiday Deep House",
-"watching": 0,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "or_QaQFlPJ0",
-"title": "🎄Santa's Workshop Live Cam 2026 🎅🏻 with Christmas Countdown & Nice List 🔴  North Pole Live 24/7",
-"channel": "Antonio Otalvaro",
-"watching": 0,
-"rank": 0,
-"badge": "🎅 聖誕老人村・北極圈",
-"top": true
-},
-{
-"id": "dFHf-mQKu2Q",
-"title": "【中天直播#LIVE】迎戰跨年商機 超商備戰台北101周邊 20261231@中天新聞CtiNews",
-"channel": "中天電視",
-"watching": 359,
+"id": "o6DfLL0G7I0",
+"title": "🔴LIVE2027跨年盛典登場！全台跨年晚會、台北101璀璨煙火 全球接力迎新年｜TVBS NEWS",
+"channel": "TVBS NEWS",
+"watching": 2783,
 "rank": 1,
 "badge": "🇹🇼 台灣",
 "top": true
 },
 {
-"id": "jTXsnMtD4Lw",
-"title": "🔴【Live直播中】倒數2027閃耀新北1314跨河煙火，河面浮台就緒、一起見證20:27震撼時刻！New Year's Eve Fireworks, Danjiang Bridge, Taiwan ",
-"channel": "旅行貓頭鷹 Traveler Owl Walker",
-"watching": 6,
+"id": "1OH89Kfh9s8",
+"title": "【中天直播 #LIVE】台中最強跨年夜! 周湯豪壓軸接美秀嗨翻 20261231 @中天娛樂CtiEntertainment",
+"channel": "中天娛樂頻道",
+"watching": 614,
 "rank": 1,
 "badge": "🇹🇼 台灣",
 "top": true
 },
 {
-"id": "wBxtMV9l16c",
-"title": "【中天直播#LIVE】迎戰跨年商機 超商備戰台北101周邊 20261231@中天新聞CtiNews",
+"id": "CMztR95lxEc",
+"title": "【中天直播#LIVE】高雄跨年雄嗨趴登場 金曲日團豪華卡司 20261231 @中天新聞CtiNews",
 "channel": "中天新聞",
-"watching": 3,
+"watching": 354,
 "rank": 1,
 "badge": "🇹🇼 台灣",
 "top": true
 },
 {
-"id": "s14jQBFoGCE",
-"title": "🔴 24H Live【插嘴編】跨年夜不孤單｜雜談｜摸魚・失眠・看台灣日出夕陽｜公視主題之夜｜1月1日元旦一起看",
-"channel": "公視主題之夜SHOW",
-"watching": 1,
+"id": "A35GZbKCuBE",
+"title": "【中天直播#LIVE】台北101跨年煙火現場 360秒煙火秀\"一起點亮未來\" 20261231 @中天新聞CtiNews",
+"channel": "中天新聞",
+"watching": 289,
 "rank": 1,
 "badge": "🇹🇼 台灣",
 "top": true
 },
 {
-"id": "CtS5zk8noY0",
-"title": "New Year's Eve by the Fireplace 2027 🎆 Snowy Cabin Ambience | Soft Piano & Fireworks 24/7",
-"channel": "Merry Christmas Ambience",
-"watching": 15859,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "TXgdYzpmcVE",
+"title": "【中天直播 #LIVE】台中最強跨年夜! 周湯豪壓軸接美秀嗨翻 20261231 @中天新聞CtiNews",
+"channel": "中天新聞",
+"watching": 235,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "uH3pFnWIRdk",
-"title": "No Ads☃️Fall Asleep Fast😴Cozy Christmas Night in a Snowy Cabin - Gentle Snowfall & Fireplace Sounds",
-"channel": "Snowy Cabin Sounds",
-"watching": 2650,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "lqLq6QdX08Y",
+"title": "【中天直播#LIVE】台北101跨年煙火現場 360秒煙火秀\"一起點亮未來\" 20261231 @中天新聞CtiNews",
+"channel": "中天電視",
+"watching": 161,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "h98k0LxKeX4",
-"title": "Relaxing Christmas Ambience 🎄 Merry Christmas 2027 🎅 Instrumental Jazz Music & Cozy Fireplace",
-"channel": "Lost in the Moment",
-"watching": 2342,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "uV63M5LLSjA",
+"title": "🔴LIVE2027跨年盛典登場！全台跨年晚會、台北101璀璨煙火 全球接力迎新年｜TVBS NEWS",
+"channel": "TVBS選新聞",
+"watching": 148,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "sBJW3l6D4-8",
-"title": "Cozy Christmas Ambience: Relaxing Christmas Music, Crackling Fireplace & Snowfall for Stress Relief",
-"channel": "The Dark Ages",
-"watching": 2194,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "QiPK0WeFZ2M",
+"title": "【中天直播#LIVE】高雄跨年雄嗨趴登場 金曲日團豪華卡司 20261231 @中天新聞CtiNews",
+"channel": "中天電視",
+"watching": 68,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "Y9QIkcXyT6k",
-"title": "🔴 LIVE: Christmas in Bikini Bottom Marathon ❄️🎄 | SpongeBob",
-"channel": "SpongeBob SquarePants Official",
-"watching": 1921,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "PtemVkJ8D4I",
+"title": "【中天直播#LIVE】台北101跨年煙火現場 360秒煙火秀\"一起點亮未來\" 20261231 @中天娛樂CtiEntertainment",
+"channel": "中天娛樂頻道",
+"watching": 57,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "A88j4PIpdn4",
-"title": "NO ADS😴🎄99% FALL ASLEEP FAST | Cozy Christmas Ambience, Crackling Fireplace & Winter Wind Sounds🔥",
-"channel": "Relaxing Haven",
-"watching": 1889,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "SB0ahvxdYzg",
+"title": "🔴LIVE2027跨年盛典登場！全台跨年晚會、台北101璀璨煙火 全球接力迎新年｜TVBS NEWS",
+"channel": "TVBS新聞網",
+"watching": 48,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "oNUwy8HpvPY",
-"title": "🎄 Cozy Christmas Fireplace Ambience 🔥 Relaxing Christmas Music & Fireplace 🔥 Christmas Ambience",
-"channel": "Emberwood Lounge",
-"watching": 1768,
-"rank": 2,
-"badge": "",
-"top": false
+"id": "JCVwiNe4jU4",
+"title": "【LIVE】2027台南好YOUNG 跨年晚會",
+"channel": "ANANTA",
+"watching": 5,
+"rank": 1,
+"badge": "🇹🇼 台灣",
+"top": true
 },
 {
-"id": "sBiXJjU3zXY",
-"title": "No Ads 🔥 Cozy Christmas Crackling Fireplace & Falling Snow | Relaxing Winter Ambience for Deep Sleep",
-"channel": "Frosty Dreams",
-"watching": 1351,
-"rank": 2,
-"badge": "",
-"top": false
-},
-{
-"id": "mKCieTImjvU",
-"title": "🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026",
-"channel": "FOBOS PLANET",
-"watching": 858,
+"id": "tE_Ggfhwon0",
+"title": "【#跨年直播LIVE】2027台東跨年－東漂去旅行｜金曲天王天后 × 韓流情歌王子，萬人陪你一起唱到2027！",
+"channel": "臺東縣政府 Taitung County Government",
+"watching": 23399,
 "rank": 2,
 "badge": "",
 "top": false
@@ -13276,43 +13204,88 @@
 "id": "1cmBLPY--l4",
 "title": "2027 全球跨年倒數直播 🎆 世界各地即時影像｜從雪梨、東京到倫敦、紐約",
 "channel": "Tripwebcam",
-"watching": 789,
+"watching": 3876,
 "rank": 2,
 "badge": "",
 "top": false
 },
 {
-"id": "Ty50dVSgR_Q",
-"title": "🇨🇳 LAST STREAM OF 2026 LETS DO NEW YEAR COUNTDOWN!",
-"channel": "Jinnytty 企鵝妹 지니티",
-"watching": 755,
+"id": "h98k0LxKeX4",
+"title": "Relaxing Christmas Ambience 🎄 Merry Christmas 2027 🎅 Instrumental Jazz Music & Cozy Fireplace",
+"channel": "Lost in the Moment",
+"watching": 3429,
 "rank": 2,
 "badge": "",
 "top": false
 },
 {
-"id": "HuP9HDzVJi8",
-"title": "🌎 LIVE Christmas New Year 2027 Countdown Holiday World Cams | Relaxing Music 🎄",
-"channel": "WorldCam",
-"watching": 714,
+"id": "bVMlI2O7zrs",
+"title": "史上最佳50首聖誕歌🎄2027最佳聖誕音樂歌單",
+"channel": "Timeless Christmas Playlist",
+"watching": 2969,
 "rank": 2,
 "badge": "",
 "top": false
 },
 {
-"id": "a4osJ3eOF8k",
-"title": "🔴 LIVE! Christmas Cartoons 24/7 MARATHON 🎄📺 | Tom & Jerry, Looney Tunes, Scooby-Doo! | @wbkids",
-"channel": "WB Kids",
-"watching": 681,
+"id": "sBJW3l6D4-8",
+"title": "Cozy Christmas Ambience: Relaxing Christmas Music, Crackling Fireplace & Snowfall for Stress Relief",
+"channel": "The Dark Ages",
+"watching": 2487,
 "rank": 2,
 "badge": "",
 "top": false
 },
 {
-"id": "FKGVOJQDK9g",
-"title": "Relaxing Christmas Music and Cozy Crackling Fireplace Ambience 24/7 for a Relaxed Christmas",
-"channel": "Cozy Moments",
-"watching": 554,
+"id": "uH3pFnWIRdk",
+"title": "No Ads☃️Fall Asleep Fast😴Cozy Christmas Night in a Snowy Cabin - Gentle Snowfall & Fireplace Sounds",
+"channel": "Snowy Cabin Sounds",
+"watching": 2416,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "oNUwy8HpvPY",
+"title": "🎄 Cozy Christmas Fireplace Ambience 🔥 Relaxing Christmas Music & Fireplace 🔥 Christmas Ambience",
+"channel": "Emberwood Lounge",
+"watching": 2000,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "iH6piIab624",
+"title": "New Zealand Countdown 2027 LIVE 🇳🇿 Auckland New Year | NZDT",
+"channel": "WorldGuessr",
+"watching": 1596,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "1gwD3OsAYl0",
+"title": "Philippines 2027 Countdown 🎇 New Year Countdown",
+"channel": "Ballistic Live",
+"watching": 1565,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "mPAm8R5W6Wg",
+"title": "🔴 聖誕爵士樂直播🎄 鐘樓下相見，你若到來，聖誕便開始了",
+"channel": "Mood Jazz",
+"watching": 1380,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "sBiXJjU3zXY",
+"title": "No Ads 🔥 Cozy Christmas Crackling Fireplace & Falling Snow | Relaxing Winter Ambience for Deep Sleep",
+"channel": "Frosty Dreams",
+"watching": 1369,
 "rank": 2,
 "badge": "",
 "top": false
@@ -13321,7 +13294,34 @@
 "id": "8L8WE87s6S4",
 "title": "Top 50 Christmas Songs of All Time 2027 🎅🏼 Happy New Year 2027 Party Countdown Songs",
 "channel": "Holiday Glow",
-"watching": 481,
+"watching": 1023,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "mKCieTImjvU",
+"title": "🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026",
+"channel": "FOBOS PLANET",
+"watching": 1017,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "SZ6HCGJTJO0",
+"title": "Relaxing Christmas Music with Fireplace Ambience🎄Merry Christmas 2027🎅 Top Christmas Songs",
+"channel": "Schlager Himmel Mix",
+"watching": 960,
+"rank": 2,
+"badge": "",
+"top": false
+},
+{
+"id": "tSQbP1WsOwM",
+"title": "Top Christmas Songs of All Time 🎄 Top Christmas Hits 🎅 The Best of Christmas Playlist 2027",
+"channel": "Christmas Timeless",
+"watching": 922,
 "rank": 2,
 "badge": "",
 "top": false
